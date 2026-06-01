@@ -118,6 +118,15 @@
         <a href="#how" class="text-white/70 hover:text-white hover:bg-white/8 text-sm font-medium px-3 py-1.5 rounded-lg transition-colors">How It Works</a>
         <a href="#contact" class="text-white/70 hover:text-white hover:bg-white/8 text-sm font-medium px-3 py-1.5 rounded-lg transition-colors">Contact</a>
         <a href="#search" class="ml-2 bg-gold-500 hover:bg-gold-400 text-forest-900 text-sm font-bold px-4 py-2 rounded-lg transition-colors shadow-btn hover:shadow-btn-hover">Calculate CGPA</a>
+        @auth
+          @if(auth()->user()->isAdmin())
+            <a href="{{ route('admin.dashboard') }}" class="ml-1 border border-white/25 text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-white/10 transition-colors">Admin</a>
+          @else
+            <a href="{{ route('dashboard') }}" class="ml-1 border border-white/25 text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-white/10 transition-colors">Dashboard</a>
+          @endif
+        @else
+          <a href="{{ route('login') }}" class="ml-1 border border-white/25 text-white text-sm font-semibold px-4 py-2 rounded-lg hover:bg-white/10 transition-colors">Admin Login</a>
+        @endauth
       </nav>
 
       <!-- Hamburger -->
@@ -187,19 +196,20 @@
         Calculate your cumulative grade point average with precision. Enter your registration number and get instant results.
       </p>
 
-      <!-- Input Row -->
-      <div class="flex flex-col sm:flex-row gap-3">
+      <form id="searchForm" method="GET" action="{{ route('transcript.show') }}" class="flex flex-col sm:flex-row gap-3">
         <input
           id="regInput"
+          name="registration_no"
           type="text"
-          placeholder="e.g. 2026-AG-4251"
-          maxlength="16"
+          value="{{ old('registration_no') }}"
+          placeholder="e.g. 2022-AG-4187"
+          maxlength="32"
           autocomplete="off"
           spellcheck="false"
-          class="flex-1 h-13 px-4 py-3.5 border border-gray-200 rounded-xl bg-gray-50 text-forest-900 text-sm font-medium placeholder-gray-400 outline-none focus:border-forest-700 focus:ring-2 focus:ring-forest-700/12 focus:bg-white transition-all tracking-wide"
+          class="flex-1 h-13 px-4 py-3.5 border border-gray-200 rounded-xl bg-gray-50 text-forest-900 text-sm font-medium placeholder-gray-400 outline-none focus:border-forest-700 focus:ring-2 focus:ring-forest-700/12 focus:bg-white transition-all tracking-wide uppercase"
         />
         <button
-          onclick="handleSearch()"
+          type="submit"
           id="searchBtn"
           class="flex items-center justify-center gap-2 h-13 px-6 py-3.5 bg-dark-gradient text-white text-sm font-bold rounded-xl shadow-btn hover:shadow-btn-hover hover:-translate-y-0.5 active:translate-y-0 transition-all whitespace-nowrap"
         >
@@ -208,7 +218,13 @@
           </svg>
           Search
         </button>
-      </div>
+      </form>
+
+      @if (!empty($searchError))
+        <div class="mt-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm text-red-800 text-left">
+          {{ $searchError }}
+        </div>
+      @endif
 
       <!-- Hint -->
       <div class="flex items-center gap-2 mt-3 text-[0.75rem] text-forest-700/60">
@@ -488,24 +504,20 @@
 </footer>
 
 <script>
-function handleSearch() {
+document.getElementById("searchForm").addEventListener("submit", function (e) {
   const val = document.getElementById("regInput").value.trim();
-  const btn = document.getElementById("searchBtn");
   if (!val) {
+    e.preventDefault();
     const inp = document.getElementById("regInput");
     inp.classList.add("border-red-400", "ring-2", "ring-red-400/20");
     inp.focus();
     setTimeout(() => inp.classList.remove("border-red-400", "ring-2", "ring-red-400/20"), 1800);
     return;
   }
+  const btn = document.getElementById("searchBtn");
   btn.innerHTML = `<svg class="w-4 h-4 animate-spin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-.07-4"/></svg> Fetching…`;
   btn.disabled = true;
-  setTimeout(() => {
-    btn.innerHTML = `<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg> Search`;
-    btn.disabled = false;
-    alert("Demo: CGPA result for " + val + " would appear here.\n\nConnect your backend API to show real results.");
-  }, 1400);
-}
-document.getElementById("regInput").addEventListener("keydown", e => { if (e.key === "Enter") handleSearch(); });
+});
+
 </script>
 </html>

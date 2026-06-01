@@ -1,0 +1,1366 @@
+registration_no,student_name,semester_name,semester_gpa,subject_code,subject_title,teacher_name,credit_hours,mid_marks,sessional_marks,practical_marks,final_marks,total_marks,grade,grade_points
+2019-ag-4001,"AHMAD ALI","Spring Semester 2019-20",1.1643,FE-111,"Food Process Engineering","Dr. Sana Ullah",2,5,3,9,10,27,D,2
+2019-ag-4001,"AHMAD ALI","Spring Semester 2019-20",1.1643,FST-112,"Engineering Properties of Foods","Dr. Ayesha Khan",3,6,3,0,11,20,D,3
+2019-ag-4001,"AHMAD ALI","Spring Semester 2019-20",1.1643,ENG-113,"Technical Writing","Dr. Imran Ali",3,7,3,11,12,33,D+,3.9
+2019-ag-4001,"AHMAD ALI","Spring Semester 2019-20",1.1643,CH-114,"Organic Chemistry","Dr. Hassan Raza",4,8,3,0,13,24,D,4
+2019-ag-4001,"AHMAD ALI","Spring Semester 2019-20",1.1643,MATH-115,"Applied Statistics","Dr. Maria Siddiqui",2,9,3,13,14,39,C-,3.4
+2019-ag-4001,"AHMAD ALI","Fall Semester 2019-20",1.2333,FST-211,"Engineering Properties of Foods","Dr. Sana Ullah",3,5,4,9,11,29,D+,3.9
+2019-ag-4001,"AHMAD ALI","Fall Semester 2019-20",1.2333,ENG-212,"Technical Writing","Dr. Ayesha Khan",3,6.5,4,0,12,23,D,3
+2019-ag-4001,"AHMAD ALI","Fall Semester 2019-20",1.2333,CH-213,"Organic Chemistry","Dr. Imran Ali",4,8,4,11,13,36,D+,5.2
+2019-ag-4001,"AHMAD ALI","Fall Semester 2019-20",1.2333,MATH-214,"Applied Statistics","Dr. Hassan Raza",2,8,4,0,14,26,D,2
+2019-ag-4001,"AHMAD ALI","Fall Semester 2019-20",1.2333,STAT-215,"Introduction to Computing","Dr. Maria Siddiqui",3,9.5,4,13,15,42,C-,5.1
+2019-ag-4001,"AHMAD ALI","Fall Semester 2019-20",1.2333,CS-216,"Calculus I","Dr. Usman Tariq",3,5,4,0,16,25,D,3
+2019-ag-4001,"AHMAD ALI","Winter Semester 2020-21",1.1917,ENG-311,"Technical Writing","Dr. Sana Ullah",3,5,5,9,12,31,D+,3.9
+2019-ag-4001,"AHMAD ALI","Winter Semester 2020-21",1.1917,CH-312,"Organic Chemistry","Dr. Ayesha Khan",4,7,5,0,13,25,D,4
+2019-ag-4001,"AHMAD ALI","Winter Semester 2020-21",1.1917,MATH-313,"Applied Statistics","Dr. Imran Ali",2,7.5,5,11,14,38,C-,3.4
+2019-ag-4001,"AHMAD ALI","Winter Semester 2020-21",1.1917,STAT-314,"Introduction to Computing","Dr. Hassan Raza",3,8,5,0,15,28,D,3
+2019-ag-4001,"AHMAD ALI","Spring Semester 2020-21",1.5125,CH-411,"Organic Chemistry","Dr. Sana Ullah",4,5,6,9,13,33,D+,5.2
+2019-ag-4001,"AHMAD ALI","Spring Semester 2020-21",1.5125,MATH-412,"Applied Statistics","Dr. Ayesha Khan",2,6,6,0,14,26,D,2
+2019-ag-4001,"AHMAD ALI","Spring Semester 2020-21",1.5125,STAT-413,"Introduction to Computing","Dr. Imran Ali",3,7,6,11,15,39,C-,5.1
+2019-ag-4001,"AHMAD ALI","Spring Semester 2020-21",1.5125,CS-414,"Calculus I","Dr. Hassan Raza",3,8,6,0,16,30,D+,3.9
+2019-ag-4001,"AHMAD ALI","Spring Semester 2020-21",1.5125,AG-415,"Soil Science","Dr. Maria Siddiqui",4,9,6,13,17,45,C,8
+2020-ag-4002,"ALI IQBAL","Spring Semester 2020-21",1.3647,FST-111,"Engineering Properties of Foods","Dr. Ayesha Khan",2,6,4,10,10,30,D+,2.6
+2020-ag-4002,"ALI IQBAL","Spring Semester 2020-21",1.3647,ENG-112,"Technical Writing","Dr. Imran Ali",3,7,4,0,12,23,D,3
+2020-ag-4002,"ALI IQBAL","Spring Semester 2020-21",1.3647,CH-113,"Organic Chemistry","Dr. Hassan Raza",3,8,4,12,14,38,C-,5.1
+2020-ag-4002,"ALI IQBAL","Spring Semester 2020-21",1.3647,MATH-114,"Applied Statistics","Dr. Maria Siddiqui",4,9,4,0,16,29,D+,5.2
+2020-ag-4002,"ALI IQBAL","Spring Semester 2020-21",1.3647,STAT-115,"Introduction to Computing","Dr. Usman Tariq",2,4,4,14,18,40,C-,3.4
+2020-ag-4002,"ALI IQBAL","Spring Semester 2020-21",1.3647,CS-116,"Calculus I","Dr. Nadia Bibi",3,5,4,0,20,29,D+,3.9
+2020-ag-4002,"ALI IQBAL","Fall Semester 2020-21",1.3583,ENG-211,"Technical Writing","Dr. Ayesha Khan",3,6,5,10,11,32,D+,3.9
+2020-ag-4002,"ALI IQBAL","Fall Semester 2020-21",1.3583,CH-212,"Organic Chemistry","Dr. Imran Ali",3,7.5,5,0,13,26,D,3
+2020-ag-4002,"ALI IQBAL","Fall Semester 2020-21",1.3583,MATH-213,"Applied Statistics","Dr. Hassan Raza",4,9,5,12,15,41,C-,6.8
+2020-ag-4002,"ALI IQBAL","Fall Semester 2020-21",1.3583,STAT-214,"Introduction to Computing","Dr. Maria Siddiqui",2,9,5,0,17,31,D+,2.6
+2020-ag-4002,"ALI IQBAL","Winter Semester 2021-22",1.4133,CH-311,"Organic Chemistry","Dr. Ayesha Khan",3,6,6,10,12,34,D+,3.9
+2020-ag-4002,"ALI IQBAL","Winter Semester 2021-22",1.4133,MATH-312,"Applied Statistics","Dr. Imran Ali",4,8,6,0,14,28,D,4
+2020-ag-4002,"ALI IQBAL","Winter Semester 2021-22",1.4133,STAT-313,"Introduction to Computing","Dr. Hassan Raza",2,8.5,6,12,16,43,C-,3.4
+2020-ag-4002,"ALI IQBAL","Winter Semester 2021-22",1.4133,CS-314,"Calculus I","Dr. Maria Siddiqui",3,9,6,0,18,33,D+,3.9
+2020-ag-4002,"ALI IQBAL","Winter Semester 2021-22",1.4133,AG-315,"Soil Science","Dr. Usman Tariq",3,5,6,14,20,45,C,6
+2020-ag-4002,"ALI IQBAL","Spring Semester 2021-22",1.4222,MATH-411,"Applied Statistics","Dr. Ayesha Khan",4,6,2,10,13,31,D+,5.2
+2020-ag-4002,"ALI IQBAL","Spring Semester 2021-22",1.4222,STAT-412,"Introduction to Computing","Dr. Imran Ali",2,7,2,0,15,24,D,2
+2020-ag-4002,"ALI IQBAL","Spring Semester 2021-22",1.4222,CS-413,"Calculus I","Dr. Hassan Raza",3,8,2,12,17,39,C-,5.1
+2020-ag-4002,"ALI IQBAL","Spring Semester 2021-22",1.4222,AG-414,"Soil Science","Dr. Maria Siddiqui",3,9,2,0,19,30,D+,3.9
+2020-ag-4002,"ALI IQBAL","Spring Semester 2021-22",1.4222,FE-415,"Plant Pathology","Dr. Usman Tariq",4,4,2,14,21,41,C-,6.8
+2020-ag-4002,"ALI IQBAL","Spring Semester 2021-22",1.4222,FST-416,"Food Microbiology","Dr. Nadia Bibi",2,5,2,0,23,30,D+,2.6
+2020-ag-4002,"ALI IQBAL","Fall Semester 2022-23",1.325,STAT-511,"Introduction to Computing","Dr. Ayesha Khan",2,6,3,10,14,33,D+,2.6
+2020-ag-4002,"ALI IQBAL","Fall Semester 2022-23",1.325,CS-512,"Calculus I","Dr. Imran Ali",3,7.5,3,0,16,27,D,3
+2020-ag-4002,"ALI IQBAL","Fall Semester 2022-23",1.325,AG-513,"Soil Science","Dr. Hassan Raza",3,9,3,12,18,42,C-,5.1
+2020-ag-4002,"ALI IQBAL","Fall Semester 2022-23",1.325,FE-514,"Plant Pathology","Dr. Maria Siddiqui",4,9,3,0,20,32,D+,5.2
+2021-ag-4003,"HASSAN SANDHU","Spring Semester 2021-22",1.225,ENG-111,"Technical Writing","Dr. Imran Ali",2,7,5,11,10,33,D+,2.6
+2021-ag-4003,"HASSAN SANDHU","Spring Semester 2021-22",1.225,CH-112,"Organic Chemistry","Dr. Hassan Raza",3,8,5,0,13,26,D,3
+2021-ag-4003,"HASSAN SANDHU","Spring Semester 2021-22",1.225,MATH-113,"Applied Statistics","Dr. Maria Siddiqui",3,9,5,13,16,43,C-,5.1
+2021-ag-4003,"HASSAN SANDHU","Spring Semester 2021-22",1.225,STAT-114,"Introduction to Computing","Dr. Usman Tariq",4,4,5,0,19,28,D,4
+2021-ag-4003,"HASSAN SANDHU","Fall Semester 2021-22",1.6267,CH-211,"Organic Chemistry","Dr. Imran Ali",3,7,6,11,11,35,D+,3.9
+2021-ag-4003,"HASSAN SANDHU","Fall Semester 2021-22",1.6267,MATH-212,"Applied Statistics","Dr. Hassan Raza",3,8.5,6,0,14,29,D+,3.9
+2021-ag-4003,"HASSAN SANDHU","Fall Semester 2021-22",1.6267,STAT-213,"Introduction to Computing","Dr. Maria Siddiqui",4,10,6,13,17,46,C,8
+2021-ag-4003,"HASSAN SANDHU","Fall Semester 2021-22",1.6267,CS-214,"Calculus I","Dr. Usman Tariq",2,4,6,0,20,30,D+,2.6
+2021-ag-4003,"HASSAN SANDHU","Fall Semester 2021-22",1.6267,AG-215,"Soil Science","Dr. Nadia Bibi",3,5.5,6,15,23,50,C,6
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2022-23",1.3421,MATH-311,"Applied Statistics","Dr. Imran Ali",3,7,2,11,12,32,D+,3.9
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2022-23",1.3421,STAT-312,"Introduction to Computing","Dr. Hassan Raza",4,9,2,0,15,26,D,4
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2022-23",1.3421,CS-313,"Calculus I","Dr. Maria Siddiqui",2,9.5,2,13,18,43,C-,3.4
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2022-23",1.3421,AG-314,"Soil Science","Dr. Usman Tariq",3,4,2,0,21,27,D,3
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2022-23",1.3421,FE-315,"Plant Pathology","Dr. Nadia Bibi",3,6,2,15,24,47,C,6
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2022-23",1.3421,FST-316,"Food Microbiology","Dr. Abid Aslam Maan",4,6.5,2,0,27,36,D+,5.2
+2021-ag-4003,"HASSAN SANDHU","Spring Semester 2022-23",1.35,STAT-411,"Introduction to Computing","Dr. Imran Ali",4,7,3,11,13,34,D+,5.2
+2021-ag-4003,"HASSAN SANDHU","Spring Semester 2022-23",1.35,CS-412,"Calculus I","Dr. Hassan Raza",2,8,3,0,16,27,D,2
+2021-ag-4003,"HASSAN SANDHU","Spring Semester 2022-23",1.35,AG-413,"Soil Science","Dr. Maria Siddiqui",3,9,3,13,19,44,C-,5.1
+2021-ag-4003,"HASSAN SANDHU","Spring Semester 2022-23",1.35,FE-414,"Plant Pathology","Dr. Usman Tariq",3,4,3,0,22,29,D+,3.9
+2021-ag-4003,"HASSAN SANDHU","Fall Semester 2023-24",1.55,CS-511,"Calculus I","Dr. Imran Ali",2,7,4,11,14,36,D+,2.6
+2021-ag-4003,"HASSAN SANDHU","Fall Semester 2023-24",1.55,AG-512,"Soil Science","Dr. Hassan Raza",3,8.5,4,0,17,30,D+,3.9
+2021-ag-4003,"HASSAN SANDHU","Fall Semester 2023-24",1.55,FE-513,"Plant Pathology","Dr. Maria Siddiqui",3,10,4,13,20,47,C,6
+2021-ag-4003,"HASSAN SANDHU","Fall Semester 2023-24",1.55,FST-514,"Food Microbiology","Dr. Usman Tariq",4,4,4,0,23,31,D+,5.2
+2021-ag-4003,"HASSAN SANDHU","Fall Semester 2023-24",1.55,ENG-515,"English Composition","Dr. Nadia Bibi",2,5.5,4,15,26,51,C,4
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2023-24",1.6389,AG-611,"Soil Science","Dr. Imran Ali",3,7,5,11,15,38,C-,5.1
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2023-24",1.6389,FE-612,"Plant Pathology","Dr. Hassan Raza",3,9,5,0,18,32,D+,3.9
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2023-24",1.6389,FST-613,"Food Microbiology","Dr. Maria Siddiqui",4,9.5,5,13,21,49,C,8
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2023-24",1.6389,ENG-614,"English Composition","Dr. Usman Tariq",2,4,5,0,24,33,D+,2.6
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2023-24",1.6389,CH-615,"Crop Production","Dr. Nadia Bibi",3,6,5,15,27,53,C+,6.9
+2021-ag-4003,"HASSAN SANDHU","Winter Semester 2023-24",1.6389,MATH-616,"Food Process Engineering","Dr. Abid Aslam Maan",3,6.5,5,0,12,24,D,3
+2022-ag-4004,"USMAN RAZA","Spring Semester 2022-23",1.5286,CH-111,"Organic Chemistry","Dr. Hassan Raza",2,8,6,12,10,36,D+,2.6
+2022-ag-4004,"USMAN RAZA","Spring Semester 2022-23",1.5286,MATH-112,"Applied Statistics","Dr. Maria Siddiqui",3,9,6,0,14,29,D+,3.9
+2022-ag-4004,"USMAN RAZA","Spring Semester 2022-23",1.5286,STAT-113,"Introduction to Computing","Dr. Usman Tariq",3,4,6,14,18,42,C-,5.1
+2022-ag-4004,"USMAN RAZA","Spring Semester 2022-23",1.5286,CS-114,"Calculus I","Dr. Nadia Bibi",4,5,6,0,22,33,D+,5.2
+2022-ag-4004,"USMAN RAZA","Spring Semester 2022-23",1.5286,AG-115,"Soil Science","Dr. Abid Aslam Maan",2,6,6,16,26,54,C+,4.6
+2022-ag-4004,"USMAN RAZA","Fall Semester 2022-23",1.4056,MATH-211,"Applied Statistics","Dr. Hassan Raza",3,8,2,12,11,33,D+,3.9
+2022-ag-4004,"USMAN RAZA","Fall Semester 2022-23",1.4056,STAT-212,"Introduction to Computing","Dr. Maria Siddiqui",3,9.5,2,0,15,27,D,3
+2022-ag-4004,"USMAN RAZA","Fall Semester 2022-23",1.4056,CS-213,"Calculus I","Dr. Usman Tariq",4,5,2,14,19,40,C-,6.8
+2022-ag-4004,"USMAN RAZA","Fall Semester 2022-23",1.4056,AG-214,"Soil Science","Dr. Nadia Bibi",2,5,2,0,23,30,D+,2.6
+2022-ag-4004,"USMAN RAZA","Fall Semester 2022-23",1.4056,FE-215,"Plant Pathology","Dr. Abid Aslam Maan",3,6.5,2,16,27,52,C,6
+2022-ag-4004,"USMAN RAZA","Fall Semester 2022-23",1.4056,FST-216,"Food Microbiology","Dr. Sana Ullah",3,8,2,0,13,23,D,3
+2022-ag-4004,"USMAN RAZA","Winter Semester 2023-24",1.3667,STAT-311,"Introduction to Computing","Dr. Hassan Raza",3,8,3,12,12,35,D+,3.9
+2022-ag-4004,"USMAN RAZA","Winter Semester 2023-24",1.3667,CS-312,"Calculus I","Dr. Maria Siddiqui",4,10,3,0,16,29,D+,5.2
+2022-ag-4004,"USMAN RAZA","Winter Semester 2023-24",1.3667,AG-313,"Soil Science","Dr. Usman Tariq",2,4.5,3,14,20,42,C-,3.4
+2022-ag-4004,"USMAN RAZA","Winter Semester 2023-24",1.3667,FE-314,"Plant Pathology","Dr. Nadia Bibi",3,5,3,0,24,32,D+,3.9
+2022-ag-4004,"USMAN RAZA","Spring Semester 2023-24",1.575,CS-411,"Calculus I","Dr. Hassan Raza",4,8,4,12,13,37,C-,6.8
+2022-ag-4004,"USMAN RAZA","Spring Semester 2023-24",1.575,AG-412,"Soil Science","Dr. Maria Siddiqui",2,9,4,0,17,30,D+,2.6
+2022-ag-4004,"USMAN RAZA","Spring Semester 2023-24",1.575,FE-413,"Plant Pathology","Dr. Usman Tariq",3,4,4,14,21,43,C-,5.1
+2022-ag-4004,"USMAN RAZA","Spring Semester 2023-24",1.575,FST-414,"Food Microbiology","Dr. Nadia Bibi",3,5,4,0,25,34,D+,3.9
+2022-ag-4004,"USMAN RAZA","Spring Semester 2023-24",1.575,ENG-415,"English Composition","Dr. Abid Aslam Maan",4,6,4,16,11,37,C-,6.8
+2022-ag-4004,"USMAN RAZA","Fall Semester 2024-25",1.5176,AG-511,"Soil Science","Dr. Hassan Raza",2,8,5,12,14,39,C-,3.4
+2022-ag-4004,"USMAN RAZA","Fall Semester 2024-25",1.5176,FE-512,"Plant Pathology","Dr. Maria Siddiqui",3,9.5,5,0,18,33,D+,3.9
+2022-ag-4004,"USMAN RAZA","Fall Semester 2024-25",1.5176,FST-513,"Food Microbiology","Dr. Usman Tariq",3,5,5,14,22,46,C,6
+2022-ag-4004,"USMAN RAZA","Fall Semester 2024-25",1.5176,ENG-514,"English Composition","Dr. Nadia Bibi",4,5,5,0,26,36,D+,5.2
+2022-ag-4004,"USMAN RAZA","Fall Semester 2024-25",1.5176,CH-515,"Crop Production","Dr. Abid Aslam Maan",2,6.5,5,16,12,40,C-,3.4
+2022-ag-4004,"USMAN RAZA","Fall Semester 2024-25",1.5176,MATH-516,"Food Process Engineering","Dr. Sana Ullah",3,8,5,0,16,29,D+,3.9
+2022-ag-4004,"USMAN RAZA","Winter Semester 2024-25",1.7,FE-611,"Plant Pathology","Dr. Hassan Raza",3,8,6,12,15,41,C-,5.1
+2022-ag-4004,"USMAN RAZA","Winter Semester 2024-25",1.7,FST-612,"Food Microbiology","Dr. Maria Siddiqui",3,10,6,0,19,35,D+,3.9
+2022-ag-4004,"USMAN RAZA","Winter Semester 2024-25",1.7,ENG-613,"English Composition","Dr. Usman Tariq",4,4.5,6,14,23,48,C,8
+2022-ag-4004,"USMAN RAZA","Winter Semester 2024-25",1.7,CH-614,"Crop Production","Dr. Nadia Bibi",2,5,6,0,27,38,C-,3.4
+2022-ag-4004,"USMAN RAZA","Spring Semester 2025-26",1.4533,FST-711,"Food Microbiology","Dr. Hassan Raza",3,8,2,12,16,38,C-,5.1
+2022-ag-4004,"USMAN RAZA","Spring Semester 2025-26",1.4533,ENG-712,"English Composition","Dr. Maria Siddiqui",4,9,2,0,20,31,D+,5.2
+2022-ag-4004,"USMAN RAZA","Spring Semester 2025-26",1.4533,CH-713,"Crop Production","Dr. Usman Tariq",2,4,2,14,24,44,C-,3.4
+2022-ag-4004,"USMAN RAZA","Spring Semester 2025-26",1.4533,MATH-714,"Food Process Engineering","Dr. Nadia Bibi",3,5,2,0,10,17,D,3
+2022-ag-4004,"USMAN RAZA","Spring Semester 2025-26",1.4533,STAT-715,"Engineering Properties of Foods","Dr. Abid Aslam Maan",3,6,2,16,14,38,C-,5.1
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2018-19",1.3118,MATH-111,"Applied Statistics","Dr. Maria Siddiqui",2,9,2,13,10,34,D+,2.6
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2018-19",1.3118,STAT-112,"Introduction to Computing","Dr. Usman Tariq",3,4,2,0,15,21,D,3
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2018-19",1.3118,CS-113,"Calculus I","Dr. Nadia Bibi",3,5,2,15,20,42,C-,5.1
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2018-19",1.3118,AG-114,"Soil Science","Dr. Abid Aslam Maan",4,6,2,0,25,33,D+,5.2
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2018-19",1.3118,FE-115,"Plant Pathology","Dr. Sana Ullah",2,7,2,17,12,38,C-,3.4
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2018-19",1.3118,FST-116,"Food Microbiology","Dr. Ayesha Khan",3,8,2,0,17,27,D,3
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2018-19",1.4583,STAT-211,"Introduction to Computing","Dr. Maria Siddiqui",3,9,3,13,11,36,D+,3.9
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2018-19",1.4583,CS-212,"Calculus I","Dr. Usman Tariq",3,4.5,3,0,16,24,D,3
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2018-19",1.4583,AG-213,"Soil Science","Dr. Nadia Bibi",4,6,3,15,21,45,C,8
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2018-19",1.4583,FE-214,"Plant Pathology","Dr. Abid Aslam Maan",2,6,3,0,26,35,D+,2.6
+2018-ag-4005,"BILAL HASSAN","Winter Semester 2019-20",1.5533,CS-311,"Calculus I","Dr. Maria Siddiqui",3,9,4,13,12,38,C-,5.1
+2018-ag-4005,"BILAL HASSAN","Winter Semester 2019-20",1.5533,AG-312,"Soil Science","Dr. Usman Tariq",4,5,4,0,17,26,D,4
+2018-ag-4005,"BILAL HASSAN","Winter Semester 2019-20",1.5533,FE-313,"Plant Pathology","Dr. Nadia Bibi",2,5.5,4,15,22,47,C,4
+2018-ag-4005,"BILAL HASSAN","Winter Semester 2019-20",1.5533,FST-314,"Food Microbiology","Dr. Abid Aslam Maan",3,6,4,0,27,37,C-,5.1
+2018-ag-4005,"BILAL HASSAN","Winter Semester 2019-20",1.5533,ENG-315,"English Composition","Dr. Sana Ullah",3,8,4,17,14,43,C-,5.1
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2019-20",1.5111,AG-411,"Soil Science","Dr. Maria Siddiqui",4,9,5,13,13,40,C-,6.8
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2019-20",1.5111,FE-412,"Plant Pathology","Dr. Usman Tariq",2,4,5,0,18,27,D,2
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2019-20",1.5111,FST-413,"Food Microbiology","Dr. Nadia Bibi",3,5,5,15,23,48,C,6
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2019-20",1.5111,ENG-414,"English Composition","Dr. Abid Aslam Maan",3,6,5,0,10,21,D,3
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2019-20",1.5111,CH-415,"Crop Production","Dr. Sana Ullah",4,7,5,17,15,44,C-,6.8
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2019-20",1.5111,MATH-416,"Food Process Engineering","Dr. Ayesha Khan",2,8,5,0,20,33,D+,2.6
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2020-21",1.4417,FE-511,"Plant Pathology","Dr. Maria Siddiqui",2,9,6,13,14,42,C-,3.4
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2020-21",1.4417,FST-512,"Food Microbiology","Dr. Usman Tariq",3,4.5,6,0,19,30,D+,3.9
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2020-21",1.4417,ENG-513,"English Composition","Dr. Nadia Bibi",3,6,6,15,24,51,C,6
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2020-21",1.4417,CH-514,"Crop Production","Dr. Abid Aslam Maan",4,6,6,0,11,23,D,4
+2018-ag-4005,"BILAL HASSAN","Winter Semester 2020-21",1.5467,FST-611,"Food Microbiology","Dr. Maria Siddiqui",3,9,2,13,15,39,C-,5.1
+2018-ag-4005,"BILAL HASSAN","Winter Semester 2020-21",1.5467,ENG-612,"English Composition","Dr. Usman Tariq",3,5,2,0,20,27,D,3
+2018-ag-4005,"BILAL HASSAN","Winter Semester 2020-21",1.5467,CH-613,"Crop Production","Dr. Nadia Bibi",4,5.5,2,15,25,48,C,8
+2018-ag-4005,"BILAL HASSAN","Winter Semester 2020-21",1.5467,MATH-614,"Food Process Engineering","Dr. Abid Aslam Maan",2,6,2,0,12,20,D,2
+2018-ag-4005,"BILAL HASSAN","Winter Semester 2020-21",1.5467,STAT-615,"Engineering Properties of Foods","Dr. Sana Ullah",3,8,2,17,17,44,C-,5.1
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2021-22",1.4368,ENG-711,"English Composition","Dr. Maria Siddiqui",3,9,3,13,16,41,C-,5.1
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2021-22",1.4368,CH-712,"Crop Production","Dr. Usman Tariq",4,4,3,0,21,28,D,4
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2021-22",1.4368,MATH-713,"Food Process Engineering","Dr. Nadia Bibi",2,5,3,15,26,49,C,4
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2021-22",1.4368,STAT-714,"Engineering Properties of Foods","Dr. Abid Aslam Maan",3,6,3,0,13,22,D,3
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2021-22",1.4368,CS-715,"Technical Writing","Dr. Sana Ullah",3,7,3,17,18,45,C,6
+2018-ag-4005,"BILAL HASSAN","Spring Semester 2021-22",1.4368,AG-716,"Organic Chemistry","Dr. Ayesha Khan",4,8,3,0,23,34,D+,5.2
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2021-22",1.5333,CH-811,"Crop Production","Dr. Maria Siddiqui",4,9,4,13,17,43,C-,6.8
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2021-22",1.5333,MATH-812,"Food Process Engineering","Dr. Usman Tariq",2,4.5,4,0,22,31,D+,2.6
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2021-22",1.5333,STAT-813,"Engineering Properties of Foods","Dr. Nadia Bibi",3,6,4,15,27,52,C,6
+2018-ag-4005,"BILAL HASSAN","Fall Semester 2021-22",1.5333,CS-814,"Technical Writing","Dr. Abid Aslam Maan",3,6,4,0,14,24,D,3
+2019-ag-4006,"HAMZA CHEEMA","Spring Semester 2019-20",1.3,STAT-111,"Introduction to Computing","Dr. Usman Tariq",2,4,3,14,10,31,D+,2.6
+2019-ag-4006,"HAMZA CHEEMA","Spring Semester 2019-20",1.3,CS-112,"Calculus I","Dr. Nadia Bibi",3,5,3,0,16,24,D,3
+2019-ag-4006,"HAMZA CHEEMA","Spring Semester 2019-20",1.3,AG-113,"Soil Science","Dr. Abid Aslam Maan",3,6,3,16,22,47,C,6
+2019-ag-4006,"HAMZA CHEEMA","Spring Semester 2019-20",1.3,FE-114,"Plant Pathology","Dr. Sana Ullah",4,7,3,0,10,20,D,4
+2019-ag-4006,"HAMZA CHEEMA","Fall Semester 2019-20",1.4667,CS-211,"Calculus I","Dr. Usman Tariq",3,4,4,14,11,33,D+,3.9
+2019-ag-4006,"HAMZA CHEEMA","Fall Semester 2019-20",1.4667,AG-212,"Soil Science","Dr. Nadia Bibi",3,5.5,4,0,17,27,D,3
+2019-ag-4006,"HAMZA CHEEMA","Fall Semester 2019-20",1.4667,FE-213,"Plant Pathology","Dr. Abid Aslam Maan",4,7,4,16,23,50,C,8
+2019-ag-4006,"HAMZA CHEEMA","Fall Semester 2019-20",1.4667,FST-214,"Food Microbiology","Dr. Sana Ullah",2,7,4,0,11,22,D,2
+2019-ag-4006,"HAMZA CHEEMA","Fall Semester 2019-20",1.4667,ENG-215,"English Composition","Dr. Ayesha Khan",3,8.5,4,8,17,38,C-,5.1
+2019-ag-4006,"HAMZA CHEEMA","Winter Semester 2020-21",1.4737,AG-311,"Soil Science","Dr. Usman Tariq",3,4,5,14,12,35,D+,3.9
+2019-ag-4006,"HAMZA CHEEMA","Winter Semester 2020-21",1.4737,FE-312,"Plant Pathology","Dr. Nadia Bibi",4,6,5,0,18,29,D+,5.2
+2019-ag-4006,"HAMZA CHEEMA","Winter Semester 2020-21",1.4737,FST-313,"Food Microbiology","Dr. Abid Aslam Maan",2,6.5,5,16,24,52,C,4
+2019-ag-4006,"HAMZA CHEEMA","Winter Semester 2020-21",1.4737,ENG-314,"English Composition","Dr. Sana Ullah",3,7,5,0,12,24,D,3
+2019-ag-4006,"HAMZA CHEEMA","Winter Semester 2020-21",1.4737,CH-315,"Crop Production","Dr. Ayesha Khan",3,9,5,8,18,40,C-,5.1
+2019-ag-4006,"HAMZA CHEEMA","Winter Semester 2020-21",1.4737,MATH-316,"Food Process Engineering","Dr. Imran Ali",4,9.5,5,0,24,39,C-,6.8
+2020-ag-4007,"SAEED MALIK","Spring Semester 2020-21",1.3571,CS-111,"Calculus I","Dr. Nadia Bibi",2,5,4,15,10,34,D+,2.6
+2020-ag-4007,"SAEED MALIK","Spring Semester 2020-21",1.3571,AG-112,"Soil Science","Dr. Abid Aslam Maan",3,6,4,0,17,27,D,3
+2020-ag-4007,"SAEED MALIK","Spring Semester 2020-21",1.3571,FE-113,"Plant Pathology","Dr. Sana Ullah",3,7,4,17,24,52,C,6
+2020-ag-4007,"SAEED MALIK","Spring Semester 2020-21",1.3571,FST-114,"Food Microbiology","Dr. Ayesha Khan",4,8,4,0,13,25,D,4
+2020-ag-4007,"SAEED MALIK","Spring Semester 2020-21",1.3571,ENG-115,"English Composition","Dr. Imran Ali",2,9,4,9,20,42,C-,3.4
+2020-ag-4007,"SAEED MALIK","Fall Semester 2020-21",1.5556,AG-211,"Soil Science","Dr. Nadia Bibi",3,5,5,15,11,36,D+,3.9
+2020-ag-4007,"SAEED MALIK","Fall Semester 2020-21",1.5556,FE-212,"Plant Pathology","Dr. Abid Aslam Maan",3,6.5,5,0,18,30,D+,3.9
+2020-ag-4007,"SAEED MALIK","Fall Semester 2020-21",1.5556,FST-213,"Food Microbiology","Dr. Sana Ullah",4,8,5,17,25,55,C+,9.2
+2020-ag-4007,"SAEED MALIK","Fall Semester 2020-21",1.5556,ENG-214,"English Composition","Dr. Ayesha Khan",2,8,5,0,14,27,D,2
+2020-ag-4007,"SAEED MALIK","Fall Semester 2020-21",1.5556,CH-215,"Crop Production","Dr. Imran Ali",3,9.5,5,9,21,45,C,6
+2020-ag-4007,"SAEED MALIK","Fall Semester 2020-21",1.5556,MATH-216,"Food Process Engineering","Dr. Hassan Raza",3,5,5,0,10,20,D,3
+2020-ag-4007,"SAEED MALIK","Winter Semester 2021-22",1.5667,FE-311,"Plant Pathology","Dr. Nadia Bibi",3,5,6,15,12,38,C-,5.1
+2020-ag-4007,"SAEED MALIK","Winter Semester 2021-22",1.5667,FST-312,"Food Microbiology","Dr. Abid Aslam Maan",4,7,6,0,19,32,D+,5.2
+2020-ag-4007,"SAEED MALIK","Winter Semester 2021-22",1.5667,ENG-313,"English Composition","Dr. Sana Ullah",2,7.5,6,17,26,57,C+,4.6
+2020-ag-4007,"SAEED MALIK","Winter Semester 2021-22",1.5667,CH-314,"Crop Production","Dr. Ayesha Khan",3,8,6,0,15,29,D+,3.9
+2020-ag-4007,"SAEED MALIK","Spring Semester 2021-22",1.4938,FST-411,"Food Microbiology","Dr. Nadia Bibi",4,5,2,15,13,35,D+,5.2
+2020-ag-4007,"SAEED MALIK","Spring Semester 2021-22",1.4938,ENG-412,"English Composition","Dr. Abid Aslam Maan",2,6,2,0,20,28,D,2
+2020-ag-4007,"SAEED MALIK","Spring Semester 2021-22",1.4938,CH-413,"Crop Production","Dr. Sana Ullah",3,7,2,17,27,53,C+,6.9
+2020-ag-4007,"SAEED MALIK","Spring Semester 2021-22",1.4938,MATH-414,"Food Process Engineering","Dr. Ayesha Khan",3,8,2,0,16,26,D,3
+2020-ag-4007,"SAEED MALIK","Spring Semester 2021-22",1.4938,STAT-415,"Engineering Properties of Foods","Dr. Imran Ali",4,9,2,9,23,43,C-,6.8
+2021-ag-4008,"OMAR AHMED","Spring Semester 2021-22",1.4647,AG-111,"Soil Science","Dr. Abid Aslam Maan",2,6,5,16,10,37,C-,3.4
+2021-ag-4008,"OMAR AHMED","Spring Semester 2021-22",1.4647,FE-112,"Plant Pathology","Dr. Sana Ullah",3,7,5,0,18,30,D+,3.9
+2021-ag-4008,"OMAR AHMED","Spring Semester 2021-22",1.4647,FST-113,"Food Microbiology","Dr. Ayesha Khan",3,8,5,8,26,47,C,6
+2021-ag-4008,"OMAR AHMED","Spring Semester 2021-22",1.4647,ENG-114,"English Composition","Dr. Imran Ali",4,9,5,0,16,30,D+,5.2
+2021-ag-4008,"OMAR AHMED","Spring Semester 2021-22",1.4647,CH-115,"Crop Production","Dr. Hassan Raza",2,4,5,10,24,43,C-,3.4
+2021-ag-4008,"OMAR AHMED","Spring Semester 2021-22",1.4647,MATH-116,"Food Process Engineering","Dr. Maria Siddiqui",3,5,5,0,14,24,D,3
+2021-ag-4008,"OMAR AHMED","Fall Semester 2021-22",1.6333,FE-211,"Plant Pathology","Dr. Abid Aslam Maan",3,6,6,16,11,39,C-,5.1
+2021-ag-4008,"OMAR AHMED","Fall Semester 2021-22",1.6333,FST-212,"Food Microbiology","Dr. Sana Ullah",3,7.5,6,0,19,33,D+,3.9
+2021-ag-4008,"OMAR AHMED","Fall Semester 2021-22",1.6333,ENG-213,"English Composition","Dr. Ayesha Khan",4,9,6,8,27,50,C,8
+2021-ag-4008,"OMAR AHMED","Fall Semester 2021-22",1.6333,CH-214,"Crop Production","Dr. Imran Ali",2,9,6,0,17,32,D+,2.6
+2021-ag-4008,"OMAR AHMED","Winter Semester 2022-23",1.38,FST-311,"Food Microbiology","Dr. Abid Aslam Maan",3,6,2,16,12,36,D+,3.9
+2021-ag-4008,"OMAR AHMED","Winter Semester 2022-23",1.38,ENG-312,"English Composition","Dr. Sana Ullah",4,8,2,0,20,30,D+,5.2
+2021-ag-4008,"OMAR AHMED","Winter Semester 2022-23",1.38,CH-313,"Crop Production","Dr. Ayesha Khan",2,8.5,2,8,10,29,D+,2.6
+2021-ag-4008,"OMAR AHMED","Winter Semester 2022-23",1.38,MATH-314,"Food Process Engineering","Dr. Imran Ali",3,9,2,0,18,29,D+,3.9
+2021-ag-4008,"OMAR AHMED","Winter Semester 2022-23",1.38,STAT-315,"Engineering Properties of Foods","Dr. Hassan Raza",3,5,2,10,26,43,C-,5.1
+2021-ag-4008,"OMAR AHMED","Spring Semester 2022-23",1.4444,ENG-411,"English Composition","Dr. Abid Aslam Maan",4,6,3,16,13,38,C-,6.8
+2021-ag-4008,"OMAR AHMED","Spring Semester 2022-23",1.4444,CH-412,"Crop Production","Dr. Sana Ullah",2,7,3,0,21,31,D+,2.6
+2021-ag-4008,"OMAR AHMED","Spring Semester 2022-23",1.4444,MATH-413,"Food Process Engineering","Dr. Ayesha Khan",3,8,3,8,11,30,D+,3.9
+2021-ag-4008,"OMAR AHMED","Spring Semester 2022-23",1.4444,STAT-414,"Engineering Properties of Foods","Dr. Imran Ali",3,9,3,0,19,31,D+,3.9
+2021-ag-4008,"OMAR AHMED","Spring Semester 2022-23",1.4444,CS-415,"Technical Writing","Dr. Hassan Raza",4,4,3,10,27,44,C-,6.8
+2021-ag-4008,"OMAR AHMED","Spring Semester 2022-23",1.4444,AG-416,"Organic Chemistry","Dr. Maria Siddiqui",2,5,3,0,17,25,D,2
+2021-ag-4008,"OMAR AHMED","Fall Semester 2023-24",1.3667,CH-511,"Crop Production","Dr. Abid Aslam Maan",2,6,4,16,14,40,C-,3.4
+2021-ag-4008,"OMAR AHMED","Fall Semester 2023-24",1.3667,MATH-512,"Food Process Engineering","Dr. Sana Ullah",3,7.5,4,0,22,34,D+,3.9
+2021-ag-4008,"OMAR AHMED","Fall Semester 2023-24",1.3667,STAT-513,"Engineering Properties of Foods","Dr. Ayesha Khan",3,9,4,8,12,33,D+,3.9
+2021-ag-4008,"OMAR AHMED","Fall Semester 2023-24",1.3667,CS-514,"Technical Writing","Dr. Imran Ali",4,9,4,0,20,33,D+,5.2
+2022-ag-4009,"ZAIN BUTT","Spring Semester 2022-23",1.3667,FE-111,"Plant Pathology","Dr. Sana Ullah",2,7,6,17,10,40,C-,3.4
+2022-ag-4009,"ZAIN BUTT","Spring Semester 2022-23",1.3667,FST-112,"Food Microbiology","Dr. Ayesha Khan",3,8,6,0,19,33,D+,3.9
+2022-ag-4009,"ZAIN BUTT","Spring Semester 2022-23",1.3667,ENG-113,"English Composition","Dr. Imran Ali",3,9,6,9,10,34,D+,3.9
+2022-ag-4009,"ZAIN BUTT","Spring Semester 2022-23",1.3667,CH-114,"Crop Production","Dr. Hassan Raza",4,4,6,0,19,29,D+,5.2
+2022-ag-4009,"ZAIN BUTT","Fall Semester 2022-23",1.34,FST-211,"Food Microbiology","Dr. Sana Ullah",3,7,2,17,11,37,C-,5.1
+2022-ag-4009,"ZAIN BUTT","Fall Semester 2022-23",1.34,ENG-212,"English Composition","Dr. Ayesha Khan",3,8.5,2,0,20,31,D+,3.9
+2022-ag-4009,"ZAIN BUTT","Fall Semester 2022-23",1.34,CH-213,"Crop Production","Dr. Imran Ali",4,10,2,9,11,32,D+,5.2
+2022-ag-4009,"ZAIN BUTT","Fall Semester 2022-23",1.34,MATH-214,"Food Process Engineering","Dr. Hassan Raza",2,4,2,0,20,26,D,2
+2022-ag-4009,"ZAIN BUTT","Fall Semester 2022-23",1.34,STAT-215,"Engineering Properties of Foods","Dr. Maria Siddiqui",3,5.5,2,11,11,30,D+,3.9
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2023-24",1.3158,ENG-311,"English Composition","Dr. Sana Ullah",3,7,3,17,12,39,C-,5.1
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2023-24",1.3158,CH-312,"Crop Production","Dr. Ayesha Khan",4,9,3,0,21,33,D+,5.2
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2023-24",1.3158,MATH-313,"Food Process Engineering","Dr. Imran Ali",2,9.5,3,9,12,34,D+,2.6
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2023-24",1.3158,STAT-314,"Engineering Properties of Foods","Dr. Hassan Raza",3,4,3,0,21,28,D,3
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2023-24",1.3158,CS-315,"Technical Writing","Dr. Maria Siddiqui",3,6,3,11,12,32,D+,3.9
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2023-24",1.3158,AG-316,"Organic Chemistry","Dr. Usman Tariq",4,6.5,3,0,21,31,D+,5.2
+2022-ag-4009,"ZAIN BUTT","Spring Semester 2023-24",1.4333,CH-411,"Crop Production","Dr. Sana Ullah",4,7,4,17,13,41,C-,6.8
+2022-ag-4009,"ZAIN BUTT","Spring Semester 2023-24",1.4333,MATH-412,"Food Process Engineering","Dr. Ayesha Khan",2,8,4,0,22,34,D+,2.6
+2022-ag-4009,"ZAIN BUTT","Spring Semester 2023-24",1.4333,STAT-413,"Engineering Properties of Foods","Dr. Imran Ali",3,9,4,9,13,35,D+,3.9
+2022-ag-4009,"ZAIN BUTT","Spring Semester 2023-24",1.4333,CS-414,"Technical Writing","Dr. Hassan Raza",3,4,4,0,22,30,D+,3.9
+2022-ag-4009,"ZAIN BUTT","Fall Semester 2024-25",1.5286,MATH-511,"Food Process Engineering","Dr. Sana Ullah",2,7,5,17,14,43,C-,3.4
+2022-ag-4009,"ZAIN BUTT","Fall Semester 2024-25",1.5286,STAT-512,"Engineering Properties of Foods","Dr. Ayesha Khan",3,8.5,5,0,23,37,C-,5.1
+2022-ag-4009,"ZAIN BUTT","Fall Semester 2024-25",1.5286,CS-513,"Technical Writing","Dr. Imran Ali",3,10,5,9,14,38,C-,5.1
+2022-ag-4009,"ZAIN BUTT","Fall Semester 2024-25",1.5286,AG-514,"Organic Chemistry","Dr. Hassan Raza",4,4,5,0,23,32,D+,5.2
+2022-ag-4009,"ZAIN BUTT","Fall Semester 2024-25",1.5286,FE-515,"Applied Statistics","Dr. Maria Siddiqui",2,5.5,5,11,14,36,D+,2.6
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2024-25",1.7056,STAT-611,"Engineering Properties of Foods","Dr. Sana Ullah",3,7,6,17,15,45,C,6
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2024-25",1.7056,CS-612,"Technical Writing","Dr. Ayesha Khan",3,9,6,0,24,39,C-,5.1
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2024-25",1.7056,AG-613,"Organic Chemistry","Dr. Imran Ali",4,9.5,6,9,15,40,C-,6.8
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2024-25",1.7056,FE-614,"Applied Statistics","Dr. Hassan Raza",2,4,6,0,24,34,D+,2.6
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2024-25",1.7056,FST-615,"Introduction to Computing","Dr. Maria Siddiqui",3,6,6,11,15,38,C-,5.1
+2022-ag-4009,"ZAIN BUTT","Winter Semester 2024-25",1.7056,ENG-616,"Calculus I","Dr. Usman Tariq",3,6.5,6,0,24,37,C-,5.1
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2018-19",1.1929,FST-111,"Food Microbiology","Dr. Ayesha Khan",2,8,2,8,10,28,D,2
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2018-19",1.1929,ENG-112,"English Composition","Dr. Imran Ali",3,9,2,0,20,31,D+,3.9
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2018-19",1.1929,CH-113,"Crop Production","Dr. Hassan Raza",3,4,2,10,12,28,D,3
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2018-19",1.1929,MATH-114,"Food Process Engineering","Dr. Maria Siddiqui",4,5,2,0,22,29,D+,5.2
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2018-19",1.1929,STAT-115,"Engineering Properties of Foods","Dr. Usman Tariq",2,6,2,12,14,34,D+,2.6
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2018-19",1.3667,ENG-211,"English Composition","Dr. Ayesha Khan",3,8,3,8,11,30,D+,3.9
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2018-19",1.3667,CH-212,"Crop Production","Dr. Imran Ali",3,9.5,3,0,21,34,D+,3.9
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2018-19",1.3667,MATH-213,"Food Process Engineering","Dr. Hassan Raza",4,5,3,10,13,31,D+,5.2
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2018-19",1.3667,STAT-214,"Engineering Properties of Foods","Dr. Maria Siddiqui",2,5,3,0,23,31,D+,2.6
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2018-19",1.3667,CS-215,"Technical Writing","Dr. Usman Tariq",3,6.5,3,12,15,37,C-,5.1
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2018-19",1.3667,AG-216,"Organic Chemistry","Dr. Nadia Bibi",3,8,3,0,25,36,D+,3.9
+2018-ag-4010,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3,CH-311,"Crop Production","Dr. Ayesha Khan",3,8,4,8,12,32,D+,3.9
+2018-ag-4010,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3,MATH-312,"Food Process Engineering","Dr. Imran Ali",4,10,4,0,22,36,D+,5.2
+2018-ag-4010,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3,STAT-313,"Engineering Properties of Foods","Dr. Hassan Raza",2,4.5,4,10,14,33,D+,2.6
+2018-ag-4010,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3,CS-314,"Technical Writing","Dr. Maria Siddiqui",3,5,4,0,24,33,D+,3.9
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2019-20",1.45,MATH-411,"Food Process Engineering","Dr. Ayesha Khan",4,8,5,8,13,34,D+,5.2
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2019-20",1.45,STAT-412,"Engineering Properties of Foods","Dr. Imran Ali",2,9,5,0,23,37,C-,3.4
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2019-20",1.45,CS-413,"Technical Writing","Dr. Hassan Raza",3,4,5,10,15,34,D+,3.9
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2019-20",1.45,AG-414,"Organic Chemistry","Dr. Maria Siddiqui",3,5,5,0,25,35,D+,3.9
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2019-20",1.45,FE-415,"Applied Statistics","Dr. Usman Tariq",4,6,5,12,17,40,C-,6.8
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5294,STAT-511,"Engineering Properties of Foods","Dr. Ayesha Khan",2,8,6,8,14,36,D+,2.6
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5294,CS-512,"Technical Writing","Dr. Imran Ali",3,9.5,6,0,24,40,C-,5.1
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5294,AG-513,"Organic Chemistry","Dr. Hassan Raza",3,5,6,10,16,37,C-,5.1
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5294,FE-514,"Applied Statistics","Dr. Maria Siddiqui",4,5,6,0,26,37,C-,6.8
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5294,FST-515,"Introduction to Computing","Dr. Usman Tariq",2,6.5,6,12,18,43,C-,3.4
+2018-ag-4010,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5294,ENG-516,"Calculus I","Dr. Nadia Bibi",3,8,6,0,10,24,D,3
+2018-ag-4010,"MUHAMMAD KHAN","Winter Semester 2020-21",1.4,CS-611,"Technical Writing","Dr. Ayesha Khan",3,8,2,8,15,33,D+,3.9
+2018-ag-4010,"MUHAMMAD KHAN","Winter Semester 2020-21",1.4,AG-612,"Organic Chemistry","Dr. Imran Ali",3,10,2,0,25,37,C-,5.1
+2018-ag-4010,"MUHAMMAD KHAN","Winter Semester 2020-21",1.4,FE-613,"Applied Statistics","Dr. Hassan Raza",4,4.5,2,10,17,34,D+,5.2
+2018-ag-4010,"MUHAMMAD KHAN","Winter Semester 2020-21",1.4,FST-614,"Introduction to Computing","Dr. Maria Siddiqui",2,5,2,0,27,34,D+,2.6
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2021-22",1.4267,AG-711,"Organic Chemistry","Dr. Ayesha Khan",3,8,3,8,16,35,D+,3.9
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2021-22",1.4267,FE-712,"Applied Statistics","Dr. Imran Ali",4,9,3,0,26,38,C-,6.8
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2021-22",1.4267,FST-713,"Introduction to Computing","Dr. Hassan Raza",2,4,3,10,18,35,D+,2.6
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2021-22",1.4267,ENG-714,"Calculus I","Dr. Maria Siddiqui",3,5,3,0,10,18,D,3
+2018-ag-4010,"MUHAMMAD KHAN","Spring Semester 2021-22",1.4267,CH-715,"Soil Science","Dr. Usman Tariq",3,6,3,12,20,41,C-,5.1
+2019-ag-4011,"AHMAD ALI","Spring Semester 2019-20",1.2412,ENG-111,"English Composition","Dr. Imran Ali",2,9,3,9,10,31,D+,2.6
+2019-ag-4011,"AHMAD ALI","Spring Semester 2019-20",1.2412,CH-112,"Crop Production","Dr. Hassan Raza",3,4,3,0,21,28,D,3
+2019-ag-4011,"AHMAD ALI","Spring Semester 2019-20",1.2412,MATH-113,"Food Process Engineering","Dr. Maria Siddiqui",3,5,3,11,14,33,D+,3.9
+2019-ag-4011,"AHMAD ALI","Spring Semester 2019-20",1.2412,STAT-114,"Engineering Properties of Foods","Dr. Usman Tariq",4,6,3,0,25,34,D+,5.2
+2019-ag-4011,"AHMAD ALI","Spring Semester 2019-20",1.2412,CS-115,"Technical Writing","Dr. Nadia Bibi",2,7,3,13,18,41,C-,3.4
+2019-ag-4011,"AHMAD ALI","Spring Semester 2019-20",1.2412,AG-116,"Organic Chemistry","Dr. Abid Aslam Maan",3,8,3,0,11,22,D,3
+2019-ag-4011,"AHMAD ALI","Fall Semester 2019-20",1.3,CH-211,"Crop Production","Dr. Imran Ali",3,9,4,9,11,33,D+,3.9
+2019-ag-4011,"AHMAD ALI","Fall Semester 2019-20",1.3,MATH-212,"Food Process Engineering","Dr. Hassan Raza",3,4.5,4,0,22,31,D+,3.9
+2019-ag-4011,"AHMAD ALI","Fall Semester 2019-20",1.3,STAT-213,"Engineering Properties of Foods","Dr. Maria Siddiqui",4,6,4,11,15,36,D+,5.2
+2019-ag-4011,"AHMAD ALI","Fall Semester 2019-20",1.3,CS-214,"Technical Writing","Dr. Usman Tariq",2,6,4,0,26,36,D+,2.6
+2019-ag-4011,"AHMAD ALI","Winter Semester 2020-21",1.5733,MATH-311,"Food Process Engineering","Dr. Imran Ali",3,9,5,9,12,35,D+,3.9
+2019-ag-4011,"AHMAD ALI","Winter Semester 2020-21",1.5733,STAT-312,"Engineering Properties of Foods","Dr. Hassan Raza",4,5,5,0,23,33,D+,5.2
+2019-ag-4011,"AHMAD ALI","Winter Semester 2020-21",1.5733,CS-313,"Technical Writing","Dr. Maria Siddiqui",2,5.5,5,11,16,38,C-,3.4
+2019-ag-4011,"AHMAD ALI","Winter Semester 2020-21",1.5733,AG-314,"Organic Chemistry","Dr. Usman Tariq",3,6,5,0,27,38,C-,5.1
+2019-ag-4011,"AHMAD ALI","Winter Semester 2020-21",1.5733,FE-315,"Applied Statistics","Dr. Nadia Bibi",3,8,5,13,20,46,C,6
+2019-ag-4011,"AHMAD ALI","Spring Semester 2020-21",1.5278,STAT-411,"Engineering Properties of Foods","Dr. Imran Ali",4,9,6,9,13,37,C-,6.8
+2019-ag-4011,"AHMAD ALI","Spring Semester 2020-21",1.5278,CS-412,"Technical Writing","Dr. Hassan Raza",2,4,6,0,24,34,D+,2.6
+2019-ag-4011,"AHMAD ALI","Spring Semester 2020-21",1.5278,AG-413,"Organic Chemistry","Dr. Maria Siddiqui",3,5,6,11,17,39,C-,5.1
+2019-ag-4011,"AHMAD ALI","Spring Semester 2020-21",1.5278,FE-414,"Applied Statistics","Dr. Usman Tariq",3,6,6,0,10,22,D,3
+2019-ag-4011,"AHMAD ALI","Spring Semester 2020-21",1.5278,FST-415,"Introduction to Computing","Dr. Nadia Bibi",4,7,6,13,21,47,C,8
+2019-ag-4011,"AHMAD ALI","Spring Semester 2020-21",1.5278,ENG-416,"Calculus I","Dr. Abid Aslam Maan",2,8,6,0,14,28,D,2
+2019-ag-4011,"AHMAD ALI","Fall Semester 2021-22",1.3,CS-511,"Technical Writing","Dr. Imran Ali",2,9,2,9,14,34,D+,2.6
+2019-ag-4011,"AHMAD ALI","Fall Semester 2021-22",1.3,AG-512,"Organic Chemistry","Dr. Hassan Raza",3,4.5,2,0,25,32,D+,3.9
+2019-ag-4011,"AHMAD ALI","Fall Semester 2021-22",1.3,FE-513,"Applied Statistics","Dr. Maria Siddiqui",3,6,2,11,18,37,C-,5.1
+2019-ag-4011,"AHMAD ALI","Fall Semester 2021-22",1.3,FST-514,"Introduction to Computing","Dr. Usman Tariq",4,6,2,0,11,19,D,4
+2019-ag-4011,"AHMAD ALI","Winter Semester 2021-22",1.5067,AG-611,"Organic Chemistry","Dr. Imran Ali",3,9,3,9,15,36,D+,3.9
+2019-ag-4011,"AHMAD ALI","Winter Semester 2021-22",1.5067,FE-612,"Applied Statistics","Dr. Hassan Raza",3,5,3,0,26,34,D+,3.9
+2019-ag-4011,"AHMAD ALI","Winter Semester 2021-22",1.5067,FST-613,"Introduction to Computing","Dr. Maria Siddiqui",4,5.5,3,11,19,39,C-,6.8
+2019-ag-4011,"AHMAD ALI","Winter Semester 2021-22",1.5067,ENG-614,"Calculus I","Dr. Usman Tariq",2,6,3,0,12,21,D,2
+2019-ag-4011,"AHMAD ALI","Winter Semester 2021-22",1.5067,CH-615,"Soil Science","Dr. Nadia Bibi",3,8,3,13,23,47,C,6
+2019-ag-4011,"AHMAD ALI","Spring Semester 2022-23",1.4684,FE-711,"Applied Statistics","Dr. Imran Ali",3,9,4,9,16,38,C-,5.1
+2019-ag-4011,"AHMAD ALI","Spring Semester 2022-23",1.4684,FST-712,"Introduction to Computing","Dr. Hassan Raza",4,4,4,0,27,35,D+,5.2
+2019-ag-4011,"AHMAD ALI","Spring Semester 2022-23",1.4684,ENG-713,"Calculus I","Dr. Maria Siddiqui",2,5,4,11,20,40,C-,3.4
+2019-ag-4011,"AHMAD ALI","Spring Semester 2022-23",1.4684,CH-714,"Soil Science","Dr. Usman Tariq",3,6,4,0,13,23,D,3
+2019-ag-4011,"AHMAD ALI","Spring Semester 2022-23",1.4684,MATH-715,"Plant Pathology","Dr. Nadia Bibi",3,7,4,13,24,48,C,6
+2019-ag-4011,"AHMAD ALI","Spring Semester 2022-23",1.4684,STAT-716,"Food Microbiology","Dr. Abid Aslam Maan",4,8,4,0,17,29,D+,5.2
+2019-ag-4011,"AHMAD ALI","Fall Semester 2022-23",1.4083,FST-811,"Introduction to Computing","Dr. Imran Ali",4,9,5,9,17,40,C-,6.8
+2019-ag-4011,"AHMAD ALI","Fall Semester 2022-23",1.4083,ENG-812,"Calculus I","Dr. Hassan Raza",2,4.5,5,0,10,20,D,2
+2019-ag-4011,"AHMAD ALI","Fall Semester 2022-23",1.4083,CH-813,"Soil Science","Dr. Maria Siddiqui",3,6,5,11,21,43,C-,5.1
+2019-ag-4011,"AHMAD ALI","Fall Semester 2022-23",1.4083,MATH-814,"Plant Pathology","Dr. Usman Tariq",3,6,5,0,14,25,D,3
+2020-ag-4012,"ALI IQBAL","Spring Semester 2020-21",1.25,CH-111,"Crop Production","Dr. Hassan Raza",2,4,4,10,10,28,D,2
+2020-ag-4012,"ALI IQBAL","Spring Semester 2020-21",1.25,MATH-112,"Food Process Engineering","Dr. Maria Siddiqui",3,5,4,0,22,31,D+,3.9
+2020-ag-4012,"ALI IQBAL","Spring Semester 2020-21",1.25,STAT-113,"Engineering Properties of Foods","Dr. Usman Tariq",3,6,4,12,16,38,C-,5.1
+2020-ag-4012,"ALI IQBAL","Spring Semester 2020-21",1.25,CS-114,"Technical Writing","Dr. Nadia Bibi",4,7,4,0,10,21,D,4
+2020-ag-4012,"ALI IQBAL","Fall Semester 2020-21",1.5067,MATH-211,"Food Process Engineering","Dr. Hassan Raza",3,4,5,10,11,30,D+,3.9
+2020-ag-4012,"ALI IQBAL","Fall Semester 2020-21",1.5067,STAT-212,"Engineering Properties of Foods","Dr. Maria Siddiqui",3,5.5,5,0,23,34,D+,3.9
+2020-ag-4012,"ALI IQBAL","Fall Semester 2020-21",1.5067,CS-213,"Technical Writing","Dr. Usman Tariq",4,7,5,12,17,41,C-,6.8
+2020-ag-4012,"ALI IQBAL","Fall Semester 2020-21",1.5067,AG-214,"Organic Chemistry","Dr. Nadia Bibi",2,7,5,0,11,23,D,2
+2020-ag-4012,"ALI IQBAL","Fall Semester 2020-21",1.5067,FE-215,"Applied Statistics","Dr. Abid Aslam Maan",3,8.5,5,14,23,51,C,6
+2020-ag-4012,"ALI IQBAL","Winter Semester 2021-22",1.4526,STAT-311,"Engineering Properties of Foods","Dr. Hassan Raza",3,4,6,10,12,32,D+,3.9
+2020-ag-4012,"ALI IQBAL","Winter Semester 2021-22",1.4526,CS-312,"Technical Writing","Dr. Maria Siddiqui",4,6,6,0,24,36,D+,5.2
+2020-ag-4012,"ALI IQBAL","Winter Semester 2021-22",1.4526,AG-313,"Organic Chemistry","Dr. Usman Tariq",2,6.5,6,12,18,43,C-,3.4
+2020-ag-4012,"ALI IQBAL","Winter Semester 2021-22",1.4526,FE-314,"Applied Statistics","Dr. Nadia Bibi",3,7,6,0,12,25,D,3
+2020-ag-4012,"ALI IQBAL","Winter Semester 2021-22",1.4526,FST-315,"Introduction to Computing","Dr. Abid Aslam Maan",3,9,6,14,24,53,C+,6.9
+2020-ag-4012,"ALI IQBAL","Winter Semester 2021-22",1.4526,ENG-316,"Calculus I","Dr. Sana Ullah",4,9.5,6,0,18,34,D+,5.2
+2021-ag-4013,"HASSAN SANDHU","Spring Semester 2021-22",1.4429,MATH-111,"Food Process Engineering","Dr. Maria Siddiqui",2,5,5,11,10,31,D+,2.6
+2021-ag-4013,"HASSAN SANDHU","Spring Semester 2021-22",1.4429,STAT-112,"Engineering Properties of Foods","Dr. Usman Tariq",3,6,5,0,23,34,D+,3.9
+2021-ag-4013,"HASSAN SANDHU","Spring Semester 2021-22",1.4429,CS-113,"Technical Writing","Dr. Nadia Bibi",3,7,5,13,18,43,C-,5.1
+2021-ag-4013,"HASSAN SANDHU","Spring Semester 2021-22",1.4429,AG-114,"Organic Chemistry","Dr. Abid Aslam Maan",4,8,5,0,13,26,D,4
+2021-ag-4013,"HASSAN SANDHU","Spring Semester 2021-22",1.4429,FE-115,"Applied Statistics","Dr. Sana Ullah",2,9,5,15,26,55,C+,4.6
+2021-ag-4013,"HASSAN SANDHU","Fall Semester 2021-22",1.6556,STAT-211,"Engineering Properties of Foods","Dr. Maria Siddiqui",3,5,6,11,11,33,D+,3.9
+2021-ag-4013,"HASSAN SANDHU","Fall Semester 2021-22",1.6556,CS-212,"Technical Writing","Dr. Usman Tariq",3,6.5,6,0,24,37,C-,5.1
+2021-ag-4013,"HASSAN SANDHU","Fall Semester 2021-22",1.6556,AG-213,"Organic Chemistry","Dr. Nadia Bibi",4,8,6,13,19,46,C,8
+2021-ag-4013,"HASSAN SANDHU","Fall Semester 2021-22",1.6556,FE-214,"Applied Statistics","Dr. Abid Aslam Maan",2,8,6,0,14,28,D,2
+2021-ag-4013,"HASSAN SANDHU","Fall Semester 2021-22",1.6556,FST-215,"Introduction to Computing","Dr. Sana Ullah",3,9.5,6,15,27,58,C+,6.9
+2021-ag-4013,"HASSAN SANDHU","Fall Semester 2021-22",1.6556,ENG-216,"Calculus I","Dr. Ayesha Khan",3,5,6,0,22,33,D+,3.9
+2021-ag-4013,"HASSAN SANDHU","Winter Semester 2022-23",1.2917,CS-311,"Technical Writing","Dr. Maria Siddiqui",3,5,2,11,12,30,D+,3.9
+2021-ag-4013,"HASSAN SANDHU","Winter Semester 2022-23",1.2917,AG-312,"Organic Chemistry","Dr. Usman Tariq",4,7,2,0,25,34,D+,5.2
+2021-ag-4013,"HASSAN SANDHU","Winter Semester 2022-23",1.2917,FE-313,"Applied Statistics","Dr. Nadia Bibi",2,7.5,2,13,20,43,C-,3.4
+2021-ag-4013,"HASSAN SANDHU","Winter Semester 2022-23",1.2917,FST-314,"Introduction to Computing","Dr. Abid Aslam Maan",3,8,2,0,15,25,D,3
+2021-ag-4013,"HASSAN SANDHU","Spring Semester 2022-23",1.4188,AG-411,"Organic Chemistry","Dr. Maria Siddiqui",4,5,3,11,13,32,D+,5.2
+2021-ag-4013,"HASSAN SANDHU","Spring Semester 2022-23",1.4188,FE-412,"Applied Statistics","Dr. Usman Tariq",2,6,3,0,26,35,D+,2.6
+2021-ag-4013,"HASSAN SANDHU","Spring Semester 2022-23",1.4188,FST-413,"Introduction to Computing","Dr. Nadia Bibi",3,7,3,13,21,44,C-,5.1
+2021-ag-4013,"HASSAN SANDHU","Spring Semester 2022-23",1.4188,ENG-414,"Calculus I","Dr. Abid Aslam Maan",3,8,3,0,16,27,D,3
+2021-ag-4013,"HASSAN SANDHU","Spring Semester 2022-23",1.4188,CH-415,"Soil Science","Dr. Sana Ullah",4,9,3,15,11,38,C-,6.8
+2022-ag-4014,"USMAN RAZA","Spring Semester 2022-23",1.6118,STAT-111,"Engineering Properties of Foods","Dr. Usman Tariq",2,6,6,12,10,34,D+,2.6
+2022-ag-4014,"USMAN RAZA","Spring Semester 2022-23",1.6118,CS-112,"Technical Writing","Dr. Nadia Bibi",3,7,6,0,24,37,C-,5.1
+2022-ag-4014,"USMAN RAZA","Spring Semester 2022-23",1.6118,AG-113,"Organic Chemistry","Dr. Abid Aslam Maan",3,8,6,14,20,48,C,6
+2022-ag-4014,"USMAN RAZA","Spring Semester 2022-23",1.6118,FE-114,"Applied Statistics","Dr. Sana Ullah",4,9,6,0,16,31,D+,5.2
+2022-ag-4014,"USMAN RAZA","Spring Semester 2022-23",1.6118,FST-115,"Introduction to Computing","Dr. Ayesha Khan",2,4,6,16,12,38,C-,3.4
+2022-ag-4014,"USMAN RAZA","Spring Semester 2022-23",1.6118,ENG-116,"Calculus I","Dr. Imran Ali",3,5,6,0,26,37,C-,5.1
+2022-ag-4014,"USMAN RAZA","Fall Semester 2022-23",1.4833,CS-211,"Technical Writing","Dr. Usman Tariq",3,6,2,12,11,31,D+,3.9
+2022-ag-4014,"USMAN RAZA","Fall Semester 2022-23",1.4833,AG-212,"Organic Chemistry","Dr. Nadia Bibi",3,7.5,2,0,25,35,D+,3.9
+2022-ag-4014,"USMAN RAZA","Fall Semester 2022-23",1.4833,FE-213,"Applied Statistics","Dr. Abid Aslam Maan",4,9,2,14,21,46,C,8
+2022-ag-4014,"USMAN RAZA","Fall Semester 2022-23",1.4833,FST-214,"Introduction to Computing","Dr. Sana Ullah",2,9,2,0,17,28,D,2
+2022-ag-4014,"USMAN RAZA","Winter Semester 2023-24",1.58,AG-311,"Organic Chemistry","Dr. Usman Tariq",3,6,3,12,12,33,D+,3.9
+2022-ag-4014,"USMAN RAZA","Winter Semester 2023-24",1.58,FE-312,"Applied Statistics","Dr. Nadia Bibi",4,8,3,0,26,37,C-,6.8
+2022-ag-4014,"USMAN RAZA","Winter Semester 2023-24",1.58,FST-313,"Introduction to Computing","Dr. Abid Aslam Maan",2,8.5,3,14,22,48,C,4
+2022-ag-4014,"USMAN RAZA","Winter Semester 2023-24",1.58,ENG-314,"Calculus I","Dr. Sana Ullah",3,9,3,0,18,30,D+,3.9
+2022-ag-4014,"USMAN RAZA","Winter Semester 2023-24",1.58,CH-315,"Soil Science","Dr. Ayesha Khan",3,5,3,16,14,38,C-,5.1
+2022-ag-4014,"USMAN RAZA","Spring Semester 2023-24",1.5167,FE-411,"Applied Statistics","Dr. Usman Tariq",4,6,4,12,13,35,D+,5.2
+2022-ag-4014,"USMAN RAZA","Spring Semester 2023-24",1.5167,FST-412,"Introduction to Computing","Dr. Nadia Bibi",2,7,4,0,27,38,C-,3.4
+2022-ag-4014,"USMAN RAZA","Spring Semester 2023-24",1.5167,ENG-413,"Calculus I","Dr. Abid Aslam Maan",3,8,4,14,23,49,C,6
+2022-ag-4014,"USMAN RAZA","Spring Semester 2023-24",1.5167,CH-414,"Soil Science","Dr. Sana Ullah",3,9,4,0,19,32,D+,3.9
+2022-ag-4014,"USMAN RAZA","Spring Semester 2023-24",1.5167,MATH-415,"Plant Pathology","Dr. Ayesha Khan",4,4,4,16,15,39,C-,6.8
+2022-ag-4014,"USMAN RAZA","Spring Semester 2023-24",1.5167,STAT-416,"Food Microbiology","Dr. Imran Ali",2,5,4,0,11,20,D,2
+2022-ag-4014,"USMAN RAZA","Fall Semester 2024-25",1.4667,FST-511,"Introduction to Computing","Dr. Usman Tariq",2,6,5,12,14,37,C-,3.4
+2022-ag-4014,"USMAN RAZA","Fall Semester 2024-25",1.4667,ENG-512,"Calculus I","Dr. Nadia Bibi",3,7.5,5,0,10,23,D,3
+2022-ag-4014,"USMAN RAZA","Fall Semester 2024-25",1.4667,CH-513,"Soil Science","Dr. Abid Aslam Maan",3,9,5,14,24,52,C,6
+2022-ag-4014,"USMAN RAZA","Fall Semester 2024-25",1.4667,MATH-514,"Plant Pathology","Dr. Sana Ullah",4,9,5,0,20,34,D+,5.2
+2018-ag-4015,"BILAL HASSAN","Spring Semester 2018-19",1.375,CS-111,"Technical Writing","Dr. Nadia Bibi",2,7,2,13,10,32,D+,2.6
+2018-ag-4015,"BILAL HASSAN","Spring Semester 2018-19",1.375,AG-112,"Organic Chemistry","Dr. Abid Aslam Maan",3,8,2,0,25,35,D+,3.9
+2018-ag-4015,"BILAL HASSAN","Spring Semester 2018-19",1.375,FE-113,"Applied Statistics","Dr. Sana Ullah",3,9,2,15,22,48,C,6
+2018-ag-4015,"BILAL HASSAN","Spring Semester 2018-19",1.375,FST-114,"Introduction to Computing","Dr. Ayesha Khan",4,4,2,0,19,25,D,4
+2018-ag-4015,"BILAL HASSAN","Fall Semester 2018-19",1.6067,AG-211,"Organic Chemistry","Dr. Nadia Bibi",3,7,3,13,11,34,D+,3.9
+2018-ag-4015,"BILAL HASSAN","Fall Semester 2018-19",1.6067,FE-212,"Applied Statistics","Dr. Abid Aslam Maan",3,8.5,3,0,26,38,C-,5.1
+2018-ag-4015,"BILAL HASSAN","Fall Semester 2018-19",1.6067,FST-213,"Introduction to Computing","Dr. Sana Ullah",4,10,3,15,23,51,C,8
+2018-ag-4015,"BILAL HASSAN","Fall Semester 2018-19",1.6067,ENG-214,"Calculus I","Dr. Ayesha Khan",2,4,3,0,20,27,D,2
+2018-ag-4015,"BILAL HASSAN","Fall Semester 2018-19",1.6067,CH-215,"Soil Science","Dr. Imran Ali",3,5.5,3,17,17,43,C-,5.1
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2019-20",1.5368,FE-311,"Applied Statistics","Dr. Nadia Bibi",3,7,4,13,12,36,D+,3.9
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2019-20",1.5368,FST-312,"Introduction to Computing","Dr. Abid Aslam Maan",4,9,4,0,27,40,C-,6.8
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2019-20",1.5368,ENG-313,"Calculus I","Dr. Sana Ullah",2,9.5,4,15,24,53,C+,4.6
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2019-20",1.5368,CH-314,"Soil Science","Dr. Ayesha Khan",3,4,4,0,21,29,D+,3.9
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2019-20",1.5368,MATH-315,"Plant Pathology","Dr. Imran Ali",3,6,4,17,18,45,C,6
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2019-20",1.5368,STAT-316,"Food Microbiology","Dr. Hassan Raza",4,6.5,4,0,15,26,D,4
+2018-ag-4015,"BILAL HASSAN","Spring Semester 2019-20",1.6333,FST-411,"Introduction to Computing","Dr. Nadia Bibi",4,7,5,13,13,38,C-,6.8
+2018-ag-4015,"BILAL HASSAN","Spring Semester 2019-20",1.6333,ENG-412,"Calculus I","Dr. Abid Aslam Maan",2,8,5,0,10,23,D,2
+2018-ag-4015,"BILAL HASSAN","Spring Semester 2019-20",1.6333,CH-413,"Soil Science","Dr. Sana Ullah",3,9,5,15,25,54,C+,6.9
+2018-ag-4015,"BILAL HASSAN","Spring Semester 2019-20",1.6333,MATH-414,"Plant Pathology","Dr. Ayesha Khan",3,4,5,0,22,31,D+,3.9
+2018-ag-4015,"BILAL HASSAN","Fall Semester 2020-21",1.6071,ENG-511,"Calculus I","Dr. Nadia Bibi",2,7,6,13,14,40,C-,3.4
+2018-ag-4015,"BILAL HASSAN","Fall Semester 2020-21",1.6071,CH-512,"Soil Science","Dr. Abid Aslam Maan",3,8.5,6,0,11,26,D,3
+2018-ag-4015,"BILAL HASSAN","Fall Semester 2020-21",1.6071,MATH-513,"Plant Pathology","Dr. Sana Ullah",3,10,6,15,26,57,C+,6.9
+2018-ag-4015,"BILAL HASSAN","Fall Semester 2020-21",1.6071,STAT-514,"Food Microbiology","Dr. Ayesha Khan",4,4,6,0,23,33,D+,5.2
+2018-ag-4015,"BILAL HASSAN","Fall Semester 2020-21",1.6071,CS-515,"English Composition","Dr. Imran Ali",2,5.5,6,17,20,49,C,4
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2020-21",1.6056,CH-611,"Soil Science","Dr. Nadia Bibi",3,7,2,13,15,37,C-,5.1
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2020-21",1.6056,MATH-612,"Plant Pathology","Dr. Abid Aslam Maan",3,9,2,0,12,23,D,3
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2020-21",1.6056,STAT-613,"Food Microbiology","Dr. Sana Ullah",4,9.5,2,15,27,54,C+,9.2
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2020-21",1.6056,CS-614,"English Composition","Dr. Ayesha Khan",2,4,2,0,24,30,D+,2.6
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2020-21",1.6056,AG-615,"Crop Production","Dr. Imran Ali",3,6,2,17,21,46,C,6
+2018-ag-4015,"BILAL HASSAN","Winter Semester 2020-21",1.6056,FE-616,"Food Process Engineering","Dr. Hassan Raza",3,6.5,2,0,18,27,D,3
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2019-20",1.5929,AG-111,"Organic Chemistry","Dr. Abid Aslam Maan",2,8,3,14,10,35,D+,2.6
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2019-20",1.5929,FE-112,"Applied Statistics","Dr. Sana Ullah",3,9,3,0,26,38,C-,5.1
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2019-20",1.5929,FST-113,"Introduction to Computing","Dr. Ayesha Khan",3,4,3,16,24,47,C,6
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2019-20",1.5929,ENG-114,"Calculus I","Dr. Imran Ali",4,5,3,0,22,30,D+,5.2
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2019-20",1.5929,CH-115,"Soil Science","Dr. Hassan Raza",2,6,3,8,20,37,C-,3.4
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2019-20",1.6556,FE-211,"Applied Statistics","Dr. Abid Aslam Maan",3,8,4,14,11,37,C-,5.1
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2019-20",1.6556,FST-212,"Introduction to Computing","Dr. Sana Ullah",3,9.5,4,0,27,41,C-,5.1
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2019-20",1.6556,ENG-213,"Calculus I","Dr. Ayesha Khan",4,5,4,16,25,50,C,8
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2019-20",1.6556,CH-214,"Soil Science","Dr. Imran Ali",2,5,4,0,23,32,D+,2.6
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2019-20",1.6556,MATH-215,"Plant Pathology","Dr. Hassan Raza",3,6.5,4,8,21,40,C-,5.1
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2019-20",1.6556,STAT-216,"Food Microbiology","Dr. Maria Siddiqui",3,8,4,0,19,31,D+,3.9
+2019-ag-4016,"HAMZA CHEEMA","Winter Semester 2020-21",1.4167,FST-311,"Introduction to Computing","Dr. Abid Aslam Maan",3,8,5,14,12,39,C-,5.1
+2019-ag-4016,"HAMZA CHEEMA","Winter Semester 2020-21",1.4167,ENG-312,"Calculus I","Dr. Sana Ullah",4,10,5,0,10,25,D,4
+2019-ag-4016,"HAMZA CHEEMA","Winter Semester 2020-21",1.4167,CH-313,"Soil Science","Dr. Ayesha Khan",2,4.5,5,16,26,52,C,4
+2019-ag-4016,"HAMZA CHEEMA","Winter Semester 2020-21",1.4167,MATH-314,"Plant Pathology","Dr. Imran Ali",3,5,5,0,24,34,D+,3.9
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2020-21",1.65,ENG-411,"Calculus I","Dr. Abid Aslam Maan",4,8,6,14,13,41,C-,6.8
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2020-21",1.65,CH-412,"Soil Science","Dr. Sana Ullah",2,9,6,0,11,26,D,2
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2020-21",1.65,MATH-413,"Plant Pathology","Dr. Ayesha Khan",3,4,6,16,27,53,C+,6.9
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2020-21",1.65,STAT-414,"Food Microbiology","Dr. Imran Ali",3,5,6,0,25,36,D+,3.9
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2020-21",1.65,CS-415,"English Composition","Dr. Hassan Raza",4,6,6,8,23,43,C-,6.8
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2021-22",1.3412,CH-511,"Soil Science","Dr. Abid Aslam Maan",2,8,2,14,14,38,C-,3.4
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2021-22",1.3412,MATH-512,"Plant Pathology","Dr. Sana Ullah",3,9.5,2,0,12,24,D,3
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2021-22",1.3412,STAT-513,"Food Microbiology","Dr. Ayesha Khan",3,5,2,16,10,33,D+,3.9
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2021-22",1.3412,CS-514,"English Composition","Dr. Imran Ali",4,5,2,0,26,33,D+,5.2
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2021-22",1.3412,AG-515,"Crop Production","Dr. Hassan Raza",2,6.5,2,8,24,41,C-,3.4
+2019-ag-4016,"HAMZA CHEEMA","Fall Semester 2021-22",1.3412,FE-516,"Food Process Engineering","Dr. Maria Siddiqui",3,8,2,0,22,32,D+,3.9
+2019-ag-4016,"HAMZA CHEEMA","Winter Semester 2021-22",1.325,MATH-611,"Plant Pathology","Dr. Abid Aslam Maan",3,8,3,14,15,40,C-,5.1
+2019-ag-4016,"HAMZA CHEEMA","Winter Semester 2021-22",1.325,STAT-612,"Food Microbiology","Dr. Sana Ullah",3,10,3,0,13,26,D,3
+2019-ag-4016,"HAMZA CHEEMA","Winter Semester 2021-22",1.325,CS-613,"English Composition","Dr. Ayesha Khan",4,4.5,3,16,11,35,D+,5.2
+2019-ag-4016,"HAMZA CHEEMA","Winter Semester 2021-22",1.325,AG-614,"Crop Production","Dr. Imran Ali",2,5,3,0,27,35,D+,2.6
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2022-23",1.32,STAT-711,"Food Microbiology","Dr. Abid Aslam Maan",3,8,4,14,16,42,C-,5.1
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2022-23",1.32,CS-712,"English Composition","Dr. Sana Ullah",4,9,4,0,14,27,D,4
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2022-23",1.32,AG-713,"Crop Production","Dr. Ayesha Khan",2,4,4,16,12,36,D+,2.6
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2022-23",1.32,FE-714,"Food Process Engineering","Dr. Imran Ali",3,5,4,0,10,19,D,3
+2019-ag-4016,"HAMZA CHEEMA","Spring Semester 2022-23",1.32,FST-715,"Engineering Properties of Foods","Dr. Hassan Raza",3,6,4,8,26,44,C-,5.1
+2020-ag-4017,"SAEED MALIK","Spring Semester 2020-21",1.5176,FE-111,"Applied Statistics","Dr. Sana Ullah",2,9,4,15,10,38,C-,3.4
+2020-ag-4017,"SAEED MALIK","Spring Semester 2020-21",1.5176,FST-112,"Introduction to Computing","Dr. Ayesha Khan",3,4,4,0,27,35,D+,3.9
+2020-ag-4017,"SAEED MALIK","Spring Semester 2020-21",1.5176,ENG-113,"Calculus I","Dr. Imran Ali",3,5,4,17,26,52,C,6
+2020-ag-4017,"SAEED MALIK","Spring Semester 2020-21",1.5176,CH-114,"Soil Science","Dr. Hassan Raza",4,6,4,0,25,35,D+,5.2
+2020-ag-4017,"SAEED MALIK","Spring Semester 2020-21",1.5176,MATH-115,"Plant Pathology","Dr. Maria Siddiqui",2,7,4,9,24,44,C-,3.4
+2020-ag-4017,"SAEED MALIK","Spring Semester 2020-21",1.5176,STAT-116,"Food Microbiology","Dr. Usman Tariq",3,8,4,0,23,35,D+,3.9
+2020-ag-4017,"SAEED MALIK","Fall Semester 2020-21",1.725,FST-211,"Introduction to Computing","Dr. Sana Ullah",3,9,5,15,11,40,C-,5.1
+2020-ag-4017,"SAEED MALIK","Fall Semester 2020-21",1.725,ENG-212,"Calculus I","Dr. Ayesha Khan",3,4.5,5,0,10,20,D,3
+2020-ag-4017,"SAEED MALIK","Fall Semester 2020-21",1.725,CH-213,"Soil Science","Dr. Imran Ali",4,6,5,17,27,55,C+,9.2
+2020-ag-4017,"SAEED MALIK","Fall Semester 2020-21",1.725,MATH-214,"Plant Pathology","Dr. Hassan Raza",2,6,5,0,26,37,C-,3.4
+2020-ag-4017,"SAEED MALIK","Winter Semester 2021-22",1.5733,ENG-311,"Calculus I","Dr. Sana Ullah",3,9,6,15,12,42,C-,5.1
+2020-ag-4017,"SAEED MALIK","Winter Semester 2021-22",1.5733,CH-312,"Soil Science","Dr. Ayesha Khan",4,5,6,0,11,22,D,4
+2020-ag-4017,"SAEED MALIK","Winter Semester 2021-22",1.5733,MATH-313,"Plant Pathology","Dr. Imran Ali",2,5.5,6,17,10,39,C-,3.4
+2020-ag-4017,"SAEED MALIK","Winter Semester 2021-22",1.5733,STAT-314,"Food Microbiology","Dr. Hassan Raza",3,6,6,0,27,39,C-,5.1
+2020-ag-4017,"SAEED MALIK","Winter Semester 2021-22",1.5733,CS-315,"English Composition","Dr. Maria Siddiqui",3,8,6,9,26,49,C,6
+2020-ag-4017,"SAEED MALIK","Spring Semester 2021-22",1.4611,CH-411,"Soil Science","Dr. Sana Ullah",4,9,2,15,13,39,C-,6.8
+2020-ag-4017,"SAEED MALIK","Spring Semester 2021-22",1.4611,MATH-412,"Plant Pathology","Dr. Ayesha Khan",2,4,2,0,12,18,D,2
+2020-ag-4017,"SAEED MALIK","Spring Semester 2021-22",1.4611,STAT-413,"Food Microbiology","Dr. Imran Ali",3,5,2,17,11,35,D+,3.9
+2020-ag-4017,"SAEED MALIK","Spring Semester 2021-22",1.4611,CS-414,"English Composition","Dr. Hassan Raza",3,6,2,0,10,18,D,3
+2020-ag-4017,"SAEED MALIK","Spring Semester 2021-22",1.4611,AG-415,"Crop Production","Dr. Maria Siddiqui",4,7,2,9,27,45,C,8
+2020-ag-4017,"SAEED MALIK","Spring Semester 2021-22",1.4611,FE-416,"Food Process Engineering","Dr. Usman Tariq",2,8,2,0,26,36,D+,2.6
+2020-ag-4017,"SAEED MALIK","Fall Semester 2022-23",1.2917,MATH-511,"Plant Pathology","Dr. Sana Ullah",2,9,3,15,14,41,C-,3.4
+2020-ag-4017,"SAEED MALIK","Fall Semester 2022-23",1.2917,STAT-512,"Food Microbiology","Dr. Ayesha Khan",3,4.5,3,0,13,21,D,3
+2020-ag-4017,"SAEED MALIK","Fall Semester 2022-23",1.2917,CS-513,"English Composition","Dr. Imran Ali",3,6,3,17,12,38,C-,5.1
+2020-ag-4017,"SAEED MALIK","Fall Semester 2022-23",1.2917,AG-514,"Crop Production","Dr. Hassan Raza",4,6,3,0,11,20,D,4
+2020-ag-4017,"SAEED MALIK","Winter Semester 2022-23",1.3867,STAT-611,"Food Microbiology","Dr. Sana Ullah",3,9,4,15,15,43,C-,5.1
+2020-ag-4017,"SAEED MALIK","Winter Semester 2022-23",1.3867,CS-612,"English Composition","Dr. Ayesha Khan",3,5,4,0,14,23,D,3
+2020-ag-4017,"SAEED MALIK","Winter Semester 2022-23",1.3867,AG-613,"Crop Production","Dr. Imran Ali",4,5.5,4,17,13,40,C-,6.8
+2020-ag-4017,"SAEED MALIK","Winter Semester 2022-23",1.3867,FE-614,"Food Process Engineering","Dr. Hassan Raza",2,6,4,0,12,22,D,2
+2020-ag-4017,"SAEED MALIK","Winter Semester 2022-23",1.3867,FST-615,"Engineering Properties of Foods","Dr. Maria Siddiqui",3,8,4,9,11,32,D+,3.9
+2020-ag-4017,"SAEED MALIK","Spring Semester 2023-24",1.2789,CS-711,"English Composition","Dr. Sana Ullah",3,9,5,15,16,45,C,6
+2020-ag-4017,"SAEED MALIK","Spring Semester 2023-24",1.2789,AG-712,"Crop Production","Dr. Ayesha Khan",4,4,5,0,15,24,D,4
+2020-ag-4017,"SAEED MALIK","Spring Semester 2023-24",1.2789,FE-713,"Food Process Engineering","Dr. Imran Ali",2,5,5,17,14,41,C-,3.4
+2020-ag-4017,"SAEED MALIK","Spring Semester 2023-24",1.2789,FST-714,"Engineering Properties of Foods","Dr. Hassan Raza",3,6,5,0,13,24,D,3
+2020-ag-4017,"SAEED MALIK","Spring Semester 2023-24",1.2789,ENG-715,"Technical Writing","Dr. Maria Siddiqui",3,7,5,9,12,33,D+,3.9
+2020-ag-4017,"SAEED MALIK","Spring Semester 2023-24",1.2789,CH-716,"Organic Chemistry","Dr. Usman Tariq",4,8,5,0,11,24,D,4
+2020-ag-4017,"SAEED MALIK","Fall Semester 2023-24",1.5083,AG-811,"Crop Production","Dr. Sana Ullah",4,9,6,15,17,47,C,8
+2020-ag-4017,"SAEED MALIK","Fall Semester 2023-24",1.5083,FE-812,"Food Process Engineering","Dr. Ayesha Khan",2,4.5,6,0,16,27,D,2
+2020-ag-4017,"SAEED MALIK","Fall Semester 2023-24",1.5083,FST-813,"Engineering Properties of Foods","Dr. Imran Ali",3,6,6,17,15,44,C-,5.1
+2020-ag-4017,"SAEED MALIK","Fall Semester 2023-24",1.5083,ENG-814,"Technical Writing","Dr. Hassan Raza",3,6,6,0,14,26,D,3
+2021-ag-4018,"OMAR AHMED","Spring Semester 2021-22",1.125,FST-111,"Introduction to Computing","Dr. Ayesha Khan",2,4,5,16,10,35,D+,2.6
+2021-ag-4018,"OMAR AHMED","Spring Semester 2021-22",1.125,ENG-112,"Calculus I","Dr. Imran Ali",3,5,5,0,10,20,D,3
+2021-ag-4018,"OMAR AHMED","Spring Semester 2021-22",1.125,CH-113,"Soil Science","Dr. Hassan Raza",3,6,5,8,10,29,D+,3.9
+2021-ag-4018,"OMAR AHMED","Spring Semester 2021-22",1.125,MATH-114,"Plant Pathology","Dr. Maria Siddiqui",4,7,5,0,10,22,D,4
+2021-ag-4018,"OMAR AHMED","Fall Semester 2021-22",1.28,ENG-211,"Calculus I","Dr. Ayesha Khan",3,4,6,16,11,37,C-,5.1
+2021-ag-4018,"OMAR AHMED","Fall Semester 2021-22",1.28,CH-212,"Soil Science","Dr. Imran Ali",3,5.5,6,0,11,23,D,3
+2021-ag-4018,"OMAR AHMED","Fall Semester 2021-22",1.28,MATH-213,"Plant Pathology","Dr. Hassan Raza",4,7,6,8,11,32,D+,5.2
+2021-ag-4018,"OMAR AHMED","Fall Semester 2021-22",1.28,STAT-214,"Food Microbiology","Dr. Maria Siddiqui",2,7,6,0,11,24,D,2
+2021-ag-4018,"OMAR AHMED","Fall Semester 2021-22",1.28,CS-215,"English Composition","Dr. Usman Tariq",3,8.5,6,10,11,36,D+,3.9
+2021-ag-4018,"OMAR AHMED","Winter Semester 2022-23",1.1263,CH-311,"Soil Science","Dr. Ayesha Khan",3,4,2,16,12,34,D+,3.9
+2021-ag-4018,"OMAR AHMED","Winter Semester 2022-23",1.1263,MATH-312,"Plant Pathology","Dr. Imran Ali",4,6,2,0,12,20,D,4
+2021-ag-4018,"OMAR AHMED","Winter Semester 2022-23",1.1263,STAT-313,"Food Microbiology","Dr. Hassan Raza",2,6.5,2,8,12,29,D+,2.6
+2021-ag-4018,"OMAR AHMED","Winter Semester 2022-23",1.1263,CS-314,"English Composition","Dr. Maria Siddiqui",3,7,2,0,12,21,D,3
+2021-ag-4018,"OMAR AHMED","Winter Semester 2022-23",1.1263,AG-315,"Crop Production","Dr. Usman Tariq",3,9,2,10,12,33,D+,3.9
+2021-ag-4018,"OMAR AHMED","Winter Semester 2022-23",1.1263,FE-316,"Food Process Engineering","Dr. Nadia Bibi",4,9.5,2,0,12,24,D,4
+2022-ag-4019,"ZAIN BUTT","Spring Semester 2022-23",1.2643,ENG-111,"Calculus I","Dr. Imran Ali",2,5,6,17,10,38,C-,3.4
+2022-ag-4019,"ZAIN BUTT","Spring Semester 2022-23",1.2643,CH-112,"Soil Science","Dr. Hassan Raza",3,6,6,0,11,23,D,3
+2022-ag-4019,"ZAIN BUTT","Spring Semester 2022-23",1.2643,MATH-113,"Plant Pathology","Dr. Maria Siddiqui",3,7,6,9,12,34,D+,3.9
+2022-ag-4019,"ZAIN BUTT","Spring Semester 2022-23",1.2643,STAT-114,"Food Microbiology","Dr. Usman Tariq",4,8,6,0,13,27,D,4
+2022-ag-4019,"ZAIN BUTT","Spring Semester 2022-23",1.2643,CS-115,"English Composition","Dr. Nadia Bibi",2,9,6,11,14,40,C-,3.4
+2022-ag-4019,"ZAIN BUTT","Fall Semester 2022-23",1.2333,CH-211,"Soil Science","Dr. Imran Ali",3,5,2,17,11,35,D+,3.9
+2022-ag-4019,"ZAIN BUTT","Fall Semester 2022-23",1.2333,MATH-212,"Plant Pathology","Dr. Hassan Raza",3,6.5,2,0,12,21,D,3
+2022-ag-4019,"ZAIN BUTT","Fall Semester 2022-23",1.2333,STAT-213,"Food Microbiology","Dr. Maria Siddiqui",4,8,2,9,13,32,D+,5.2
+2022-ag-4019,"ZAIN BUTT","Fall Semester 2022-23",1.2333,CS-214,"English Composition","Dr. Usman Tariq",2,8,2,0,14,24,D,2
+2022-ag-4019,"ZAIN BUTT","Fall Semester 2022-23",1.2333,AG-215,"Crop Production","Dr. Nadia Bibi",3,9.5,2,11,15,38,C-,5.1
+2022-ag-4019,"ZAIN BUTT","Fall Semester 2022-23",1.2333,FE-216,"Food Process Engineering","Dr. Abid Aslam Maan",3,5,2,0,16,23,D,3
+2022-ag-4019,"ZAIN BUTT","Winter Semester 2023-24",1.225,MATH-311,"Plant Pathology","Dr. Imran Ali",3,5,3,17,12,37,C-,5.1
+2022-ag-4019,"ZAIN BUTT","Winter Semester 2023-24",1.225,STAT-312,"Food Microbiology","Dr. Hassan Raza",4,7,3,0,13,23,D,4
+2022-ag-4019,"ZAIN BUTT","Winter Semester 2023-24",1.225,CS-313,"English Composition","Dr. Maria Siddiqui",2,7.5,3,9,14,34,D+,2.6
+2022-ag-4019,"ZAIN BUTT","Winter Semester 2023-24",1.225,AG-314,"Crop Production","Dr. Usman Tariq",3,8,3,0,15,26,D,3
+2022-ag-4019,"ZAIN BUTT","Spring Semester 2023-24",1.4063,STAT-411,"Food Microbiology","Dr. Imran Ali",4,5,4,17,13,39,C-,6.8
+2022-ag-4019,"ZAIN BUTT","Spring Semester 2023-24",1.4063,CS-412,"English Composition","Dr. Hassan Raza",2,6,4,0,14,24,D,2
+2022-ag-4019,"ZAIN BUTT","Spring Semester 2023-24",1.4063,AG-413,"Crop Production","Dr. Maria Siddiqui",3,7,4,9,15,35,D+,3.9
+2022-ag-4019,"ZAIN BUTT","Spring Semester 2023-24",1.4063,FE-414,"Food Process Engineering","Dr. Usman Tariq",3,8,4,0,16,28,D,3
+2022-ag-4019,"ZAIN BUTT","Spring Semester 2023-24",1.4063,FST-415,"Engineering Properties of Foods","Dr. Nadia Bibi",4,9,4,11,17,41,C-,6.8
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2018-19",1.0882,CH-111,"Soil Science","Dr. Hassan Raza",2,6,2,8,10,26,D,2
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2018-19",1.0882,MATH-112,"Plant Pathology","Dr. Maria Siddiqui",3,7,2,0,12,21,D,3
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2018-19",1.0882,STAT-113,"Food Microbiology","Dr. Usman Tariq",3,8,2,10,14,34,D+,3.9
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2018-19",1.0882,CS-114,"English Composition","Dr. Nadia Bibi",4,9,2,0,16,27,D,4
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2018-19",1.0882,AG-115,"Crop Production","Dr. Abid Aslam Maan",2,4,2,12,18,36,D+,2.6
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2018-19",1.0882,FE-116,"Food Process Engineering","Dr. Sana Ullah",3,5,2,0,20,27,D,3
+2018-ag-4020,"MUHAMMAD KHAN","Fall Semester 2018-19",1.2833,MATH-211,"Plant Pathology","Dr. Hassan Raza",3,6,3,8,11,28,D,3
+2018-ag-4020,"MUHAMMAD KHAN","Fall Semester 2018-19",1.2833,STAT-212,"Food Microbiology","Dr. Maria Siddiqui",3,7.5,3,0,13,24,D,3
+2018-ag-4020,"MUHAMMAD KHAN","Fall Semester 2018-19",1.2833,CS-213,"English Composition","Dr. Usman Tariq",4,9,3,10,15,37,C-,6.8
+2018-ag-4020,"MUHAMMAD KHAN","Fall Semester 2018-19",1.2833,AG-214,"Crop Production","Dr. Nadia Bibi",2,9,3,0,17,29,D+,2.6
+2018-ag-4020,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3533,STAT-311,"Food Microbiology","Dr. Hassan Raza",3,6,4,8,12,30,D+,3.9
+2018-ag-4020,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3533,CS-312,"English Composition","Dr. Maria Siddiqui",4,8,4,0,14,26,D,4
+2018-ag-4020,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3533,AG-313,"Crop Production","Dr. Usman Tariq",2,8.5,4,10,16,39,C-,3.4
+2018-ag-4020,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3533,FE-314,"Food Process Engineering","Dr. Nadia Bibi",3,9,4,0,18,31,D+,3.9
+2018-ag-4020,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3533,FST-315,"Engineering Properties of Foods","Dr. Abid Aslam Maan",3,5,4,12,20,41,C-,5.1
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4222,CS-411,"English Composition","Dr. Hassan Raza",4,6,5,8,13,32,D+,5.2
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4222,AG-412,"Crop Production","Dr. Maria Siddiqui",2,7,5,0,15,27,D,2
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4222,FE-413,"Food Process Engineering","Dr. Usman Tariq",3,8,5,10,17,40,C-,5.1
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4222,FST-414,"Engineering Properties of Foods","Dr. Nadia Bibi",3,9,5,0,19,33,D+,3.9
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4222,ENG-415,"Technical Writing","Dr. Abid Aslam Maan",4,4,5,12,21,42,C-,6.8
+2018-ag-4020,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4222,CH-416,"Organic Chemistry","Dr. Sana Ullah",2,5,5,0,23,33,D+,2.6
+2018-ag-4020,"MUHAMMAD KHAN","Fall Semester 2020-21",1.4,AG-511,"Crop Production","Dr. Hassan Raza",2,6,6,8,14,34,D+,2.6
+2018-ag-4020,"MUHAMMAD KHAN","Fall Semester 2020-21",1.4,FE-512,"Food Process Engineering","Dr. Maria Siddiqui",3,7.5,6,0,16,30,D+,3.9
+2018-ag-4020,"MUHAMMAD KHAN","Fall Semester 2020-21",1.4,FST-513,"Engineering Properties of Foods","Dr. Usman Tariq",3,9,6,10,18,43,C-,5.1
+2018-ag-4020,"MUHAMMAD KHAN","Fall Semester 2020-21",1.4,ENG-514,"Technical Writing","Dr. Nadia Bibi",4,9,6,0,20,35,D+,5.2
+2019-ag-4021,"AHMAD ALI","Spring Semester 2019-20",1.225,MATH-111,"Plant Pathology","Dr. Maria Siddiqui",2,7,3,9,10,29,D+,2.6
+2019-ag-4021,"AHMAD ALI","Spring Semester 2019-20",1.225,STAT-112,"Food Microbiology","Dr. Usman Tariq",3,8,3,0,13,24,D,3
+2019-ag-4021,"AHMAD ALI","Spring Semester 2019-20",1.225,CS-113,"English Composition","Dr. Nadia Bibi",3,9,3,11,16,39,C-,5.1
+2019-ag-4021,"AHMAD ALI","Spring Semester 2019-20",1.225,AG-114,"Crop Production","Dr. Abid Aslam Maan",4,4,3,0,19,26,D,4
+2019-ag-4021,"AHMAD ALI","Fall Semester 2019-20",1.4467,STAT-211,"Food Microbiology","Dr. Maria Siddiqui",3,7,4,9,11,31,D+,3.9
+2019-ag-4021,"AHMAD ALI","Fall Semester 2019-20",1.4467,CS-212,"English Composition","Dr. Usman Tariq",3,8.5,4,0,14,27,D,3
+2019-ag-4021,"AHMAD ALI","Fall Semester 2019-20",1.4467,AG-213,"Crop Production","Dr. Nadia Bibi",4,10,4,11,17,42,C-,6.8
+2019-ag-4021,"AHMAD ALI","Fall Semester 2019-20",1.4467,FE-214,"Food Process Engineering","Dr. Abid Aslam Maan",2,4,4,0,20,28,D,2
+2019-ag-4021,"AHMAD ALI","Fall Semester 2019-20",1.4467,FST-215,"Engineering Properties of Foods","Dr. Sana Ullah",3,5.5,4,13,23,46,C,6
+2019-ag-4021,"AHMAD ALI","Winter Semester 2020-21",1.5368,CS-311,"English Composition","Dr. Maria Siddiqui",3,7,5,9,12,33,D+,3.9
+2019-ag-4021,"AHMAD ALI","Winter Semester 2020-21",1.5368,AG-312,"Crop Production","Dr. Usman Tariq",4,9,5,0,15,29,D+,5.2
+2019-ag-4021,"AHMAD ALI","Winter Semester 2020-21",1.5368,FE-313,"Food Process Engineering","Dr. Nadia Bibi",2,9.5,5,11,18,44,C-,3.4
+2019-ag-4021,"AHMAD ALI","Winter Semester 2020-21",1.5368,FST-314,"Engineering Properties of Foods","Dr. Abid Aslam Maan",3,4,5,0,21,30,D+,3.9
+2019-ag-4021,"AHMAD ALI","Winter Semester 2020-21",1.5368,ENG-315,"Technical Writing","Dr. Sana Ullah",3,6,5,13,24,48,C,6
+2019-ag-4021,"AHMAD ALI","Winter Semester 2020-21",1.5368,CH-316,"Organic Chemistry","Dr. Ayesha Khan",4,6.5,5,0,27,39,C-,6.8
+2019-ag-4021,"AHMAD ALI","Spring Semester 2020-21",1.475,AG-411,"Crop Production","Dr. Maria Siddiqui",4,7,6,9,13,35,D+,5.2
+2019-ag-4021,"AHMAD ALI","Spring Semester 2020-21",1.475,FE-412,"Food Process Engineering","Dr. Usman Tariq",2,8,6,0,16,30,D+,2.6
+2019-ag-4021,"AHMAD ALI","Spring Semester 2020-21",1.475,FST-413,"Engineering Properties of Foods","Dr. Nadia Bibi",3,9,6,11,19,45,C,6
+2019-ag-4021,"AHMAD ALI","Spring Semester 2020-21",1.475,ENG-414,"Technical Writing","Dr. Abid Aslam Maan",3,4,6,0,22,32,D+,3.9
+2019-ag-4021,"AHMAD ALI","Fall Semester 2021-22",1.4214,FE-511,"Food Process Engineering","Dr. Maria Siddiqui",2,7,2,9,14,32,D+,2.6
+2019-ag-4021,"AHMAD ALI","Fall Semester 2021-22",1.4214,FST-512,"Engineering Properties of Foods","Dr. Usman Tariq",3,8.5,2,0,17,28,D,3
+2019-ag-4021,"AHMAD ALI","Fall Semester 2021-22",1.4214,ENG-513,"Technical Writing","Dr. Nadia Bibi",3,10,2,11,20,43,C-,5.1
+2019-ag-4021,"AHMAD ALI","Fall Semester 2021-22",1.4214,CH-514,"Organic Chemistry","Dr. Abid Aslam Maan",4,4,2,0,23,29,D+,5.2
+2019-ag-4021,"AHMAD ALI","Fall Semester 2021-22",1.4214,MATH-515,"Applied Statistics","Dr. Sana Ullah",2,5.5,2,13,26,47,C,4
+2019-ag-4021,"AHMAD ALI","Winter Semester 2021-22",1.5222,FST-611,"Engineering Properties of Foods","Dr. Maria Siddiqui",3,7,3,9,15,34,D+,3.9
+2019-ag-4021,"AHMAD ALI","Winter Semester 2021-22",1.5222,ENG-612,"Technical Writing","Dr. Usman Tariq",3,9,3,0,18,30,D+,3.9
+2019-ag-4021,"AHMAD ALI","Winter Semester 2021-22",1.5222,CH-613,"Organic Chemistry","Dr. Nadia Bibi",4,9.5,3,11,21,45,C,8
+2019-ag-4021,"AHMAD ALI","Winter Semester 2021-22",1.5222,MATH-614,"Applied Statistics","Dr. Abid Aslam Maan",2,4,3,0,24,31,D+,2.6
+2019-ag-4021,"AHMAD ALI","Winter Semester 2021-22",1.5222,STAT-615,"Introduction to Computing","Dr. Sana Ullah",3,6,3,13,27,49,C,6
+2019-ag-4021,"AHMAD ALI","Winter Semester 2021-22",1.5222,CS-616,"Calculus I","Dr. Ayesha Khan",3,6.5,3,0,12,22,D,3
+2020-ag-4022,"ALI IQBAL","Spring Semester 2020-21",1.4214,STAT-111,"Food Microbiology","Dr. Usman Tariq",2,8,4,10,10,32,D+,2.6
+2020-ag-4022,"ALI IQBAL","Spring Semester 2020-21",1.4214,CS-112,"English Composition","Dr. Nadia Bibi",3,9,4,0,14,27,D,3
+2020-ag-4022,"ALI IQBAL","Spring Semester 2020-21",1.4214,AG-113,"Crop Production","Dr. Abid Aslam Maan",3,4,4,12,18,38,C-,5.1
+2020-ag-4022,"ALI IQBAL","Spring Semester 2020-21",1.4214,FE-114,"Food Process Engineering","Dr. Sana Ullah",4,5,4,0,22,31,D+,5.2
+2020-ag-4022,"ALI IQBAL","Spring Semester 2020-21",1.4214,FST-115,"Engineering Properties of Foods","Dr. Ayesha Khan",2,6,4,14,26,50,C,4
+2020-ag-4022,"ALI IQBAL","Fall Semester 2020-21",1.5056,CS-211,"English Composition","Dr. Usman Tariq",3,8,5,10,11,34,D+,3.9
+2020-ag-4022,"ALI IQBAL","Fall Semester 2020-21",1.5056,AG-212,"Crop Production","Dr. Nadia Bibi",3,9.5,5,0,15,30,D+,3.9
+2020-ag-4022,"ALI IQBAL","Fall Semester 2020-21",1.5056,FE-213,"Food Process Engineering","Dr. Abid Aslam Maan",4,5,5,12,19,41,C-,6.8
+2020-ag-4022,"ALI IQBAL","Fall Semester 2020-21",1.5056,FST-214,"Engineering Properties of Foods","Dr. Sana Ullah",2,5,5,0,23,33,D+,2.6
+2020-ag-4022,"ALI IQBAL","Fall Semester 2020-21",1.5056,ENG-215,"Technical Writing","Dr. Ayesha Khan",3,6.5,5,14,27,53,C+,6.9
+2020-ag-4022,"ALI IQBAL","Fall Semester 2020-21",1.5056,CH-216,"Organic Chemistry","Dr. Imran Ali",3,8,5,0,13,26,D,3
+2020-ag-4022,"ALI IQBAL","Winter Semester 2021-22",1.3667,AG-311,"Crop Production","Dr. Usman Tariq",3,8,6,10,12,36,D+,3.9
+2020-ag-4022,"ALI IQBAL","Winter Semester 2021-22",1.3667,FE-312,"Food Process Engineering","Dr. Nadia Bibi",4,10,6,0,16,32,D+,5.2
+2020-ag-4022,"ALI IQBAL","Winter Semester 2021-22",1.3667,FST-313,"Engineering Properties of Foods","Dr. Abid Aslam Maan",2,4.5,6,12,20,43,C-,3.4
+2020-ag-4022,"ALI IQBAL","Winter Semester 2021-22",1.3667,ENG-314,"Technical Writing","Dr. Sana Ullah",3,5,6,0,24,35,D+,3.9
+2020-ag-4022,"ALI IQBAL","Spring Semester 2021-22",1.3375,FE-411,"Food Process Engineering","Dr. Usman Tariq",4,8,2,10,13,33,D+,5.2
+2020-ag-4022,"ALI IQBAL","Spring Semester 2021-22",1.3375,FST-412,"Engineering Properties of Foods","Dr. Nadia Bibi",2,9,2,0,17,28,D,2
+2020-ag-4022,"ALI IQBAL","Spring Semester 2021-22",1.3375,ENG-413,"Technical Writing","Dr. Abid Aslam Maan",3,4,2,12,21,39,C-,5.1
+2020-ag-4022,"ALI IQBAL","Spring Semester 2021-22",1.3375,CH-414,"Organic Chemistry","Dr. Sana Ullah",3,5,2,0,25,32,D+,3.9
+2020-ag-4022,"ALI IQBAL","Spring Semester 2021-22",1.3375,MATH-415,"Applied Statistics","Dr. Ayesha Khan",4,6,2,14,11,33,D+,5.2
+2020-ag-4022,"ALI IQBAL","Fall Semester 2022-23",1.3176,FST-511,"Engineering Properties of Foods","Dr. Usman Tariq",2,8,3,10,14,35,D+,2.6
+2020-ag-4022,"ALI IQBAL","Fall Semester 2022-23",1.3176,ENG-512,"Technical Writing","Dr. Nadia Bibi",3,9.5,3,0,18,31,D+,3.9
+2020-ag-4022,"ALI IQBAL","Fall Semester 2022-23",1.3176,CH-513,"Organic Chemistry","Dr. Abid Aslam Maan",3,5,3,12,22,42,C-,5.1
+2020-ag-4022,"ALI IQBAL","Fall Semester 2022-23",1.3176,MATH-514,"Applied Statistics","Dr. Sana Ullah",4,5,3,0,26,34,D+,5.2
+2020-ag-4022,"ALI IQBAL","Fall Semester 2022-23",1.3176,STAT-515,"Introduction to Computing","Dr. Ayesha Khan",2,6.5,3,14,12,36,D+,2.6
+2020-ag-4022,"ALI IQBAL","Fall Semester 2022-23",1.3176,CS-516,"Calculus I","Dr. Imran Ali",3,8,3,0,16,27,D,3
+2020-ag-4022,"ALI IQBAL","Winter Semester 2022-23",1.5333,ENG-611,"Technical Writing","Dr. Usman Tariq",3,8,4,10,15,37,C-,5.1
+2020-ag-4022,"ALI IQBAL","Winter Semester 2022-23",1.5333,CH-612,"Organic Chemistry","Dr. Nadia Bibi",3,10,4,0,19,33,D+,3.9
+2020-ag-4022,"ALI IQBAL","Winter Semester 2022-23",1.5333,MATH-613,"Applied Statistics","Dr. Abid Aslam Maan",4,4.5,4,12,23,44,C-,6.8
+2020-ag-4022,"ALI IQBAL","Winter Semester 2022-23",1.5333,STAT-614,"Introduction to Computing","Dr. Sana Ullah",2,5,4,0,27,36,D+,2.6
+2020-ag-4022,"ALI IQBAL","Spring Semester 2023-24",1.4933,CH-711,"Organic Chemistry","Dr. Usman Tariq",3,8,5,10,16,39,C-,5.1
+2020-ag-4022,"ALI IQBAL","Spring Semester 2023-24",1.4933,MATH-712,"Applied Statistics","Dr. Nadia Bibi",4,9,5,0,20,34,D+,5.2
+2020-ag-4022,"ALI IQBAL","Spring Semester 2023-24",1.4933,STAT-713,"Introduction to Computing","Dr. Abid Aslam Maan",2,4,5,12,24,45,C,4
+2020-ag-4022,"ALI IQBAL","Spring Semester 2023-24",1.4933,CS-714,"Calculus I","Dr. Sana Ullah",3,5,5,0,10,20,D,3
+2020-ag-4022,"ALI IQBAL","Spring Semester 2023-24",1.4933,AG-715,"Soil Science","Dr. Ayesha Khan",3,6,5,14,14,39,C-,5.1
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2021-22",1.3647,CS-111,"English Composition","Dr. Nadia Bibi",2,9,5,11,10,35,D+,2.6
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2021-22",1.3647,AG-112,"Crop Production","Dr. Abid Aslam Maan",3,4,5,0,15,24,D,3
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2021-22",1.3647,FE-113,"Food Process Engineering","Dr. Sana Ullah",3,5,5,13,20,43,C-,5.1
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2021-22",1.3647,FST-114,"Engineering Properties of Foods","Dr. Ayesha Khan",4,6,5,0,25,36,D+,5.2
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2021-22",1.3647,ENG-115,"Technical Writing","Dr. Imran Ali",2,7,5,15,12,39,C-,3.4
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2021-22",1.3647,CH-116,"Organic Chemistry","Dr. Hassan Raza",3,8,5,0,17,30,D+,3.9
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2021-22",1.625,AG-211,"Crop Production","Dr. Nadia Bibi",3,9,6,11,11,37,C-,5.1
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2021-22",1.625,FE-212,"Food Process Engineering","Dr. Abid Aslam Maan",3,4.5,6,0,16,27,D,3
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2021-22",1.625,FST-213,"Engineering Properties of Foods","Dr. Sana Ullah",4,6,6,13,21,46,C,8
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2021-22",1.625,ENG-214,"Technical Writing","Dr. Ayesha Khan",2,6,6,0,26,38,C-,3.4
+2021-ag-4023,"HASSAN SANDHU","Winter Semester 2022-23",1.3533,FE-311,"Food Process Engineering","Dr. Nadia Bibi",3,9,2,11,12,34,D+,3.9
+2021-ag-4023,"HASSAN SANDHU","Winter Semester 2022-23",1.3533,FST-312,"Engineering Properties of Foods","Dr. Abid Aslam Maan",4,5,2,0,17,24,D,4
+2021-ag-4023,"HASSAN SANDHU","Winter Semester 2022-23",1.3533,ENG-313,"Technical Writing","Dr. Sana Ullah",2,5.5,2,13,22,43,C-,3.4
+2021-ag-4023,"HASSAN SANDHU","Winter Semester 2022-23",1.3533,CH-314,"Organic Chemistry","Dr. Ayesha Khan",3,6,2,0,27,35,D+,3.9
+2021-ag-4023,"HASSAN SANDHU","Winter Semester 2022-23",1.3533,MATH-315,"Applied Statistics","Dr. Imran Ali",3,8,2,15,14,39,C-,5.1
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2022-23",1.3722,FST-411,"Engineering Properties of Foods","Dr. Nadia Bibi",4,9,3,11,13,36,D+,5.2
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2022-23",1.3722,ENG-412,"Technical Writing","Dr. Abid Aslam Maan",2,4,3,0,18,25,D,2
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2022-23",1.3722,CH-413,"Organic Chemistry","Dr. Sana Ullah",3,5,3,13,23,44,C-,5.1
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2022-23",1.3722,MATH-414,"Applied Statistics","Dr. Ayesha Khan",3,6,3,0,10,19,D,3
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2022-23",1.3722,STAT-415,"Introduction to Computing","Dr. Imran Ali",4,7,3,15,15,40,C-,6.8
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2022-23",1.3722,CS-416,"Calculus I","Dr. Hassan Raza",2,8,3,0,20,31,D+,2.6
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2023-24",1.3667,ENG-511,"Technical Writing","Dr. Nadia Bibi",2,9,4,11,14,38,C-,3.4
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2023-24",1.3667,CH-512,"Organic Chemistry","Dr. Abid Aslam Maan",3,4.5,4,0,19,28,D,3
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2023-24",1.3667,MATH-513,"Applied Statistics","Dr. Sana Ullah",3,6,4,13,24,47,C,6
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2023-24",1.3667,STAT-514,"Introduction to Computing","Dr. Ayesha Khan",4,6,4,0,11,21,D,4
+2021-ag-4023,"HASSAN SANDHU","Winter Semester 2023-24",1.6667,CH-611,"Organic Chemistry","Dr. Nadia Bibi",3,9,5,11,15,40,C-,5.1
+2021-ag-4023,"HASSAN SANDHU","Winter Semester 2023-24",1.6667,MATH-612,"Applied Statistics","Dr. Abid Aslam Maan",3,5,5,0,20,30,D+,3.9
+2021-ag-4023,"HASSAN SANDHU","Winter Semester 2023-24",1.6667,STAT-613,"Introduction to Computing","Dr. Sana Ullah",4,5.5,5,13,25,49,C,8
+2021-ag-4023,"HASSAN SANDHU","Winter Semester 2023-24",1.6667,CS-614,"Calculus I","Dr. Ayesha Khan",2,6,5,0,12,23,D,2
+2021-ag-4023,"HASSAN SANDHU","Winter Semester 2023-24",1.6667,AG-615,"Soil Science","Dr. Imran Ali",3,8,5,15,17,45,C,6
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2024-25",1.5842,MATH-711,"Applied Statistics","Dr. Nadia Bibi",3,9,6,11,16,42,C-,5.1
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2024-25",1.5842,STAT-712,"Introduction to Computing","Dr. Abid Aslam Maan",4,4,6,0,21,31,D+,5.2
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2024-25",1.5842,CS-713,"Calculus I","Dr. Sana Ullah",2,5,6,13,26,50,C,4
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2024-25",1.5842,AG-714,"Soil Science","Dr. Ayesha Khan",3,6,6,0,13,25,D,3
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2024-25",1.5842,FE-715,"Plant Pathology","Dr. Imran Ali",3,7,6,15,18,46,C,6
+2021-ag-4023,"HASSAN SANDHU","Spring Semester 2024-25",1.5842,FST-716,"Food Microbiology","Dr. Hassan Raza",4,8,6,0,23,37,C-,6.8
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2024-25",1.5333,STAT-811,"Introduction to Computing","Dr. Nadia Bibi",4,9,2,11,17,39,C-,6.8
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2024-25",1.5333,CS-812,"Calculus I","Dr. Abid Aslam Maan",2,4.5,2,0,22,29,D+,2.6
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2024-25",1.5333,AG-813,"Soil Science","Dr. Sana Ullah",3,6,2,13,27,48,C,6
+2021-ag-4023,"HASSAN SANDHU","Fall Semester 2024-25",1.5333,FE-814,"Plant Pathology","Dr. Ayesha Khan",3,6,2,0,14,22,D,3
+2022-ag-4024,"USMAN RAZA","Spring Semester 2022-23",1.3,AG-111,"Crop Production","Dr. Abid Aslam Maan",2,4,6,12,10,32,D+,2.6
+2022-ag-4024,"USMAN RAZA","Spring Semester 2022-23",1.3,FE-112,"Food Process Engineering","Dr. Sana Ullah",3,5,6,0,16,27,D,3
+2022-ag-4024,"USMAN RAZA","Spring Semester 2022-23",1.3,FST-113,"Engineering Properties of Foods","Dr. Ayesha Khan",3,6,6,14,22,48,C,6
+2022-ag-4024,"USMAN RAZA","Spring Semester 2022-23",1.3,ENG-114,"Technical Writing","Dr. Imran Ali",4,7,6,0,10,23,D,4
+2022-ag-4024,"USMAN RAZA","Fall Semester 2022-23",1.4667,FE-211,"Food Process Engineering","Dr. Abid Aslam Maan",3,4,2,12,11,29,D+,3.9
+2022-ag-4024,"USMAN RAZA","Fall Semester 2022-23",1.4667,FST-212,"Engineering Properties of Foods","Dr. Sana Ullah",3,5.5,2,0,17,25,D,3
+2022-ag-4024,"USMAN RAZA","Fall Semester 2022-23",1.4667,ENG-213,"Technical Writing","Dr. Ayesha Khan",4,7,2,14,23,46,C,8
+2022-ag-4024,"USMAN RAZA","Fall Semester 2022-23",1.4667,CH-214,"Organic Chemistry","Dr. Imran Ali",2,7,2,0,11,20,D,2
+2022-ag-4024,"USMAN RAZA","Fall Semester 2022-23",1.4667,MATH-215,"Applied Statistics","Dr. Hassan Raza",3,8.5,2,16,17,44,C-,5.1
+2022-ag-4024,"USMAN RAZA","Winter Semester 2023-24",1.4579,FST-311,"Engineering Properties of Foods","Dr. Abid Aslam Maan",3,4,3,12,12,31,D+,3.9
+2022-ag-4024,"USMAN RAZA","Winter Semester 2023-24",1.4579,ENG-312,"Technical Writing","Dr. Sana Ullah",4,6,3,0,18,27,D,4
+2022-ag-4024,"USMAN RAZA","Winter Semester 2023-24",1.4579,CH-313,"Organic Chemistry","Dr. Ayesha Khan",2,6.5,3,14,24,48,C,4
+2022-ag-4024,"USMAN RAZA","Winter Semester 2023-24",1.4579,MATH-314,"Applied Statistics","Dr. Imran Ali",3,7,3,0,12,22,D,3
+2022-ag-4024,"USMAN RAZA","Winter Semester 2023-24",1.4579,STAT-315,"Introduction to Computing","Dr. Hassan Raza",3,9,3,16,18,46,C,6
+2022-ag-4024,"USMAN RAZA","Winter Semester 2023-24",1.4579,CS-316,"Calculus I","Dr. Maria Siddiqui",4,9.5,3,0,24,37,C-,6.8
+2018-ag-4025,"BILAL HASSAN","Spring Semester 2018-19",1.4,FE-111,"Food Process Engineering","Dr. Sana Ullah",2,5,2,13,10,30,D+,2.6
+2018-ag-4025,"BILAL HASSAN","Spring Semester 2018-19",1.4,FST-112,"Engineering Properties of Foods","Dr. Ayesha Khan",3,6,2,0,17,25,D,3
+2018-ag-4025,"BILAL HASSAN","Spring Semester 2018-19",1.4,ENG-113,"Technical Writing","Dr. Imran Ali",3,7,2,15,24,48,C,6
+2018-ag-4025,"BILAL HASSAN","Spring Semester 2018-19",1.4,CH-114,"Organic Chemistry","Dr. Hassan Raza",4,8,2,0,13,23,D,4
+2018-ag-4025,"BILAL HASSAN","Spring Semester 2018-19",1.4,MATH-115,"Applied Statistics","Dr. Maria Siddiqui",2,9,2,17,20,48,C,4
+2018-ag-4025,"BILAL HASSAN","Fall Semester 2018-19",1.4389,FST-211,"Engineering Properties of Foods","Dr. Sana Ullah",3,5,3,13,11,32,D+,3.9
+2018-ag-4025,"BILAL HASSAN","Fall Semester 2018-19",1.4389,ENG-212,"Technical Writing","Dr. Ayesha Khan",3,6.5,3,0,18,28,D,3
+2018-ag-4025,"BILAL HASSAN","Fall Semester 2018-19",1.4389,CH-213,"Organic Chemistry","Dr. Imran Ali",4,8,3,15,25,51,C,8
+2018-ag-4025,"BILAL HASSAN","Fall Semester 2018-19",1.4389,MATH-214,"Applied Statistics","Dr. Hassan Raza",2,8,3,0,14,25,D,2
+2018-ag-4025,"BILAL HASSAN","Fall Semester 2018-19",1.4389,STAT-215,"Introduction to Computing","Dr. Maria Siddiqui",3,9.5,3,17,21,51,C,6
+2018-ag-4025,"BILAL HASSAN","Fall Semester 2018-19",1.4389,CS-216,"Calculus I","Dr. Usman Tariq",3,5,3,0,10,18,D,3
+2018-ag-4025,"BILAL HASSAN","Winter Semester 2019-20",1.3917,ENG-311,"Technical Writing","Dr. Sana Ullah",3,5,4,13,12,34,D+,3.9
+2018-ag-4025,"BILAL HASSAN","Winter Semester 2019-20",1.3917,CH-312,"Organic Chemistry","Dr. Ayesha Khan",4,7,4,0,19,30,D+,5.2
+2018-ag-4025,"BILAL HASSAN","Winter Semester 2019-20",1.3917,MATH-313,"Applied Statistics","Dr. Imran Ali",2,7.5,4,15,26,53,C+,4.6
+2018-ag-4025,"BILAL HASSAN","Winter Semester 2019-20",1.3917,STAT-314,"Introduction to Computing","Dr. Hassan Raza",3,8,4,0,15,27,D,3
+2018-ag-4025,"BILAL HASSAN","Spring Semester 2019-20",1.7375,CH-411,"Organic Chemistry","Dr. Sana Ullah",4,5,5,13,13,36,D+,5.2
+2018-ag-4025,"BILAL HASSAN","Spring Semester 2019-20",1.7375,MATH-412,"Applied Statistics","Dr. Ayesha Khan",2,6,5,0,20,31,D+,2.6
+2018-ag-4025,"BILAL HASSAN","Spring Semester 2019-20",1.7375,STAT-413,"Introduction to Computing","Dr. Imran Ali",3,7,5,15,27,54,C+,6.9
+2018-ag-4025,"BILAL HASSAN","Spring Semester 2019-20",1.7375,CS-414,"Calculus I","Dr. Hassan Raza",3,8,5,0,16,29,D+,3.9
+2018-ag-4025,"BILAL HASSAN","Spring Semester 2019-20",1.7375,AG-415,"Soil Science","Dr. Maria Siddiqui",4,9,5,17,23,54,C+,9.2
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2019-20",1.3471,FST-111,"Engineering Properties of Foods","Dr. Ayesha Khan",2,6,3,14,10,33,D+,2.6
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2019-20",1.3471,ENG-112,"Technical Writing","Dr. Imran Ali",3,7,3,0,18,28,D,3
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2019-20",1.3471,CH-113,"Organic Chemistry","Dr. Hassan Raza",3,8,3,16,26,53,C+,6.9
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2019-20",1.3471,MATH-114,"Applied Statistics","Dr. Maria Siddiqui",4,9,3,0,16,28,D,4
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2019-20",1.3471,STAT-115,"Introduction to Computing","Dr. Usman Tariq",2,4,3,8,24,39,C-,3.4
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2019-20",1.3471,CS-116,"Calculus I","Dr. Nadia Bibi",3,5,3,0,14,22,D,3
+2019-ag-4026,"HAMZA CHEEMA","Fall Semester 2019-20",1.6333,ENG-211,"Technical Writing","Dr. Ayesha Khan",3,6,4,14,11,35,D+,3.9
+2019-ag-4026,"HAMZA CHEEMA","Fall Semester 2019-20",1.6333,CH-212,"Organic Chemistry","Dr. Imran Ali",3,7.5,4,0,19,31,D+,3.9
+2019-ag-4026,"HAMZA CHEEMA","Fall Semester 2019-20",1.6333,MATH-213,"Applied Statistics","Dr. Hassan Raza",4,9,4,16,27,56,C+,9.2
+2019-ag-4026,"HAMZA CHEEMA","Fall Semester 2019-20",1.6333,STAT-214,"Introduction to Computing","Dr. Maria Siddiqui",2,9,4,0,17,30,D+,2.6
+2019-ag-4026,"HAMZA CHEEMA","Winter Semester 2020-21",1.5133,CH-311,"Organic Chemistry","Dr. Ayesha Khan",3,6,5,14,12,37,C-,5.1
+2019-ag-4026,"HAMZA CHEEMA","Winter Semester 2020-21",1.5133,MATH-312,"Applied Statistics","Dr. Imran Ali",4,8,5,0,20,33,D+,5.2
+2019-ag-4026,"HAMZA CHEEMA","Winter Semester 2020-21",1.5133,STAT-313,"Introduction to Computing","Dr. Hassan Raza",2,8.5,5,16,10,40,C-,3.4
+2019-ag-4026,"HAMZA CHEEMA","Winter Semester 2020-21",1.5133,CS-314,"Calculus I","Dr. Maria Siddiqui",3,9,5,0,18,32,D+,3.9
+2019-ag-4026,"HAMZA CHEEMA","Winter Semester 2020-21",1.5133,AG-315,"Soil Science","Dr. Usman Tariq",3,5,5,8,26,44,C-,5.1
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2020-21",1.5778,MATH-411,"Applied Statistics","Dr. Ayesha Khan",4,6,6,14,13,39,C-,6.8
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2020-21",1.5778,STAT-412,"Introduction to Computing","Dr. Imran Ali",2,7,6,0,21,34,D+,2.6
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2020-21",1.5778,CS-413,"Calculus I","Dr. Hassan Raza",3,8,6,16,11,41,C-,5.1
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2020-21",1.5778,AG-414,"Soil Science","Dr. Maria Siddiqui",3,9,6,0,19,34,D+,3.9
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2020-21",1.5778,FE-415,"Plant Pathology","Dr. Usman Tariq",4,4,6,8,27,45,C,8
+2019-ag-4026,"HAMZA CHEEMA","Spring Semester 2020-21",1.5778,FST-416,"Food Microbiology","Dr. Nadia Bibi",2,5,6,0,17,28,D,2
+2019-ag-4026,"HAMZA CHEEMA","Fall Semester 2021-22",1.4,STAT-511,"Introduction to Computing","Dr. Ayesha Khan",2,6,2,14,14,36,D+,2.6
+2019-ag-4026,"HAMZA CHEEMA","Fall Semester 2021-22",1.4,CS-512,"Calculus I","Dr. Imran Ali",3,7.5,2,0,22,32,D+,3.9
+2019-ag-4026,"HAMZA CHEEMA","Fall Semester 2021-22",1.4,AG-513,"Soil Science","Dr. Hassan Raza",3,9,2,16,12,39,C-,5.1
+2019-ag-4026,"HAMZA CHEEMA","Fall Semester 2021-22",1.4,FE-514,"Plant Pathology","Dr. Maria Siddiqui",4,9,2,0,20,31,D+,5.2
+2020-ag-4027,"SAEED MALIK","Spring Semester 2020-21",1.3,ENG-111,"Technical Writing","Dr. Imran Ali",2,7,4,15,10,36,D+,2.6
+2020-ag-4027,"SAEED MALIK","Spring Semester 2020-21",1.3,CH-112,"Organic Chemistry","Dr. Hassan Raza",3,8,4,0,19,31,D+,3.9
+2020-ag-4027,"SAEED MALIK","Spring Semester 2020-21",1.3,MATH-113,"Applied Statistics","Dr. Maria Siddiqui",3,9,4,17,10,40,C-,5.1
+2020-ag-4027,"SAEED MALIK","Spring Semester 2020-21",1.3,STAT-114,"Introduction to Computing","Dr. Usman Tariq",4,4,4,0,19,27,D,4
+2020-ag-4027,"SAEED MALIK","Fall Semester 2020-21",1.4867,CH-211,"Organic Chemistry","Dr. Imran Ali",3,7,5,15,11,38,C-,5.1
+2020-ag-4027,"SAEED MALIK","Fall Semester 2020-21",1.4867,MATH-212,"Applied Statistics","Dr. Hassan Raza",3,8.5,5,0,20,34,D+,3.9
+2020-ag-4027,"SAEED MALIK","Fall Semester 2020-21",1.4867,STAT-213,"Introduction to Computing","Dr. Maria Siddiqui",4,10,5,17,11,43,C-,6.8
+2020-ag-4027,"SAEED MALIK","Fall Semester 2020-21",1.4867,CS-214,"Calculus I","Dr. Usman Tariq",2,4,5,0,20,29,D+,2.6
+2020-ag-4027,"SAEED MALIK","Fall Semester 2020-21",1.4867,AG-215,"Soil Science","Dr. Nadia Bibi",3,5.5,5,9,11,31,D+,3.9
+2020-ag-4027,"SAEED MALIK","Winter Semester 2021-22",1.4368,MATH-311,"Applied Statistics","Dr. Imran Ali",3,7,6,15,12,40,C-,5.1
+2020-ag-4027,"SAEED MALIK","Winter Semester 2021-22",1.4368,STAT-312,"Introduction to Computing","Dr. Hassan Raza",4,9,6,0,21,36,D+,5.2
+2020-ag-4027,"SAEED MALIK","Winter Semester 2021-22",1.4368,CS-313,"Calculus I","Dr. Maria Siddiqui",2,9.5,6,17,12,45,C,4
+2020-ag-4027,"SAEED MALIK","Winter Semester 2021-22",1.4368,AG-314,"Soil Science","Dr. Usman Tariq",3,4,6,0,21,31,D+,3.9
+2020-ag-4027,"SAEED MALIK","Winter Semester 2021-22",1.4368,FE-315,"Plant Pathology","Dr. Nadia Bibi",3,6,6,9,12,33,D+,3.9
+2020-ag-4027,"SAEED MALIK","Winter Semester 2021-22",1.4368,FST-316,"Food Microbiology","Dr. Abid Aslam Maan",4,6.5,6,0,21,34,D+,5.2
+2020-ag-4027,"SAEED MALIK","Spring Semester 2021-22",1.4583,STAT-411,"Introduction to Computing","Dr. Imran Ali",4,7,2,15,13,37,C-,6.8
+2020-ag-4027,"SAEED MALIK","Spring Semester 2021-22",1.4583,CS-412,"Calculus I","Dr. Hassan Raza",2,8,2,0,22,32,D+,2.6
+2020-ag-4027,"SAEED MALIK","Spring Semester 2021-22",1.4583,AG-413,"Soil Science","Dr. Maria Siddiqui",3,9,2,17,13,41,C-,5.1
+2020-ag-4027,"SAEED MALIK","Spring Semester 2021-22",1.4583,FE-414,"Plant Pathology","Dr. Usman Tariq",3,4,2,0,22,28,D,3
+2020-ag-4027,"SAEED MALIK","Fall Semester 2022-23",1.4429,CS-511,"Calculus I","Dr. Imran Ali",2,7,3,15,14,39,C-,3.4
+2020-ag-4027,"SAEED MALIK","Fall Semester 2022-23",1.4429,AG-512,"Soil Science","Dr. Hassan Raza",3,8.5,3,0,23,35,D+,3.9
+2020-ag-4027,"SAEED MALIK","Fall Semester 2022-23",1.4429,FE-513,"Plant Pathology","Dr. Maria Siddiqui",3,10,3,17,14,44,C-,5.1
+2020-ag-4027,"SAEED MALIK","Fall Semester 2022-23",1.4429,FST-514,"Food Microbiology","Dr. Usman Tariq",4,4,3,0,23,30,D+,5.2
+2020-ag-4027,"SAEED MALIK","Fall Semester 2022-23",1.4429,ENG-515,"English Composition","Dr. Nadia Bibi",2,5.5,3,9,14,32,D+,2.6
+2020-ag-4027,"SAEED MALIK","Winter Semester 2022-23",1.5889,AG-611,"Soil Science","Dr. Imran Ali",3,7,4,15,15,41,C-,5.1
+2020-ag-4027,"SAEED MALIK","Winter Semester 2022-23",1.5889,FE-612,"Plant Pathology","Dr. Hassan Raza",3,9,4,0,24,37,C-,5.1
+2020-ag-4027,"SAEED MALIK","Winter Semester 2022-23",1.5889,FST-613,"Food Microbiology","Dr. Maria Siddiqui",4,9.5,4,17,15,46,C,8
+2020-ag-4027,"SAEED MALIK","Winter Semester 2022-23",1.5889,ENG-614,"English Composition","Dr. Usman Tariq",2,4,4,0,24,32,D+,2.6
+2020-ag-4027,"SAEED MALIK","Winter Semester 2022-23",1.5889,CH-615,"Crop Production","Dr. Nadia Bibi",3,6,4,9,15,34,D+,3.9
+2020-ag-4027,"SAEED MALIK","Winter Semester 2022-23",1.5889,MATH-616,"Food Process Engineering","Dr. Abid Aslam Maan",3,6.5,4,0,24,35,D+,3.9
+2021-ag-4028,"OMAR AHMED","Spring Semester 2021-22",1.3571,CH-111,"Organic Chemistry","Dr. Hassan Raza",2,8,5,16,10,39,C-,3.4
+2021-ag-4028,"OMAR AHMED","Spring Semester 2021-22",1.3571,MATH-112,"Applied Statistics","Dr. Maria Siddiqui",3,9,5,0,20,34,D+,3.9
+2021-ag-4028,"OMAR AHMED","Spring Semester 2021-22",1.3571,STAT-113,"Introduction to Computing","Dr. Usman Tariq",3,4,5,8,12,29,D+,3.9
+2021-ag-4028,"OMAR AHMED","Spring Semester 2021-22",1.3571,CS-114,"Calculus I","Dr. Nadia Bibi",4,5,5,0,22,32,D+,5.2
+2021-ag-4028,"OMAR AHMED","Spring Semester 2021-22",1.3571,AG-115,"Soil Science","Dr. Abid Aslam Maan",2,6,5,10,14,35,D+,2.6
+2021-ag-4028,"OMAR AHMED","Fall Semester 2021-22",1.5667,MATH-211,"Applied Statistics","Dr. Hassan Raza",3,8,6,16,11,41,C-,5.1
+2021-ag-4028,"OMAR AHMED","Fall Semester 2021-22",1.5667,STAT-212,"Introduction to Computing","Dr. Maria Siddiqui",3,9.5,6,0,21,37,C-,5.1
+2021-ag-4028,"OMAR AHMED","Fall Semester 2021-22",1.5667,CS-213,"Calculus I","Dr. Usman Tariq",4,5,6,8,13,32,D+,5.2
+2021-ag-4028,"OMAR AHMED","Fall Semester 2021-22",1.5667,AG-214,"Soil Science","Dr. Nadia Bibi",2,5,6,0,23,34,D+,2.6
+2021-ag-4028,"OMAR AHMED","Fall Semester 2021-22",1.5667,FE-215,"Plant Pathology","Dr. Abid Aslam Maan",3,6.5,6,10,15,38,C-,5.1
+2021-ag-4028,"OMAR AHMED","Fall Semester 2021-22",1.5667,FST-216,"Food Microbiology","Dr. Sana Ullah",3,8,6,0,25,39,C-,5.1
+2021-ag-4028,"OMAR AHMED","Winter Semester 2022-23",1.4,STAT-311,"Introduction to Computing","Dr. Hassan Raza",3,8,2,16,12,38,C-,5.1
+2021-ag-4028,"OMAR AHMED","Winter Semester 2022-23",1.4,CS-312,"Calculus I","Dr. Maria Siddiqui",4,10,2,0,22,34,D+,5.2
+2021-ag-4028,"OMAR AHMED","Winter Semester 2022-23",1.4,AG-313,"Soil Science","Dr. Usman Tariq",2,4.5,2,8,14,29,D+,2.6
+2021-ag-4028,"OMAR AHMED","Winter Semester 2022-23",1.4,FE-314,"Plant Pathology","Dr. Nadia Bibi",3,5,2,0,24,31,D+,3.9
+2021-ag-4028,"OMAR AHMED","Spring Semester 2022-23",1.4,CS-411,"Calculus I","Dr. Hassan Raza",4,8,3,16,13,40,C-,6.8
+2021-ag-4028,"OMAR AHMED","Spring Semester 2022-23",1.4,AG-412,"Soil Science","Dr. Maria Siddiqui",2,9,3,0,23,35,D+,2.6
+2021-ag-4028,"OMAR AHMED","Spring Semester 2022-23",1.4,FE-413,"Plant Pathology","Dr. Usman Tariq",3,4,3,8,15,30,D+,3.9
+2021-ag-4028,"OMAR AHMED","Spring Semester 2022-23",1.4,FST-414,"Food Microbiology","Dr. Nadia Bibi",3,5,3,0,25,33,D+,3.9
+2021-ag-4028,"OMAR AHMED","Spring Semester 2022-23",1.4,ENG-415,"English Composition","Dr. Abid Aslam Maan",4,6,3,10,17,36,D+,5.2
+2021-ag-4028,"OMAR AHMED","Fall Semester 2023-24",1.4118,AG-511,"Soil Science","Dr. Hassan Raza",2,8,4,16,14,42,C-,3.4
+2021-ag-4028,"OMAR AHMED","Fall Semester 2023-24",1.4118,FE-512,"Plant Pathology","Dr. Maria Siddiqui",3,9.5,4,0,24,38,C-,5.1
+2021-ag-4028,"OMAR AHMED","Fall Semester 2023-24",1.4118,FST-513,"Food Microbiology","Dr. Usman Tariq",3,5,4,8,16,33,D+,3.9
+2021-ag-4028,"OMAR AHMED","Fall Semester 2023-24",1.4118,ENG-514,"English Composition","Dr. Nadia Bibi",4,5,4,0,26,35,D+,5.2
+2021-ag-4028,"OMAR AHMED","Fall Semester 2023-24",1.4118,CH-515,"Crop Production","Dr. Abid Aslam Maan",2,6.5,4,10,18,39,C-,3.4
+2021-ag-4028,"OMAR AHMED","Fall Semester 2023-24",1.4118,MATH-516,"Food Process Engineering","Dr. Sana Ullah",3,8,4,0,10,22,D,3
+2021-ag-4028,"OMAR AHMED","Winter Semester 2023-24",1.5667,FE-611,"Plant Pathology","Dr. Hassan Raza",3,8,5,16,15,44,C-,5.1
+2021-ag-4028,"OMAR AHMED","Winter Semester 2023-24",1.5667,FST-612,"Food Microbiology","Dr. Maria Siddiqui",3,10,5,0,25,40,C-,5.1
+2021-ag-4028,"OMAR AHMED","Winter Semester 2023-24",1.5667,ENG-613,"English Composition","Dr. Usman Tariq",4,4.5,5,8,17,35,D+,5.2
+2021-ag-4028,"OMAR AHMED","Winter Semester 2023-24",1.5667,CH-614,"Crop Production","Dr. Nadia Bibi",2,5,5,0,27,37,C-,3.4
+2021-ag-4028,"OMAR AHMED","Spring Semester 2024-25",1.5667,FST-711,"Food Microbiology","Dr. Hassan Raza",3,8,6,16,16,46,C,6
+2021-ag-4028,"OMAR AHMED","Spring Semester 2024-25",1.5667,ENG-712,"English Composition","Dr. Maria Siddiqui",4,9,6,0,26,41,C-,6.8
+2021-ag-4028,"OMAR AHMED","Spring Semester 2024-25",1.5667,CH-713,"Crop Production","Dr. Usman Tariq",2,4,6,8,18,36,D+,2.6
+2021-ag-4028,"OMAR AHMED","Spring Semester 2024-25",1.5667,MATH-714,"Food Process Engineering","Dr. Nadia Bibi",3,5,6,0,10,21,D,3
+2021-ag-4028,"OMAR AHMED","Spring Semester 2024-25",1.5667,STAT-715,"Engineering Properties of Foods","Dr. Abid Aslam Maan",3,6,6,10,20,42,C-,5.1
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2022-23",1.4353,MATH-111,"Applied Statistics","Dr. Maria Siddiqui",2,9,6,17,10,42,C-,3.4
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2022-23",1.4353,STAT-112,"Introduction to Computing","Dr. Usman Tariq",3,4,6,0,21,31,D+,3.9
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2022-23",1.4353,CS-113,"Calculus I","Dr. Nadia Bibi",3,5,6,9,14,34,D+,3.9
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2022-23",1.4353,AG-114,"Soil Science","Dr. Abid Aslam Maan",4,6,6,0,25,37,C-,6.8
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2022-23",1.4353,FE-115,"Plant Pathology","Dr. Sana Ullah",2,7,6,11,18,42,C-,3.4
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2022-23",1.4353,FST-116,"Food Microbiology","Dr. Ayesha Khan",3,8,6,0,11,25,D,3
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2022-23",1.4,STAT-211,"Introduction to Computing","Dr. Maria Siddiqui",3,9,2,17,11,39,C-,5.1
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2022-23",1.4,CS-212,"Calculus I","Dr. Usman Tariq",3,4.5,2,0,22,29,D+,3.9
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2022-23",1.4,AG-213,"Soil Science","Dr. Nadia Bibi",4,6,2,9,15,32,D+,5.2
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2022-23",1.4,FE-214,"Plant Pathology","Dr. Abid Aslam Maan",2,6,2,0,26,34,D+,2.6
+2022-ag-4029,"ZAIN BUTT","Winter Semester 2023-24",1.46,CS-311,"Calculus I","Dr. Maria Siddiqui",3,9,3,17,12,41,C-,5.1
+2022-ag-4029,"ZAIN BUTT","Winter Semester 2023-24",1.46,AG-312,"Soil Science","Dr. Usman Tariq",4,5,3,0,23,31,D+,5.2
+2022-ag-4029,"ZAIN BUTT","Winter Semester 2023-24",1.46,FE-313,"Plant Pathology","Dr. Nadia Bibi",2,5.5,3,9,16,34,D+,2.6
+2022-ag-4029,"ZAIN BUTT","Winter Semester 2023-24",1.46,FST-314,"Food Microbiology","Dr. Abid Aslam Maan",3,6,3,0,27,36,D+,3.9
+2022-ag-4029,"ZAIN BUTT","Winter Semester 2023-24",1.46,ENG-315,"English Composition","Dr. Sana Ullah",3,8,3,11,20,42,C-,5.1
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2023-24",1.3944,AG-411,"Soil Science","Dr. Maria Siddiqui",4,9,4,17,13,43,C-,6.8
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2023-24",1.3944,FE-412,"Plant Pathology","Dr. Usman Tariq",2,4,4,0,24,32,D+,2.6
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2023-24",1.3944,FST-413,"Food Microbiology","Dr. Nadia Bibi",3,5,4,9,17,35,D+,3.9
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2023-24",1.3944,ENG-414,"English Composition","Dr. Abid Aslam Maan",3,6,4,0,10,20,D,3
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2023-24",1.3944,CH-415,"Crop Production","Dr. Sana Ullah",4,7,4,11,21,43,C-,6.8
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2023-24",1.3944,MATH-416,"Food Process Engineering","Dr. Ayesha Khan",2,8,4,0,14,26,D,2
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2024-25",1.4167,FE-511,"Plant Pathology","Dr. Maria Siddiqui",2,9,5,17,14,45,C,4
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2024-25",1.4167,FST-512,"Food Microbiology","Dr. Usman Tariq",3,4.5,5,0,25,35,D+,3.9
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2024-25",1.4167,ENG-513,"English Composition","Dr. Nadia Bibi",3,6,5,9,18,38,C-,5.1
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2024-25",1.4167,CH-514,"Crop Production","Dr. Abid Aslam Maan",4,6,5,0,11,22,D,4
+2022-ag-4029,"ZAIN BUTT","Winter Semester 2024-25",1.7267,FST-611,"Food Microbiology","Dr. Maria Siddiqui",3,9,6,17,15,47,C,6
+2022-ag-4029,"ZAIN BUTT","Winter Semester 2024-25",1.7267,ENG-612,"English Composition","Dr. Usman Tariq",3,5,6,0,26,37,C-,5.1
+2022-ag-4029,"ZAIN BUTT","Winter Semester 2024-25",1.7267,CH-613,"Crop Production","Dr. Nadia Bibi",4,5.5,6,9,19,40,C-,6.8
+2022-ag-4029,"ZAIN BUTT","Winter Semester 2024-25",1.7267,MATH-614,"Food Process Engineering","Dr. Abid Aslam Maan",2,6,6,0,12,24,D,2
+2022-ag-4029,"ZAIN BUTT","Winter Semester 2024-25",1.7267,STAT-615,"Engineering Properties of Foods","Dr. Sana Ullah",3,8,6,11,23,48,C,6
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2025-26",1.3158,ENG-711,"English Composition","Dr. Maria Siddiqui",3,9,2,17,16,44,C-,5.1
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2025-26",1.3158,CH-712,"Crop Production","Dr. Usman Tariq",4,4,2,0,27,33,D+,5.2
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2025-26",1.3158,MATH-713,"Food Process Engineering","Dr. Nadia Bibi",2,5,2,9,20,36,D+,2.6
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2025-26",1.3158,STAT-714,"Engineering Properties of Foods","Dr. Abid Aslam Maan",3,6,2,0,13,21,D,3
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2025-26",1.3158,CS-715,"Technical Writing","Dr. Sana Ullah",3,7,2,11,24,44,C-,5.1
+2022-ag-4029,"ZAIN BUTT","Spring Semester 2025-26",1.3158,AG-716,"Organic Chemistry","Dr. Ayesha Khan",4,8,2,0,17,27,D,4
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2025-26",1.5083,CH-811,"Crop Production","Dr. Maria Siddiqui",4,9,3,17,17,46,C,8
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2025-26",1.5083,MATH-812,"Food Process Engineering","Dr. Usman Tariq",2,4.5,3,0,10,18,D,2
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2025-26",1.5083,STAT-813,"Engineering Properties of Foods","Dr. Nadia Bibi",3,6,3,9,21,39,C-,5.1
+2022-ag-4029,"ZAIN BUTT","Fall Semester 2025-26",1.5083,CS-814,"Technical Writing","Dr. Abid Aslam Maan",3,6,3,0,14,23,D,3
+2018-ag-4030,"MUHAMMAD KHAN","Spring Semester 2018-19",1.15,STAT-111,"Introduction to Computing","Dr. Usman Tariq",2,4,2,8,10,24,D,2
+2018-ag-4030,"MUHAMMAD KHAN","Spring Semester 2018-19",1.15,CS-112,"Calculus I","Dr. Nadia Bibi",3,5,2,0,22,29,D+,3.9
+2018-ag-4030,"MUHAMMAD KHAN","Spring Semester 2018-19",1.15,AG-113,"Soil Science","Dr. Abid Aslam Maan",3,6,2,10,16,34,D+,3.9
+2018-ag-4030,"MUHAMMAD KHAN","Spring Semester 2018-19",1.15,FE-114,"Plant Pathology","Dr. Sana Ullah",4,7,2,0,10,19,D,4
+2018-ag-4030,"MUHAMMAD KHAN","Fall Semester 2018-19",1.4467,CS-211,"Calculus I","Dr. Usman Tariq",3,4,3,8,11,26,D,3
+2018-ag-4030,"MUHAMMAD KHAN","Fall Semester 2018-19",1.4467,AG-212,"Soil Science","Dr. Nadia Bibi",3,5.5,3,0,23,32,D+,3.9
+2018-ag-4030,"MUHAMMAD KHAN","Fall Semester 2018-19",1.4467,FE-213,"Plant Pathology","Dr. Abid Aslam Maan",4,7,3,10,17,37,C-,6.8
+2018-ag-4030,"MUHAMMAD KHAN","Fall Semester 2018-19",1.4467,FST-214,"Food Microbiology","Dr. Sana Ullah",2,7,3,0,11,21,D,2
+2018-ag-4030,"MUHAMMAD KHAN","Fall Semester 2018-19",1.4467,ENG-215,"English Composition","Dr. Ayesha Khan",3,8.5,3,12,23,47,C,6
+2018-ag-4030,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3579,AG-311,"Soil Science","Dr. Usman Tariq",3,4,4,8,12,28,D,3
+2018-ag-4030,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3579,FE-312,"Plant Pathology","Dr. Nadia Bibi",4,6,4,0,24,34,D+,5.2
+2018-ag-4030,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3579,FST-313,"Food Microbiology","Dr. Abid Aslam Maan",2,6.5,4,10,18,39,C-,3.4
+2018-ag-4030,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3579,ENG-314,"English Composition","Dr. Sana Ullah",3,7,4,0,12,23,D,3
+2018-ag-4030,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3579,CH-315,"Crop Production","Dr. Ayesha Khan",3,9,4,12,24,49,C,6
+2018-ag-4030,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3579,MATH-316,"Food Process Engineering","Dr. Imran Ali",4,9.5,4,0,18,32,D+,5.2
+2019-ag-4031,"AHMAD ALI","Spring Semester 2019-20",1.3571,CS-111,"Calculus I","Dr. Nadia Bibi",2,5,3,9,10,27,D,2
+2019-ag-4031,"AHMAD ALI","Spring Semester 2019-20",1.3571,AG-112,"Soil Science","Dr. Abid Aslam Maan",3,6,3,0,23,32,D+,3.9
+2019-ag-4031,"AHMAD ALI","Spring Semester 2019-20",1.3571,FE-113,"Plant Pathology","Dr. Sana Ullah",3,7,3,11,18,39,C-,5.1
+2019-ag-4031,"AHMAD ALI","Spring Semester 2019-20",1.3571,FST-114,"Food Microbiology","Dr. Ayesha Khan",4,8,3,0,13,24,D,4
+2019-ag-4031,"AHMAD ALI","Spring Semester 2019-20",1.3571,ENG-115,"English Composition","Dr. Imran Ali",2,9,3,13,26,51,C,4
+2019-ag-4031,"AHMAD ALI","Fall Semester 2019-20",1.5222,AG-211,"Soil Science","Dr. Nadia Bibi",3,5,4,9,11,29,D+,3.9
+2019-ag-4031,"AHMAD ALI","Fall Semester 2019-20",1.5222,FE-212,"Plant Pathology","Dr. Abid Aslam Maan",3,6.5,4,0,24,35,D+,3.9
+2019-ag-4031,"AHMAD ALI","Fall Semester 2019-20",1.5222,FST-213,"Food Microbiology","Dr. Sana Ullah",4,8,4,11,19,42,C-,6.8
+2019-ag-4031,"AHMAD ALI","Fall Semester 2019-20",1.5222,ENG-214,"English Composition","Dr. Ayesha Khan",2,8,4,0,14,26,D,2
+2019-ag-4031,"AHMAD ALI","Fall Semester 2019-20",1.5222,CH-215,"Crop Production","Dr. Imran Ali",3,9.5,4,13,27,54,C+,6.9
+2019-ag-4031,"AHMAD ALI","Fall Semester 2019-20",1.5222,MATH-216,"Food Process Engineering","Dr. Hassan Raza",3,5,4,0,22,31,D+,3.9
+2019-ag-4031,"AHMAD ALI","Winter Semester 2020-21",1.425,FE-311,"Plant Pathology","Dr. Nadia Bibi",3,5,5,9,12,31,D+,3.9
+2019-ag-4031,"AHMAD ALI","Winter Semester 2020-21",1.425,FST-312,"Food Microbiology","Dr. Abid Aslam Maan",4,7,5,0,25,37,C-,6.8
+2019-ag-4031,"AHMAD ALI","Winter Semester 2020-21",1.425,ENG-313,"English Composition","Dr. Sana Ullah",2,7.5,5,11,20,44,C-,3.4
+2019-ag-4031,"AHMAD ALI","Winter Semester 2020-21",1.425,CH-314,"Crop Production","Dr. Ayesha Khan",3,8,5,0,15,28,D,3
+2019-ag-4031,"AHMAD ALI","Spring Semester 2020-21",1.5813,FST-411,"Food Microbiology","Dr. Nadia Bibi",4,5,6,9,13,33,D+,5.2
+2019-ag-4031,"AHMAD ALI","Spring Semester 2020-21",1.5813,ENG-412,"English Composition","Dr. Abid Aslam Maan",2,6,6,0,26,38,C-,3.4
+2019-ag-4031,"AHMAD ALI","Spring Semester 2020-21",1.5813,CH-413,"Crop Production","Dr. Sana Ullah",3,7,6,11,21,45,C,6
+2019-ag-4031,"AHMAD ALI","Spring Semester 2020-21",1.5813,MATH-414,"Food Process Engineering","Dr. Ayesha Khan",3,8,6,0,16,30,D+,3.9
+2019-ag-4031,"AHMAD ALI","Spring Semester 2020-21",1.5813,STAT-415,"Engineering Properties of Foods","Dr. Imran Ali",4,9,6,13,11,39,C-,6.8
+2020-ag-4032,"ALI IQBAL","Spring Semester 2020-21",1.3706,AG-111,"Soil Science","Dr. Abid Aslam Maan",2,6,4,10,10,30,D+,2.6
+2020-ag-4032,"ALI IQBAL","Spring Semester 2020-21",1.3706,FE-112,"Plant Pathology","Dr. Sana Ullah",3,7,4,0,24,35,D+,3.9
+2020-ag-4032,"ALI IQBAL","Spring Semester 2020-21",1.3706,FST-113,"Food Microbiology","Dr. Ayesha Khan",3,8,4,12,20,44,C-,5.1
+2020-ag-4032,"ALI IQBAL","Spring Semester 2020-21",1.3706,ENG-114,"English Composition","Dr. Imran Ali",4,9,4,0,16,29,D+,5.2
+2020-ag-4032,"ALI IQBAL","Spring Semester 2020-21",1.3706,CH-115,"Crop Production","Dr. Hassan Raza",2,4,4,14,12,34,D+,2.6
+2020-ag-4032,"ALI IQBAL","Spring Semester 2020-21",1.3706,MATH-116,"Food Process Engineering","Dr. Maria Siddiqui",3,5,4,0,26,35,D+,3.9
+2020-ag-4032,"ALI IQBAL","Fall Semester 2020-21",1.6333,FE-211,"Plant Pathology","Dr. Abid Aslam Maan",3,6,5,10,11,32,D+,3.9
+2020-ag-4032,"ALI IQBAL","Fall Semester 2020-21",1.6333,FST-212,"Food Microbiology","Dr. Sana Ullah",3,7.5,5,0,25,38,C-,5.1
+2020-ag-4032,"ALI IQBAL","Fall Semester 2020-21",1.6333,ENG-213,"English Composition","Dr. Ayesha Khan",4,9,5,12,21,47,C,8
+2020-ag-4032,"ALI IQBAL","Fall Semester 2020-21",1.6333,CH-214,"Crop Production","Dr. Imran Ali",2,9,5,0,17,31,D+,2.6
+2020-ag-4032,"ALI IQBAL","Winter Semester 2021-22",1.58,FST-311,"Food Microbiology","Dr. Abid Aslam Maan",3,6,6,10,12,34,D+,3.9
+2020-ag-4032,"ALI IQBAL","Winter Semester 2021-22",1.58,ENG-312,"English Composition","Dr. Sana Ullah",4,8,6,0,26,40,C-,6.8
+2020-ag-4032,"ALI IQBAL","Winter Semester 2021-22",1.58,CH-313,"Crop Production","Dr. Ayesha Khan",2,8.5,6,12,22,49,C,4
+2020-ag-4032,"ALI IQBAL","Winter Semester 2021-22",1.58,MATH-314,"Food Process Engineering","Dr. Imran Ali",3,9,6,0,18,33,D+,3.9
+2020-ag-4032,"ALI IQBAL","Winter Semester 2021-22",1.58,STAT-315,"Engineering Properties of Foods","Dr. Hassan Raza",3,5,6,14,14,39,C-,5.1
+2020-ag-4032,"ALI IQBAL","Spring Semester 2021-22",1.3833,ENG-411,"English Composition","Dr. Abid Aslam Maan",4,6,2,10,13,31,D+,5.2
+2020-ag-4032,"ALI IQBAL","Spring Semester 2021-22",1.3833,CH-412,"Crop Production","Dr. Sana Ullah",2,7,2,0,27,36,D+,2.6
+2020-ag-4032,"ALI IQBAL","Spring Semester 2021-22",1.3833,MATH-413,"Food Process Engineering","Dr. Ayesha Khan",3,8,2,12,23,45,C,6
+2020-ag-4032,"ALI IQBAL","Spring Semester 2021-22",1.3833,STAT-414,"Engineering Properties of Foods","Dr. Imran Ali",3,9,2,0,19,30,D+,3.9
+2020-ag-4032,"ALI IQBAL","Spring Semester 2021-22",1.3833,CS-415,"Technical Writing","Dr. Hassan Raza",4,4,2,14,15,35,D+,5.2
+2020-ag-4032,"ALI IQBAL","Spring Semester 2021-22",1.3833,AG-416,"Organic Chemistry","Dr. Maria Siddiqui",2,5,2,0,11,18,D,2
+2020-ag-4032,"ALI IQBAL","Fall Semester 2022-23",1.4,CH-511,"Crop Production","Dr. Abid Aslam Maan",2,6,3,10,14,33,D+,2.6
+2020-ag-4032,"ALI IQBAL","Fall Semester 2022-23",1.4,MATH-512,"Food Process Engineering","Dr. Sana Ullah",3,7.5,3,0,10,21,D,3
+2020-ag-4032,"ALI IQBAL","Fall Semester 2022-23",1.4,STAT-513,"Engineering Properties of Foods","Dr. Ayesha Khan",3,9,3,12,24,48,C,6
+2020-ag-4032,"ALI IQBAL","Fall Semester 2022-23",1.4,CS-514,"Technical Writing","Dr. Imran Ali",4,9,3,0,20,32,D+,5.2
+2021-ag-4033,"HASSAN SANDHU","Spring Semester 2021-22",1.475,FE-111,"Plant Pathology","Dr. Sana Ullah",2,7,5,11,10,33,D+,2.6
+2021-ag-4033,"HASSAN SANDHU","Spring Semester 2021-22",1.475,FST-112,"Food Microbiology","Dr. Ayesha Khan",3,8,5,0,25,38,C-,5.1
+2021-ag-4033,"HASSAN SANDHU","Spring Semester 2021-22",1.475,ENG-113,"English Composition","Dr. Imran Ali",3,9,5,13,22,49,C,6
+2021-ag-4033,"HASSAN SANDHU","Spring Semester 2021-22",1.475,CH-114,"Crop Production","Dr. Hassan Raza",4,4,5,0,19,28,D,4
+2021-ag-4033,"HASSAN SANDHU","Fall Semester 2021-22",1.6467,FST-211,"Food Microbiology","Dr. Sana Ullah",3,7,6,11,11,35,D+,3.9
+2021-ag-4033,"HASSAN SANDHU","Fall Semester 2021-22",1.6467,ENG-212,"English Composition","Dr. Ayesha Khan",3,8.5,6,0,26,41,C-,5.1
+2021-ag-4033,"HASSAN SANDHU","Fall Semester 2021-22",1.6467,CH-213,"Crop Production","Dr. Imran Ali",4,10,6,13,23,52,C,8
+2021-ag-4033,"HASSAN SANDHU","Fall Semester 2021-22",1.6467,MATH-214,"Food Process Engineering","Dr. Hassan Raza",2,4,6,0,20,30,D+,2.6
+2021-ag-4033,"HASSAN SANDHU","Fall Semester 2021-22",1.6467,STAT-215,"Engineering Properties of Foods","Dr. Maria Siddiqui",3,5.5,6,15,17,44,C-,5.1
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2022-23",1.4105,ENG-311,"English Composition","Dr. Sana Ullah",3,7,2,11,12,32,D+,3.9
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2022-23",1.4105,CH-312,"Crop Production","Dr. Ayesha Khan",4,9,2,0,27,38,C-,6.8
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2022-23",1.4105,MATH-313,"Food Process Engineering","Dr. Imran Ali",2,9.5,2,13,24,49,C,4
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2022-23",1.4105,STAT-314,"Engineering Properties of Foods","Dr. Hassan Raza",3,4,2,0,21,27,D,3
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2022-23",1.4105,CS-315,"Technical Writing","Dr. Maria Siddiqui",3,6,2,15,18,41,C-,5.1
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2022-23",1.4105,AG-316,"Organic Chemistry","Dr. Usman Tariq",4,6.5,2,0,15,24,D,4
+2021-ag-4033,"HASSAN SANDHU","Spring Semester 2022-23",1.425,CH-411,"Crop Production","Dr. Sana Ullah",4,7,3,11,13,34,D+,5.2
+2021-ag-4033,"HASSAN SANDHU","Spring Semester 2022-23",1.425,MATH-412,"Food Process Engineering","Dr. Ayesha Khan",2,8,3,0,10,21,D,2
+2021-ag-4033,"HASSAN SANDHU","Spring Semester 2022-23",1.425,STAT-413,"Engineering Properties of Foods","Dr. Imran Ali",3,9,3,13,25,50,C,6
+2021-ag-4033,"HASSAN SANDHU","Spring Semester 2022-23",1.425,CS-414,"Technical Writing","Dr. Hassan Raza",3,4,3,0,22,29,D+,3.9
+2021-ag-4033,"HASSAN SANDHU","Fall Semester 2023-24",1.55,MATH-511,"Food Process Engineering","Dr. Sana Ullah",2,7,4,11,14,36,D+,2.6
+2021-ag-4033,"HASSAN SANDHU","Fall Semester 2023-24",1.55,STAT-512,"Engineering Properties of Foods","Dr. Ayesha Khan",3,8.5,4,0,11,24,D,3
+2021-ag-4033,"HASSAN SANDHU","Fall Semester 2023-24",1.55,CS-513,"Technical Writing","Dr. Imran Ali",3,10,4,13,26,53,C+,6.9
+2021-ag-4033,"HASSAN SANDHU","Fall Semester 2023-24",1.55,AG-514,"Organic Chemistry","Dr. Hassan Raza",4,4,4,0,23,31,D+,5.2
+2021-ag-4033,"HASSAN SANDHU","Fall Semester 2023-24",1.55,FE-515,"Applied Statistics","Dr. Maria Siddiqui",2,5.5,4,15,20,45,C,4
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2023-24",1.6556,STAT-611,"Engineering Properties of Foods","Dr. Sana Ullah",3,7,5,11,15,38,C-,5.1
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2023-24",1.6556,CS-612,"Technical Writing","Dr. Ayesha Khan",3,9,5,0,12,26,D,3
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2023-24",1.6556,AG-613,"Organic Chemistry","Dr. Imran Ali",4,9.5,5,13,27,55,C+,9.2
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2023-24",1.6556,FE-614,"Applied Statistics","Dr. Hassan Raza",2,4,5,0,24,33,D+,2.6
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2023-24",1.6556,FST-615,"Introduction to Computing","Dr. Maria Siddiqui",3,6,5,15,21,47,C,6
+2021-ag-4033,"HASSAN SANDHU","Winter Semester 2023-24",1.6556,ENG-616,"Calculus I","Dr. Usman Tariq",3,6.5,5,0,18,30,D+,3.9
+2022-ag-4034,"USMAN RAZA","Spring Semester 2022-23",1.6357,FST-111,"Food Microbiology","Dr. Ayesha Khan",2,8,6,12,10,36,D+,2.6
+2022-ag-4034,"USMAN RAZA","Spring Semester 2022-23",1.6357,ENG-112,"English Composition","Dr. Imran Ali",3,9,6,0,26,41,C-,5.1
+2022-ag-4034,"USMAN RAZA","Spring Semester 2022-23",1.6357,CH-113,"Crop Production","Dr. Hassan Raza",3,4,6,14,24,48,C,6
+2022-ag-4034,"USMAN RAZA","Spring Semester 2022-23",1.6357,MATH-114,"Food Process Engineering","Dr. Maria Siddiqui",4,5,6,0,22,33,D+,5.2
+2022-ag-4034,"USMAN RAZA","Spring Semester 2022-23",1.6357,STAT-115,"Engineering Properties of Foods","Dr. Usman Tariq",2,6,6,16,20,48,C,4
+2022-ag-4034,"USMAN RAZA","Fall Semester 2022-23",1.6389,ENG-211,"English Composition","Dr. Ayesha Khan",3,8,2,12,11,33,D+,3.9
+2022-ag-4034,"USMAN RAZA","Fall Semester 2022-23",1.6389,CH-212,"Crop Production","Dr. Imran Ali",3,9.5,2,0,27,39,C-,5.1
+2022-ag-4034,"USMAN RAZA","Fall Semester 2022-23",1.6389,MATH-213,"Food Process Engineering","Dr. Hassan Raza",4,5,2,14,25,46,C,8
+2022-ag-4034,"USMAN RAZA","Fall Semester 2022-23",1.6389,STAT-214,"Engineering Properties of Foods","Dr. Maria Siddiqui",2,5,2,0,23,30,D+,2.6
+2022-ag-4034,"USMAN RAZA","Fall Semester 2022-23",1.6389,CS-215,"Technical Writing","Dr. Usman Tariq",3,6.5,2,16,21,46,C,6
+2022-ag-4034,"USMAN RAZA","Fall Semester 2022-23",1.6389,AG-216,"Organic Chemistry","Dr. Nadia Bibi",3,8,2,0,19,29,D+,3.9
+2022-ag-4034,"USMAN RAZA","Winter Semester 2023-24",1.3167,CH-311,"Crop Production","Dr. Ayesha Khan",3,8,3,12,12,35,D+,3.9
+2022-ag-4034,"USMAN RAZA","Winter Semester 2023-24",1.3167,MATH-312,"Food Process Engineering","Dr. Imran Ali",4,10,3,0,10,23,D,4
+2022-ag-4034,"USMAN RAZA","Winter Semester 2023-24",1.3167,STAT-313,"Engineering Properties of Foods","Dr. Hassan Raza",2,4.5,3,14,26,48,C,4
+2022-ag-4034,"USMAN RAZA","Winter Semester 2023-24",1.3167,CS-314,"Technical Writing","Dr. Maria Siddiqui",3,5,3,0,24,32,D+,3.9
+2022-ag-4034,"USMAN RAZA","Spring Semester 2023-24",1.6688,MATH-411,"Food Process Engineering","Dr. Ayesha Khan",4,8,4,12,13,37,C-,6.8
+2022-ag-4034,"USMAN RAZA","Spring Semester 2023-24",1.6688,STAT-412,"Engineering Properties of Foods","Dr. Imran Ali",2,9,4,0,11,24,D,2
+2022-ag-4034,"USMAN RAZA","Spring Semester 2023-24",1.6688,CS-413,"Technical Writing","Dr. Hassan Raza",3,4,4,14,27,49,C,6
+2022-ag-4034,"USMAN RAZA","Spring Semester 2023-24",1.6688,AG-414,"Organic Chemistry","Dr. Maria Siddiqui",3,5,4,0,25,34,D+,3.9
+2022-ag-4034,"USMAN RAZA","Spring Semester 2023-24",1.6688,FE-415,"Applied Statistics","Dr. Usman Tariq",4,6,4,16,23,49,C,8
+2022-ag-4034,"USMAN RAZA","Fall Semester 2024-25",1.3765,STAT-511,"Engineering Properties of Foods","Dr. Ayesha Khan",2,8,5,12,14,39,C-,3.4
+2022-ag-4034,"USMAN RAZA","Fall Semester 2024-25",1.3765,CS-512,"Technical Writing","Dr. Imran Ali",3,9.5,5,0,12,27,D,3
+2022-ag-4034,"USMAN RAZA","Fall Semester 2024-25",1.3765,AG-513,"Organic Chemistry","Dr. Hassan Raza",3,5,5,14,10,34,D+,3.9
+2022-ag-4034,"USMAN RAZA","Fall Semester 2024-25",1.3765,FE-514,"Applied Statistics","Dr. Maria Siddiqui",4,5,5,0,26,36,D+,5.2
+2022-ag-4034,"USMAN RAZA","Fall Semester 2024-25",1.3765,FST-515,"Introduction to Computing","Dr. Usman Tariq",2,6.5,5,16,24,52,C,4
+2022-ag-4034,"USMAN RAZA","Fall Semester 2024-25",1.3765,ENG-516,"Calculus I","Dr. Nadia Bibi",3,8,5,0,22,35,D+,3.9
+2022-ag-4034,"USMAN RAZA","Winter Semester 2024-25",1.4667,CS-611,"Technical Writing","Dr. Ayesha Khan",3,8,6,12,15,41,C-,5.1
+2022-ag-4034,"USMAN RAZA","Winter Semester 2024-25",1.4667,AG-612,"Organic Chemistry","Dr. Imran Ali",3,10,6,0,13,29,D+,3.9
+2022-ag-4034,"USMAN RAZA","Winter Semester 2024-25",1.4667,FE-613,"Applied Statistics","Dr. Hassan Raza",4,4.5,6,14,11,36,D+,5.2
+2022-ag-4034,"USMAN RAZA","Winter Semester 2024-25",1.4667,FST-614,"Introduction to Computing","Dr. Maria Siddiqui",2,5,6,0,27,38,C-,3.4
+2022-ag-4034,"USMAN RAZA","Spring Semester 2025-26",1.38,AG-711,"Organic Chemistry","Dr. Ayesha Khan",3,8,2,12,16,38,C-,5.1
+2022-ag-4034,"USMAN RAZA","Spring Semester 2025-26",1.38,FE-712,"Applied Statistics","Dr. Imran Ali",4,9,2,0,14,25,D,4
+2022-ag-4034,"USMAN RAZA","Spring Semester 2025-26",1.38,FST-713,"Introduction to Computing","Dr. Hassan Raza",2,4,2,14,12,32,D+,2.6
+2022-ag-4034,"USMAN RAZA","Spring Semester 2025-26",1.38,ENG-714,"Calculus I","Dr. Maria Siddiqui",3,5,2,0,10,17,D,3
+2022-ag-4034,"USMAN RAZA","Spring Semester 2025-26",1.38,CH-715,"Soil Science","Dr. Usman Tariq",3,6,2,16,26,50,C,6
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2018-19",1.5059,ENG-111,"English Composition","Dr. Imran Ali",2,9,2,13,10,34,D+,2.6
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2018-19",1.5059,CH-112,"Crop Production","Dr. Hassan Raza",3,4,2,0,27,33,D+,3.9
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2018-19",1.5059,MATH-113,"Food Process Engineering","Dr. Maria Siddiqui",3,5,2,15,26,48,C,6
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2018-19",1.5059,STAT-114,"Engineering Properties of Foods","Dr. Usman Tariq",4,6,2,0,25,33,D+,5.2
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2018-19",1.5059,CS-115,"Technical Writing","Dr. Nadia Bibi",2,7,2,17,24,50,C,4
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2018-19",1.5059,AG-116,"Organic Chemistry","Dr. Abid Aslam Maan",3,8,2,0,23,33,D+,3.9
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2018-19",1.4583,CH-211,"Crop Production","Dr. Imran Ali",3,9,3,13,11,36,D+,3.9
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2018-19",1.4583,MATH-212,"Food Process Engineering","Dr. Hassan Raza",3,4.5,3,0,10,18,D,3
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2018-19",1.4583,STAT-213,"Engineering Properties of Foods","Dr. Maria Siddiqui",4,6,3,15,27,51,C,8
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2018-19",1.4583,CS-214,"Technical Writing","Dr. Usman Tariq",2,6,3,0,26,35,D+,2.6
+2018-ag-4035,"BILAL HASSAN","Winter Semester 2019-20",1.58,MATH-311,"Food Process Engineering","Dr. Imran Ali",3,9,4,13,12,38,C-,5.1
+2018-ag-4035,"BILAL HASSAN","Winter Semester 2019-20",1.58,STAT-312,"Engineering Properties of Foods","Dr. Hassan Raza",4,5,4,0,11,20,D,4
+2018-ag-4035,"BILAL HASSAN","Winter Semester 2019-20",1.58,CS-313,"Technical Writing","Dr. Maria Siddiqui",2,5.5,4,15,10,35,D+,2.6
+2018-ag-4035,"BILAL HASSAN","Winter Semester 2019-20",1.58,AG-314,"Organic Chemistry","Dr. Usman Tariq",3,6,4,0,27,37,C-,5.1
+2018-ag-4035,"BILAL HASSAN","Winter Semester 2019-20",1.58,FE-315,"Applied Statistics","Dr. Nadia Bibi",3,8,4,17,26,55,C+,6.9
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2019-20",1.5722,STAT-411,"Engineering Properties of Foods","Dr. Imran Ali",4,9,5,13,13,40,C-,6.8
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2019-20",1.5722,CS-412,"Technical Writing","Dr. Hassan Raza",2,4,5,0,12,21,D,2
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2019-20",1.5722,AG-413,"Organic Chemistry","Dr. Maria Siddiqui",3,5,5,15,11,36,D+,3.9
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2019-20",1.5722,FE-414,"Applied Statistics","Dr. Usman Tariq",3,6,5,0,10,21,D,3
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2019-20",1.5722,FST-415,"Introduction to Computing","Dr. Nadia Bibi",4,7,5,17,27,56,C+,9.2
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2019-20",1.5722,ENG-416,"Calculus I","Dr. Abid Aslam Maan",2,8,5,0,26,39,C-,3.4
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2020-21",1.2917,CS-511,"Technical Writing","Dr. Imran Ali",2,9,6,13,14,42,C-,3.4
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2020-21",1.2917,AG-512,"Organic Chemistry","Dr. Hassan Raza",3,4.5,6,0,13,24,D,3
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2020-21",1.2917,FE-513,"Applied Statistics","Dr. Maria Siddiqui",3,6,6,15,12,39,C-,5.1
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2020-21",1.2917,FST-514,"Introduction to Computing","Dr. Usman Tariq",4,6,6,0,11,23,D,4
+2018-ag-4035,"BILAL HASSAN","Winter Semester 2020-21",1.36,AG-611,"Organic Chemistry","Dr. Imran Ali",3,9,2,13,15,39,C-,5.1
+2018-ag-4035,"BILAL HASSAN","Winter Semester 2020-21",1.36,FE-612,"Applied Statistics","Dr. Hassan Raza",3,5,2,0,14,21,D,3
+2018-ag-4035,"BILAL HASSAN","Winter Semester 2020-21",1.36,FST-613,"Introduction to Computing","Dr. Maria Siddiqui",4,5.5,2,15,13,36,D+,5.2
+2018-ag-4035,"BILAL HASSAN","Winter Semester 2020-21",1.36,ENG-614,"Calculus I","Dr. Usman Tariq",2,6,2,0,12,20,D,2
+2018-ag-4035,"BILAL HASSAN","Winter Semester 2020-21",1.36,CH-615,"Soil Science","Dr. Nadia Bibi",3,8,2,17,11,38,C-,5.1
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2021-22",1.2947,FE-711,"Applied Statistics","Dr. Imran Ali",3,9,3,13,16,41,C-,5.1
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2021-22",1.2947,FST-712,"Introduction to Computing","Dr. Hassan Raza",4,4,3,0,15,22,D,4
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2021-22",1.2947,ENG-713,"Calculus I","Dr. Maria Siddiqui",2,5,3,15,14,37,C-,3.4
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2021-22",1.2947,CH-714,"Soil Science","Dr. Usman Tariq",3,6,3,0,13,22,D,3
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2021-22",1.2947,MATH-715,"Plant Pathology","Dr. Nadia Bibi",3,7,3,17,12,39,C-,5.1
+2018-ag-4035,"BILAL HASSAN","Spring Semester 2021-22",1.2947,STAT-716,"Food Microbiology","Dr. Abid Aslam Maan",4,8,3,0,11,22,D,4
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2021-22",1.4083,FST-811,"Introduction to Computing","Dr. Imran Ali",4,9,4,13,17,43,C-,6.8
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2021-22",1.4083,ENG-812,"Calculus I","Dr. Hassan Raza",2,4.5,4,0,16,25,D,2
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2021-22",1.4083,CH-813,"Soil Science","Dr. Maria Siddiqui",3,6,4,15,15,40,C-,5.1
+2018-ag-4035,"BILAL HASSAN","Fall Semester 2021-22",1.4083,MATH-814,"Plant Pathology","Dr. Usman Tariq",3,6,4,0,14,24,D,3
+2019-ag-4036,"HAMZA CHEEMA","Spring Semester 2019-20",1.125,CH-111,"Crop Production","Dr. Hassan Raza",2,4,3,14,10,31,D+,2.6
+2019-ag-4036,"HAMZA CHEEMA","Spring Semester 2019-20",1.125,MATH-112,"Food Process Engineering","Dr. Maria Siddiqui",3,5,3,0,10,18,D,3
+2019-ag-4036,"HAMZA CHEEMA","Spring Semester 2019-20",1.125,STAT-113,"Engineering Properties of Foods","Dr. Usman Tariq",3,6,3,16,10,35,D+,3.9
+2019-ag-4036,"HAMZA CHEEMA","Spring Semester 2019-20",1.125,CS-114,"Technical Writing","Dr. Nadia Bibi",4,7,3,0,10,20,D,4
+2019-ag-4036,"HAMZA CHEEMA","Fall Semester 2019-20",1.3067,MATH-211,"Food Process Engineering","Dr. Hassan Raza",3,4,4,14,11,33,D+,3.9
+2019-ag-4036,"HAMZA CHEEMA","Fall Semester 2019-20",1.3067,STAT-212,"Engineering Properties of Foods","Dr. Maria Siddiqui",3,5.5,4,0,11,21,D,3
+2019-ag-4036,"HAMZA CHEEMA","Fall Semester 2019-20",1.3067,CS-213,"Technical Writing","Dr. Usman Tariq",4,7,4,16,11,38,C-,6.8
+2019-ag-4036,"HAMZA CHEEMA","Fall Semester 2019-20",1.3067,AG-214,"Organic Chemistry","Dr. Nadia Bibi",2,7,4,0,11,22,D,2
+2019-ag-4036,"HAMZA CHEEMA","Fall Semester 2019-20",1.3067,FE-215,"Applied Statistics","Dr. Abid Aslam Maan",3,8.5,4,8,11,32,D+,3.9
+2019-ag-4036,"HAMZA CHEEMA","Winter Semester 2020-21",1.1684,STAT-311,"Engineering Properties of Foods","Dr. Hassan Raza",3,4,5,14,12,35,D+,3.9
+2019-ag-4036,"HAMZA CHEEMA","Winter Semester 2020-21",1.1684,CS-312,"Technical Writing","Dr. Maria Siddiqui",4,6,5,0,12,23,D,4
+2019-ag-4036,"HAMZA CHEEMA","Winter Semester 2020-21",1.1684,AG-313,"Organic Chemistry","Dr. Usman Tariq",2,6.5,5,16,12,40,C-,3.4
+2019-ag-4036,"HAMZA CHEEMA","Winter Semester 2020-21",1.1684,FE-314,"Applied Statistics","Dr. Nadia Bibi",3,7,5,0,12,24,D,3
+2019-ag-4036,"HAMZA CHEEMA","Winter Semester 2020-21",1.1684,FST-315,"Introduction to Computing","Dr. Abid Aslam Maan",3,9,5,8,12,34,D+,3.9
+2019-ag-4036,"HAMZA CHEEMA","Winter Semester 2020-21",1.1684,ENG-316,"Calculus I","Dr. Sana Ullah",4,9.5,5,0,12,27,D,4
+2020-ag-4037,"SAEED MALIK","Spring Semester 2020-21",1.2357,MATH-111,"Food Process Engineering","Dr. Maria Siddiqui",2,5,4,15,10,34,D+,2.6
+2020-ag-4037,"SAEED MALIK","Spring Semester 2020-21",1.2357,STAT-112,"Engineering Properties of Foods","Dr. Usman Tariq",3,6,4,0,11,21,D,3
+2020-ag-4037,"SAEED MALIK","Spring Semester 2020-21",1.2357,CS-113,"Technical Writing","Dr. Nadia Bibi",3,7,4,17,12,40,C-,5.1
+2020-ag-4037,"SAEED MALIK","Spring Semester 2020-21",1.2357,AG-114,"Organic Chemistry","Dr. Abid Aslam Maan",4,8,4,0,13,25,D,4
+2020-ag-4037,"SAEED MALIK","Spring Semester 2020-21",1.2357,FE-115,"Applied Statistics","Dr. Sana Ullah",2,9,4,9,14,36,D+,2.6
+2020-ag-4037,"SAEED MALIK","Fall Semester 2020-21",1.3222,STAT-211,"Engineering Properties of Foods","Dr. Maria Siddiqui",3,5,5,15,11,36,D+,3.9
+2020-ag-4037,"SAEED MALIK","Fall Semester 2020-21",1.3222,CS-212,"Technical Writing","Dr. Usman Tariq",3,6.5,5,0,12,24,D,3
+2020-ag-4037,"SAEED MALIK","Fall Semester 2020-21",1.3222,AG-213,"Organic Chemistry","Dr. Nadia Bibi",4,8,5,17,13,43,C-,6.8
+2020-ag-4037,"SAEED MALIK","Fall Semester 2020-21",1.3222,FE-214,"Applied Statistics","Dr. Abid Aslam Maan",2,8,5,0,14,27,D,2
+2020-ag-4037,"SAEED MALIK","Fall Semester 2020-21",1.3222,FST-215,"Introduction to Computing","Dr. Sana Ullah",3,9.5,5,9,15,39,C-,5.1
+2020-ag-4037,"SAEED MALIK","Fall Semester 2020-21",1.3222,ENG-216,"Calculus I","Dr. Ayesha Khan",3,5,5,0,16,26,D,3
+2020-ag-4037,"SAEED MALIK","Winter Semester 2021-22",1.4167,CS-311,"Technical Writing","Dr. Maria Siddiqui",3,5,6,15,12,38,C-,5.1
+2020-ag-4037,"SAEED MALIK","Winter Semester 2021-22",1.4167,AG-312,"Organic Chemistry","Dr. Usman Tariq",4,7,6,0,13,26,D,4
+2020-ag-4037,"SAEED MALIK","Winter Semester 2021-22",1.4167,FE-313,"Applied Statistics","Dr. Nadia Bibi",2,7.5,6,17,14,45,C,4
+2020-ag-4037,"SAEED MALIK","Winter Semester 2021-22",1.4167,FST-314,"Introduction to Computing","Dr. Abid Aslam Maan",3,8,6,0,15,29,D+,3.9
+2020-ag-4037,"SAEED MALIK","Spring Semester 2021-22",1.3813,AG-411,"Organic Chemistry","Dr. Maria Siddiqui",4,5,2,15,13,35,D+,5.2
+2020-ag-4037,"SAEED MALIK","Spring Semester 2021-22",1.3813,FE-412,"Applied Statistics","Dr. Usman Tariq",2,6,2,0,14,22,D,2
+2020-ag-4037,"SAEED MALIK","Spring Semester 2021-22",1.3813,FST-413,"Introduction to Computing","Dr. Nadia Bibi",3,7,2,17,15,41,C-,5.1
+2020-ag-4037,"SAEED MALIK","Spring Semester 2021-22",1.3813,ENG-414,"Calculus I","Dr. Abid Aslam Maan",3,8,2,0,16,26,D,3
+2020-ag-4037,"SAEED MALIK","Spring Semester 2021-22",1.3813,CH-415,"Soil Science","Dr. Sana Ullah",4,9,2,9,17,37,C-,6.8
+2021-ag-4038,"OMAR AHMED","Spring Semester 2021-22",1.3412,STAT-111,"Engineering Properties of Foods","Dr. Usman Tariq",2,6,5,16,10,37,C-,3.4
+2021-ag-4038,"OMAR AHMED","Spring Semester 2021-22",1.3412,CS-112,"Technical Writing","Dr. Nadia Bibi",3,7,5,0,12,24,D,3
+2021-ag-4038,"OMAR AHMED","Spring Semester 2021-22",1.3412,AG-113,"Organic Chemistry","Dr. Abid Aslam Maan",3,8,5,8,14,35,D+,3.9
+2021-ag-4038,"OMAR AHMED","Spring Semester 2021-22",1.3412,FE-114,"Applied Statistics","Dr. Sana Ullah",4,9,5,0,16,30,D+,5.2
+2021-ag-4038,"OMAR AHMED","Spring Semester 2021-22",1.3412,FST-115,"Introduction to Computing","Dr. Ayesha Khan",2,4,5,10,18,37,C-,3.4
+2021-ag-4038,"OMAR AHMED","Spring Semester 2021-22",1.3412,ENG-116,"Calculus I","Dr. Imran Ali",3,5,5,0,20,30,D+,3.9
+2021-ag-4038,"OMAR AHMED","Fall Semester 2021-22",1.4583,CS-211,"Technical Writing","Dr. Usman Tariq",3,6,6,16,11,39,C-,5.1
+2021-ag-4038,"OMAR AHMED","Fall Semester 2021-22",1.4583,AG-212,"Organic Chemistry","Dr. Nadia Bibi",3,7.5,6,0,13,27,D,3
+2021-ag-4038,"OMAR AHMED","Fall Semester 2021-22",1.4583,FE-213,"Applied Statistics","Dr. Abid Aslam Maan",4,9,6,8,15,38,C-,6.8
+2021-ag-4038,"OMAR AHMED","Fall Semester 2021-22",1.4583,FST-214,"Introduction to Computing","Dr. Sana Ullah",2,9,6,0,17,32,D+,2.6
+2021-ag-4038,"OMAR AHMED","Winter Semester 2022-23",1.3,AG-311,"Organic Chemistry","Dr. Usman Tariq",3,6,2,16,12,36,D+,3.9
+2021-ag-4038,"OMAR AHMED","Winter Semester 2022-23",1.3,FE-312,"Applied Statistics","Dr. Nadia Bibi",4,8,2,0,14,24,D,4
+2021-ag-4038,"OMAR AHMED","Winter Semester 2022-23",1.3,FST-313,"Introduction to Computing","Dr. Abid Aslam Maan",2,8.5,2,8,16,35,D+,2.6
+2021-ag-4038,"OMAR AHMED","Winter Semester 2022-23",1.3,ENG-314,"Calculus I","Dr. Sana Ullah",3,9,2,0,18,29,D+,3.9
+2021-ag-4038,"OMAR AHMED","Winter Semester 2022-23",1.3,CH-315,"Soil Science","Dr. Ayesha Khan",3,5,2,10,20,37,C-,5.1
+2021-ag-4038,"OMAR AHMED","Spring Semester 2022-23",1.4444,FE-411,"Applied Statistics","Dr. Usman Tariq",4,6,3,16,13,38,C-,6.8
+2021-ag-4038,"OMAR AHMED","Spring Semester 2022-23",1.4444,FST-412,"Introduction to Computing","Dr. Nadia Bibi",2,7,3,0,15,25,D,2
+2021-ag-4038,"OMAR AHMED","Spring Semester 2022-23",1.4444,ENG-413,"Calculus I","Dr. Abid Aslam Maan",3,8,3,8,17,36,D+,3.9
+2021-ag-4038,"OMAR AHMED","Spring Semester 2022-23",1.4444,CH-414,"Soil Science","Dr. Sana Ullah",3,9,3,0,19,31,D+,3.9
+2021-ag-4038,"OMAR AHMED","Spring Semester 2022-23",1.4444,MATH-415,"Plant Pathology","Dr. Ayesha Khan",4,4,3,10,21,38,C-,6.8
+2021-ag-4038,"OMAR AHMED","Spring Semester 2022-23",1.4444,STAT-416,"Food Microbiology","Dr. Imran Ali",2,5,3,0,23,31,D+,2.6
+2021-ag-4038,"OMAR AHMED","Fall Semester 2023-24",1.3917,FST-511,"Introduction to Computing","Dr. Usman Tariq",2,6,4,16,14,40,C-,3.4
+2021-ag-4038,"OMAR AHMED","Fall Semester 2023-24",1.3917,ENG-512,"Calculus I","Dr. Nadia Bibi",3,7.5,4,0,16,28,D,3
+2021-ag-4038,"OMAR AHMED","Fall Semester 2023-24",1.3917,CH-513,"Soil Science","Dr. Abid Aslam Maan",3,9,4,8,18,39,C-,5.1
+2021-ag-4038,"OMAR AHMED","Fall Semester 2023-24",1.3917,MATH-514,"Plant Pathology","Dr. Sana Ullah",4,9,4,0,20,33,D+,5.2
+2022-ag-4039,"ZAIN BUTT","Spring Semester 2022-23",1.3917,CS-111,"Technical Writing","Dr. Nadia Bibi",2,7,6,17,10,40,C-,3.4
+2022-ag-4039,"ZAIN BUTT","Spring Semester 2022-23",1.3917,AG-112,"Organic Chemistry","Dr. Abid Aslam Maan",3,8,6,0,13,27,D,3
+2022-ag-4039,"ZAIN BUTT","Spring Semester 2022-23",1.3917,FE-113,"Applied Statistics","Dr. Sana Ullah",3,9,6,9,16,40,C-,5.1
+2022-ag-4039,"ZAIN BUTT","Spring Semester 2022-23",1.3917,FST-114,"Introduction to Computing","Dr. Ayesha Khan",4,4,6,0,19,29,D+,5.2
+2022-ag-4039,"ZAIN BUTT","Fall Semester 2022-23",1.4667,AG-211,"Organic Chemistry","Dr. Nadia Bibi",3,7,2,17,11,37,C-,5.1
+2022-ag-4039,"ZAIN BUTT","Fall Semester 2022-23",1.4667,FE-212,"Applied Statistics","Dr. Abid Aslam Maan",3,8.5,2,0,14,25,D,3
+2022-ag-4039,"ZAIN BUTT","Fall Semester 2022-23",1.4667,FST-213,"Introduction to Computing","Dr. Sana Ullah",4,10,2,9,17,38,C-,6.8
+2022-ag-4039,"ZAIN BUTT","Fall Semester 2022-23",1.4667,ENG-214,"Calculus I","Dr. Ayesha Khan",2,4,2,0,20,26,D,2
+2022-ag-4039,"ZAIN BUTT","Fall Semester 2022-23",1.4667,CH-215,"Soil Science","Dr. Imran Ali",3,5.5,2,11,23,42,C-,5.1
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2023-24",1.4421,FE-311,"Applied Statistics","Dr. Nadia Bibi",3,7,3,17,12,39,C-,5.1
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2023-24",1.4421,FST-312,"Introduction to Computing","Dr. Abid Aslam Maan",4,9,3,0,15,27,D,4
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2023-24",1.4421,ENG-313,"Calculus I","Dr. Sana Ullah",2,9.5,3,9,18,40,C-,3.4
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2023-24",1.4421,CH-314,"Soil Science","Dr. Ayesha Khan",3,4,3,0,21,28,D,3
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2023-24",1.4421,MATH-315,"Plant Pathology","Dr. Imran Ali",3,6,3,11,24,44,C-,5.1
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2023-24",1.4421,STAT-316,"Food Microbiology","Dr. Hassan Raza",4,6.5,3,0,27,37,C-,6.8
+2022-ag-4039,"ZAIN BUTT","Spring Semester 2023-24",1.4833,FST-411,"Introduction to Computing","Dr. Nadia Bibi",4,7,4,17,13,41,C-,6.8
+2022-ag-4039,"ZAIN BUTT","Spring Semester 2023-24",1.4833,ENG-412,"Calculus I","Dr. Abid Aslam Maan",2,8,4,0,16,28,D,2
+2022-ag-4039,"ZAIN BUTT","Spring Semester 2023-24",1.4833,CH-413,"Soil Science","Dr. Sana Ullah",3,9,4,9,19,41,C-,5.1
+2022-ag-4039,"ZAIN BUTT","Spring Semester 2023-24",1.4833,MATH-414,"Plant Pathology","Dr. Ayesha Khan",3,4,4,0,22,30,D+,3.9
+2022-ag-4039,"ZAIN BUTT","Fall Semester 2024-25",1.5429,ENG-511,"Calculus I","Dr. Nadia Bibi",2,7,5,17,14,43,C-,3.4
+2022-ag-4039,"ZAIN BUTT","Fall Semester 2024-25",1.5429,CH-512,"Soil Science","Dr. Abid Aslam Maan",3,8.5,5,0,17,31,D+,3.9
+2022-ag-4039,"ZAIN BUTT","Fall Semester 2024-25",1.5429,MATH-513,"Plant Pathology","Dr. Sana Ullah",3,10,5,9,20,44,C-,5.1
+2022-ag-4039,"ZAIN BUTT","Fall Semester 2024-25",1.5429,STAT-514,"Food Microbiology","Dr. Ayesha Khan",4,4,5,0,23,32,D+,5.2
+2022-ag-4039,"ZAIN BUTT","Fall Semester 2024-25",1.5429,CS-515,"English Composition","Dr. Imran Ali",2,5.5,5,11,26,48,C,4
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2024-25",1.6389,CH-611,"Soil Science","Dr. Nadia Bibi",3,7,6,17,15,45,C,6
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2024-25",1.6389,MATH-612,"Plant Pathology","Dr. Abid Aslam Maan",3,9,6,0,18,33,D+,3.9
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2024-25",1.6389,STAT-613,"Food Microbiology","Dr. Sana Ullah",4,9.5,6,9,21,46,C,8
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2024-25",1.6389,CS-614,"English Composition","Dr. Ayesha Khan",2,4,6,0,24,34,D+,2.6
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2024-25",1.6389,AG-615,"Crop Production","Dr. Imran Ali",3,6,6,11,27,50,C,6
+2022-ag-4039,"ZAIN BUTT","Winter Semester 2024-25",1.6389,FE-616,"Food Process Engineering","Dr. Hassan Raza",3,6.5,6,0,12,25,D,3
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2018-19",1.2929,AG-111,"Organic Chemistry","Dr. Abid Aslam Maan",2,8,2,8,10,28,D,2
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2018-19",1.2929,FE-112,"Applied Statistics","Dr. Sana Ullah",3,9,2,0,14,25,D,3
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2018-19",1.2929,FST-113,"Introduction to Computing","Dr. Ayesha Khan",3,4,2,10,18,34,D+,3.9
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2018-19",1.2929,ENG-114,"Calculus I","Dr. Imran Ali",4,5,2,0,22,29,D+,5.2
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2018-19",1.2929,CH-115,"Soil Science","Dr. Hassan Raza",2,6,2,12,26,46,C,4
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2018-19",1.4056,FE-211,"Applied Statistics","Dr. Abid Aslam Maan",3,8,3,8,11,30,D+,3.9
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2018-19",1.4056,FST-212,"Introduction to Computing","Dr. Sana Ullah",3,9.5,3,0,15,28,D,3
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2018-19",1.4056,ENG-213,"Calculus I","Dr. Ayesha Khan",4,5,3,10,19,37,C-,6.8
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2018-19",1.4056,CH-214,"Soil Science","Dr. Imran Ali",2,5,3,0,23,31,D+,2.6
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2018-19",1.4056,MATH-215,"Plant Pathology","Dr. Hassan Raza",3,6.5,3,12,27,49,C,6
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2018-19",1.4056,STAT-216,"Food Microbiology","Dr. Maria Siddiqui",3,8,3,0,13,24,D,3
+2018-ag-4040,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3667,FST-311,"Introduction to Computing","Dr. Abid Aslam Maan",3,8,4,8,12,32,D+,3.9
+2018-ag-4040,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3667,ENG-312,"Calculus I","Dr. Sana Ullah",4,10,4,0,16,30,D+,5.2
+2018-ag-4040,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3667,CH-313,"Soil Science","Dr. Ayesha Khan",2,4.5,4,10,20,39,C-,3.4
+2018-ag-4040,"MUHAMMAD KHAN","Winter Semester 2019-20",1.3667,MATH-314,"Plant Pathology","Dr. Imran Ali",3,5,4,0,24,33,D+,3.9
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2019-20",1.375,ENG-411,"Calculus I","Dr. Abid Aslam Maan",4,8,5,8,13,34,D+,5.2
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2019-20",1.375,CH-412,"Soil Science","Dr. Sana Ullah",2,9,5,0,17,31,D+,2.6
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2019-20",1.375,MATH-413,"Plant Pathology","Dr. Ayesha Khan",3,4,5,10,21,40,C-,5.1
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2019-20",1.375,STAT-414,"Food Microbiology","Dr. Imran Ali",3,5,5,0,25,35,D+,3.9
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2019-20",1.375,CS-415,"English Composition","Dr. Hassan Raza",4,6,5,12,11,34,D+,5.2
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5118,CH-511,"Soil Science","Dr. Abid Aslam Maan",2,8,6,8,14,36,D+,2.6
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5118,MATH-512,"Plant Pathology","Dr. Sana Ullah",3,9.5,6,0,18,34,D+,3.9
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5118,STAT-513,"Food Microbiology","Dr. Ayesha Khan",3,5,6,10,22,43,C-,5.1
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5118,CS-514,"English Composition","Dr. Imran Ali",4,5,6,0,26,37,C-,6.8
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5118,AG-515,"Crop Production","Dr. Hassan Raza",2,6.5,6,12,12,37,C-,3.4
+2018-ag-4040,"MUHAMMAD KHAN","Fall Semester 2020-21",1.5118,FE-516,"Food Process Engineering","Dr. Maria Siddiqui",3,8,6,0,16,30,D+,3.9
+2018-ag-4040,"MUHAMMAD KHAN","Winter Semester 2020-21",1.4333,MATH-611,"Plant Pathology","Dr. Abid Aslam Maan",3,8,2,8,15,33,D+,3.9
+2018-ag-4040,"MUHAMMAD KHAN","Winter Semester 2020-21",1.4333,STAT-612,"Food Microbiology","Dr. Sana Ullah",3,10,2,0,19,31,D+,3.9
+2018-ag-4040,"MUHAMMAD KHAN","Winter Semester 2020-21",1.4333,CS-613,"English Composition","Dr. Ayesha Khan",4,4.5,2,10,23,40,C-,6.8
+2018-ag-4040,"MUHAMMAD KHAN","Winter Semester 2020-21",1.4333,AG-614,"Crop Production","Dr. Imran Ali",2,5,2,0,27,34,D+,2.6
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2021-22",1.2933,STAT-711,"Food Microbiology","Dr. Abid Aslam Maan",3,8,3,8,16,35,D+,3.9
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2021-22",1.2933,CS-712,"English Composition","Dr. Sana Ullah",4,9,3,0,20,32,D+,5.2
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2021-22",1.2933,AG-713,"Crop Production","Dr. Ayesha Khan",2,4,3,10,24,41,C-,3.4
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2021-22",1.2933,FE-714,"Food Process Engineering","Dr. Imran Ali",3,5,3,0,10,18,D,3
+2018-ag-4040,"MUHAMMAD KHAN","Spring Semester 2021-22",1.2933,FST-715,"Engineering Properties of Foods","Dr. Hassan Raza",3,6,3,12,14,35,D+,3.9
+2019-ag-4041,"AHMAD ALI","Spring Semester 2019-20",1.2647,FE-111,"Applied Statistics","Dr. Sana Ullah",2,9,3,9,10,31,D+,2.6
+2019-ag-4041,"AHMAD ALI","Spring Semester 2019-20",1.2647,FST-112,"Introduction to Computing","Dr. Ayesha Khan",3,4,3,0,15,22,D,3
+2019-ag-4041,"AHMAD ALI","Spring Semester 2019-20",1.2647,ENG-113,"Calculus I","Dr. Imran Ali",3,5,3,11,20,39,C-,5.1
+2019-ag-4041,"AHMAD ALI","Spring Semester 2019-20",1.2647,CH-114,"Soil Science","Dr. Hassan Raza",4,6,3,0,25,34,D+,5.2
+2019-ag-4041,"AHMAD ALI","Spring Semester 2019-20",1.2647,MATH-115,"Plant Pathology","Dr. Maria Siddiqui",2,7,3,13,12,35,D+,2.6
+2019-ag-4041,"AHMAD ALI","Spring Semester 2019-20",1.2647,STAT-116,"Food Microbiology","Dr. Usman Tariq",3,8,3,0,17,28,D,3
+2019-ag-4041,"AHMAD ALI","Fall Semester 2019-20",1.3583,FST-211,"Introduction to Computing","Dr. Sana Ullah",3,9,4,9,11,33,D+,3.9
+2019-ag-4041,"AHMAD ALI","Fall Semester 2019-20",1.3583,ENG-212,"Calculus I","Dr. Ayesha Khan",3,4.5,4,0,16,25,D,3
+2019-ag-4041,"AHMAD ALI","Fall Semester 2019-20",1.3583,CH-213,"Soil Science","Dr. Imran Ali",4,6,4,11,21,42,C-,6.8
+2019-ag-4041,"AHMAD ALI","Fall Semester 2019-20",1.3583,MATH-214,"Plant Pathology","Dr. Hassan Raza",2,6,4,0,26,36,D+,2.6
+2019-ag-4041,"AHMAD ALI","Winter Semester 2020-21",1.4333,ENG-311,"Calculus I","Dr. Sana Ullah",3,9,5,9,12,35,D+,3.9
+2019-ag-4041,"AHMAD ALI","Winter Semester 2020-21",1.4333,CH-312,"Soil Science","Dr. Ayesha Khan",4,5,5,0,17,27,D,4
+2019-ag-4041,"AHMAD ALI","Winter Semester 2020-21",1.4333,MATH-313,"Plant Pathology","Dr. Imran Ali",2,5.5,5,11,22,44,C-,3.4
+2019-ag-4041,"AHMAD ALI","Winter Semester 2020-21",1.4333,STAT-314,"Food Microbiology","Dr. Hassan Raza",3,6,5,0,27,38,C-,5.1
+2019-ag-4041,"AHMAD ALI","Winter Semester 2020-21",1.4333,CS-315,"English Composition","Dr. Maria Siddiqui",3,8,5,13,14,40,C-,5.1
+2019-ag-4041,"AHMAD ALI","Spring Semester 2020-21",1.5111,CH-411,"Soil Science","Dr. Sana Ullah",4,9,6,9,13,37,C-,6.8
+2019-ag-4041,"AHMAD ALI","Spring Semester 2020-21",1.5111,MATH-412,"Plant Pathology","Dr. Ayesha Khan",2,4,6,0,18,28,D,2
+2019-ag-4041,"AHMAD ALI","Spring Semester 2020-21",1.5111,STAT-413,"Food Microbiology","Dr. Imran Ali",3,5,6,11,23,45,C,6
+2019-ag-4041,"AHMAD ALI","Spring Semester 2020-21",1.5111,CS-414,"English Composition","Dr. Hassan Raza",3,6,6,0,10,22,D,3
+2019-ag-4041,"AHMAD ALI","Spring Semester 2020-21",1.5111,AG-415,"Crop Production","Dr. Maria Siddiqui",4,7,6,13,15,41,C-,6.8
+2019-ag-4041,"AHMAD ALI","Spring Semester 2020-21",1.5111,FE-416,"Food Process Engineering","Dr. Usman Tariq",2,8,6,0,20,34,D+,2.6
+2019-ag-4041,"AHMAD ALI","Fall Semester 2021-22",1.225,MATH-511,"Plant Pathology","Dr. Sana Ullah",2,9,2,9,14,34,D+,2.6
+2019-ag-4041,"AHMAD ALI","Fall Semester 2021-22",1.225,STAT-512,"Food Microbiology","Dr. Ayesha Khan",3,4.5,2,0,19,26,D,3
+2019-ag-4041,"AHMAD ALI","Fall Semester 2021-22",1.225,CS-513,"English Composition","Dr. Imran Ali",3,6,2,11,24,43,C-,5.1
+2019-ag-4041,"AHMAD ALI","Fall Semester 2021-22",1.225,AG-514,"Crop Production","Dr. Hassan Raza",4,6,2,0,11,19,D,4
+2019-ag-4041,"AHMAD ALI","Winter Semester 2021-22",1.4667,STAT-611,"Food Microbiology","Dr. Sana Ullah",3,9,3,9,15,36,D+,3.9
+2019-ag-4041,"AHMAD ALI","Winter Semester 2021-22",1.4667,CS-612,"English Composition","Dr. Ayesha Khan",3,5,3,0,20,28,D,3
+2019-ag-4041,"AHMAD ALI","Winter Semester 2021-22",1.4667,AG-613,"Crop Production","Dr. Imran Ali",4,5.5,3,11,25,45,C,8
+2019-ag-4041,"AHMAD ALI","Winter Semester 2021-22",1.4667,FE-614,"Food Process Engineering","Dr. Hassan Raza",2,6,3,0,12,21,D,2
+2019-ag-4041,"AHMAD ALI","Winter Semester 2021-22",1.4667,FST-615,"Engineering Properties of Foods","Dr. Maria Siddiqui",3,8,3,13,17,41,C-,5.1
+2019-ag-4041,"AHMAD ALI","Spring Semester 2022-23",1.4526,CS-711,"English Composition","Dr. Sana Ullah",3,9,4,9,16,38,C-,5.1
+2019-ag-4041,"AHMAD ALI","Spring Semester 2022-23",1.4526,AG-712,"Crop Production","Dr. Ayesha Khan",4,4,4,0,21,29,D+,5.2
+2019-ag-4041,"AHMAD ALI","Spring Semester 2022-23",1.4526,FE-713,"Food Process Engineering","Dr. Imran Ali",2,5,4,11,26,46,C,4
+2019-ag-4041,"AHMAD ALI","Spring Semester 2022-23",1.4526,FST-714,"Engineering Properties of Foods","Dr. Hassan Raza",3,6,4,0,13,23,D,3
+2019-ag-4041,"AHMAD ALI","Spring Semester 2022-23",1.4526,ENG-715,"Technical Writing","Dr. Maria Siddiqui",3,7,4,13,18,42,C-,5.1
+2019-ag-4041,"AHMAD ALI","Spring Semester 2022-23",1.4526,CH-716,"Organic Chemistry","Dr. Usman Tariq",4,8,4,0,23,35,D+,5.2
+2019-ag-4041,"AHMAD ALI","Fall Semester 2022-23",1.5333,AG-811,"Crop Production","Dr. Sana Ullah",4,9,5,9,17,40,C-,6.8
+2019-ag-4041,"AHMAD ALI","Fall Semester 2022-23",1.5333,FE-812,"Food Process Engineering","Dr. Ayesha Khan",2,4.5,5,0,22,32,D+,2.6
+2019-ag-4041,"AHMAD ALI","Fall Semester 2022-23",1.5333,FST-813,"Engineering Properties of Foods","Dr. Imran Ali",3,6,5,11,27,49,C,6
+2019-ag-4041,"AHMAD ALI","Fall Semester 2022-23",1.5333,ENG-814,"Technical Writing","Dr. Hassan Raza",3,6,5,0,14,25,D,3
+2020-ag-4042,"ALI IQBAL","Spring Semester 2020-21",1.175,FST-111,"Introduction to Computing","Dr. Ayesha Khan",2,4,4,10,10,28,D,2
+2020-ag-4042,"ALI IQBAL","Spring Semester 2020-21",1.175,ENG-112,"Calculus I","Dr. Imran Ali",3,5,4,0,16,25,D,3
+2020-ag-4042,"ALI IQBAL","Spring Semester 2020-21",1.175,CH-113,"Soil Science","Dr. Hassan Raza",3,6,4,12,22,44,C-,5.1
+2020-ag-4042,"ALI IQBAL","Spring Semester 2020-21",1.175,MATH-114,"Plant Pathology","Dr. Maria Siddiqui",4,7,4,0,10,21,D,4
+2020-ag-4042,"ALI IQBAL","Fall Semester 2020-21",1.5267,ENG-211,"Calculus I","Dr. Ayesha Khan",3,4,5,10,11,30,D+,3.9
+2020-ag-4042,"ALI IQBAL","Fall Semester 2020-21",1.5267,CH-212,"Soil Science","Dr. Imran Ali",3,5.5,5,0,17,28,D,3
+2020-ag-4042,"ALI IQBAL","Fall Semester 2020-21",1.5267,MATH-213,"Plant Pathology","Dr. Hassan Raza",4,7,5,12,23,47,C,8
+2020-ag-4042,"ALI IQBAL","Fall Semester 2020-21",1.5267,STAT-214,"Food Microbiology","Dr. Maria Siddiqui",2,7,5,0,11,23,D,2
+2020-ag-4042,"ALI IQBAL","Fall Semester 2020-21",1.5267,CS-215,"English Composition","Dr. Usman Tariq",3,8.5,5,14,17,45,C,6
+2020-ag-4042,"ALI IQBAL","Winter Semester 2021-22",1.5211,CH-311,"Soil Science","Dr. Ayesha Khan",3,4,6,10,12,32,D+,3.9
+2020-ag-4042,"ALI IQBAL","Winter Semester 2021-22",1.5211,MATH-312,"Plant Pathology","Dr. Imran Ali",4,6,6,0,18,30,D+,5.2
+2020-ag-4042,"ALI IQBAL","Winter Semester 2021-22",1.5211,STAT-313,"Food Microbiology","Dr. Hassan Raza",2,6.5,6,12,24,49,C,4
+2020-ag-4042,"ALI IQBAL","Winter Semester 2021-22",1.5211,CS-314,"English Composition","Dr. Maria Siddiqui",3,7,6,0,12,25,D,3
+2020-ag-4042,"ALI IQBAL","Winter Semester 2021-22",1.5211,AG-315,"Crop Production","Dr. Usman Tariq",3,9,6,14,18,47,C,6
+2020-ag-4042,"ALI IQBAL","Winter Semester 2021-22",1.5211,FE-316,"Food Process Engineering","Dr. Nadia Bibi",4,9.5,6,0,24,40,C-,6.8
+2021-ag-4043,"HASSAN SANDHU","Spring Semester 2021-22",1.4,ENG-111,"Calculus I","Dr. Imran Ali",2,5,5,11,10,31,D+,2.6
+2021-ag-4043,"HASSAN SANDHU","Spring Semester 2021-22",1.4,CH-112,"Soil Science","Dr. Hassan Raza",3,6,5,0,17,28,D,3
+2021-ag-4043,"HASSAN SANDHU","Spring Semester 2021-22",1.4,MATH-113,"Plant Pathology","Dr. Maria Siddiqui",3,7,5,13,24,49,C,6
+2021-ag-4043,"HASSAN SANDHU","Spring Semester 2021-22",1.4,STAT-114,"Food Microbiology","Dr. Usman Tariq",4,8,5,0,13,26,D,4
+2021-ag-4043,"HASSAN SANDHU","Spring Semester 2021-22",1.4,CS-115,"English Composition","Dr. Nadia Bibi",2,9,5,15,20,49,C,4
+2021-ag-4043,"HASSAN SANDHU","Fall Semester 2021-22",1.4889,CH-211,"Soil Science","Dr. Imran Ali",3,5,6,11,11,33,D+,3.9
+2021-ag-4043,"HASSAN SANDHU","Fall Semester 2021-22",1.4889,MATH-212,"Plant Pathology","Dr. Hassan Raza",3,6.5,6,0,18,31,D+,3.9
+2021-ag-4043,"HASSAN SANDHU","Fall Semester 2021-22",1.4889,STAT-213,"Food Microbiology","Dr. Maria Siddiqui",4,8,6,13,25,52,C,8
+2021-ag-4043,"HASSAN SANDHU","Fall Semester 2021-22",1.4889,CS-214,"English Composition","Dr. Usman Tariq",2,8,6,0,14,28,D,2
+2021-ag-4043,"HASSAN SANDHU","Fall Semester 2021-22",1.4889,AG-215,"Crop Production","Dr. Nadia Bibi",3,9.5,6,15,21,52,C,6
+2021-ag-4043,"HASSAN SANDHU","Fall Semester 2021-22",1.4889,FE-216,"Food Process Engineering","Dr. Abid Aslam Maan",3,5,6,0,10,21,D,3
+2021-ag-4043,"HASSAN SANDHU","Winter Semester 2022-23",1.2417,MATH-311,"Plant Pathology","Dr. Imran Ali",3,5,2,11,12,30,D+,3.9
+2021-ag-4043,"HASSAN SANDHU","Winter Semester 2022-23",1.2417,STAT-312,"Food Microbiology","Dr. Hassan Raza",4,7,2,0,19,28,D,4
+2021-ag-4043,"HASSAN SANDHU","Winter Semester 2022-23",1.2417,CS-313,"English Composition","Dr. Maria Siddiqui",2,7.5,2,13,26,49,C,4
+2021-ag-4043,"HASSAN SANDHU","Winter Semester 2022-23",1.2417,AG-314,"Crop Production","Dr. Usman Tariq",3,8,2,0,15,25,D,3
+2021-ag-4043,"HASSAN SANDHU","Spring Semester 2022-23",1.55,STAT-411,"Food Microbiology","Dr. Imran Ali",4,5,3,11,13,32,D+,5.2
+2021-ag-4043,"HASSAN SANDHU","Spring Semester 2022-23",1.55,CS-412,"English Composition","Dr. Hassan Raza",2,6,3,0,20,29,D+,2.6
+2021-ag-4043,"HASSAN SANDHU","Spring Semester 2022-23",1.55,AG-413,"Crop Production","Dr. Maria Siddiqui",3,7,3,13,27,50,C,6
+2021-ag-4043,"HASSAN SANDHU","Spring Semester 2022-23",1.55,FE-414,"Food Process Engineering","Dr. Usman Tariq",3,8,3,0,16,27,D,3
+2021-ag-4043,"HASSAN SANDHU","Spring Semester 2022-23",1.55,FST-415,"Engineering Properties of Foods","Dr. Nadia Bibi",4,9,3,15,23,50,C,8
+2022-ag-4044,"USMAN RAZA","Spring Semester 2022-23",1.5059,CH-111,"Soil Science","Dr. Hassan Raza",2,6,6,12,10,34,D+,2.6
+2022-ag-4044,"USMAN RAZA","Spring Semester 2022-23",1.5059,MATH-112,"Plant Pathology","Dr. Maria Siddiqui",3,7,6,0,18,31,D+,3.9
+2022-ag-4044,"USMAN RAZA","Spring Semester 2022-23",1.5059,STAT-113,"Food Microbiology","Dr. Usman Tariq",3,8,6,14,26,54,C+,6.9
+2022-ag-4044,"USMAN RAZA","Spring Semester 2022-23",1.5059,CS-114,"English Composition","Dr. Nadia Bibi",4,9,6,0,16,31,D+,5.2
+2022-ag-4044,"USMAN RAZA","Spring Semester 2022-23",1.5059,AG-115,"Crop Production","Dr. Abid Aslam Maan",2,4,6,16,24,50,C,4
+2022-ag-4044,"USMAN RAZA","Spring Semester 2022-23",1.5059,FE-116,"Food Process Engineering","Dr. Sana Ullah",3,5,6,0,14,25,D,3
+2022-ag-4044,"USMAN RAZA","Fall Semester 2022-23",1.4833,MATH-211,"Plant Pathology","Dr. Hassan Raza",3,6,2,12,11,31,D+,3.9
+2022-ag-4044,"USMAN RAZA","Fall Semester 2022-23",1.4833,STAT-212,"Food Microbiology","Dr. Maria Siddiqui",3,7.5,2,0,19,29,D+,3.9
+2022-ag-4044,"USMAN RAZA","Fall Semester 2022-23",1.4833,CS-213,"English Composition","Dr. Usman Tariq",4,9,2,14,27,52,C,8
+2022-ag-4044,"USMAN RAZA","Fall Semester 2022-23",1.4833,AG-214,"Crop Production","Dr. Nadia Bibi",2,9,2,0,17,28,D,2
+2022-ag-4044,"USMAN RAZA","Winter Semester 2023-24",1.44,STAT-311,"Food Microbiology","Dr. Hassan Raza",3,6,3,12,12,33,D+,3.9
+2022-ag-4044,"USMAN RAZA","Winter Semester 2023-24",1.44,CS-312,"English Composition","Dr. Maria Siddiqui",4,8,3,0,20,31,D+,5.2
+2022-ag-4044,"USMAN RAZA","Winter Semester 2023-24",1.44,AG-313,"Crop Production","Dr. Usman Tariq",2,8.5,3,14,10,36,D+,2.6
+2022-ag-4044,"USMAN RAZA","Winter Semester 2023-24",1.44,FE-314,"Food Process Engineering","Dr. Nadia Bibi",3,9,3,0,18,30,D+,3.9
+2022-ag-4044,"USMAN RAZA","Winter Semester 2023-24",1.44,FST-315,"Engineering Properties of Foods","Dr. Abid Aslam Maan",3,5,3,16,26,50,C,6
+2022-ag-4044,"USMAN RAZA","Spring Semester 2023-24",1.4889,CS-411,"English Composition","Dr. Hassan Raza",4,6,4,12,13,35,D+,5.2
+2022-ag-4044,"USMAN RAZA","Spring Semester 2023-24",1.4889,AG-412,"Crop Production","Dr. Maria Siddiqui",2,7,4,0,21,32,D+,2.6
+2022-ag-4044,"USMAN RAZA","Spring Semester 2023-24",1.4889,FE-413,"Food Process Engineering","Dr. Usman Tariq",3,8,4,14,11,37,C-,5.1
+2022-ag-4044,"USMAN RAZA","Spring Semester 2023-24",1.4889,FST-414,"Engineering Properties of Foods","Dr. Nadia Bibi",3,9,4,0,19,32,D+,3.9
+2022-ag-4044,"USMAN RAZA","Spring Semester 2023-24",1.4889,ENG-415,"Technical Writing","Dr. Abid Aslam Maan",4,4,4,16,27,51,C,8
+2022-ag-4044,"USMAN RAZA","Spring Semester 2023-24",1.4889,CH-416,"Organic Chemistry","Dr. Sana Ullah",2,5,4,0,17,26,D,2
+2022-ag-4044,"USMAN RAZA","Fall Semester 2024-25",1.4667,AG-511,"Crop Production","Dr. Hassan Raza",2,6,5,12,14,37,C-,3.4
+2022-ag-4044,"USMAN RAZA","Fall Semester 2024-25",1.4667,FE-512,"Food Process Engineering","Dr. Maria Siddiqui",3,7.5,5,0,22,35,D+,3.9
+2022-ag-4044,"USMAN RAZA","Fall Semester 2024-25",1.4667,FST-513,"Engineering Properties of Foods","Dr. Usman Tariq",3,9,5,14,12,40,C-,5.1
+2022-ag-4044,"USMAN RAZA","Fall Semester 2024-25",1.4667,ENG-514,"Technical Writing","Dr. Nadia Bibi",4,9,5,0,20,34,D+,5.2
+2018-ag-4045,"BILAL HASSAN","Spring Semester 2018-19",1.2,MATH-111,"Plant Pathology","Dr. Maria Siddiqui",2,7,2,13,10,32,D+,2.6
+2018-ag-4045,"BILAL HASSAN","Spring Semester 2018-19",1.2,STAT-112,"Food Microbiology","Dr. Usman Tariq",3,8,2,0,19,29,D+,3.9
+2018-ag-4045,"BILAL HASSAN","Spring Semester 2018-19",1.2,CS-113,"English Composition","Dr. Nadia Bibi",3,9,2,15,10,36,D+,3.9
+2018-ag-4045,"BILAL HASSAN","Spring Semester 2018-19",1.2,AG-114,"Crop Production","Dr. Abid Aslam Maan",4,4,2,0,19,25,D,4
+2018-ag-4045,"BILAL HASSAN","Fall Semester 2018-19",1.4467,STAT-211,"Food Microbiology","Dr. Maria Siddiqui",3,7,3,13,11,34,D+,3.9
+2018-ag-4045,"BILAL HASSAN","Fall Semester 2018-19",1.4467,CS-212,"English Composition","Dr. Usman Tariq",3,8.5,3,0,20,32,D+,3.9
+2018-ag-4045,"BILAL HASSAN","Fall Semester 2018-19",1.4467,AG-213,"Crop Production","Dr. Nadia Bibi",4,10,3,15,11,39,C-,6.8
+2018-ag-4045,"BILAL HASSAN","Fall Semester 2018-19",1.4467,FE-214,"Food Process Engineering","Dr. Abid Aslam Maan",2,4,3,0,20,27,D,2
+2018-ag-4045,"BILAL HASSAN","Fall Semester 2018-19",1.4467,FST-215,"Engineering Properties of Foods","Dr. Sana Ullah",3,5.5,3,17,11,37,C-,5.1
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2019-20",1.4053,CS-311,"English Composition","Dr. Maria Siddiqui",3,7,4,13,12,36,D+,3.9
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2019-20",1.4053,AG-312,"Crop Production","Dr. Usman Tariq",4,9,4,0,21,34,D+,5.2
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2019-20",1.4053,FE-313,"Food Process Engineering","Dr. Nadia Bibi",2,9.5,4,15,12,41,C-,3.4
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2019-20",1.4053,FST-314,"Engineering Properties of Foods","Dr. Abid Aslam Maan",3,4,4,0,21,29,D+,3.9
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2019-20",1.4053,ENG-315,"Technical Writing","Dr. Sana Ullah",3,6,4,17,12,39,C-,5.1
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2019-20",1.4053,CH-316,"Organic Chemistry","Dr. Ayesha Khan",4,6.5,4,0,21,32,D+,5.2
+2018-ag-4045,"BILAL HASSAN","Spring Semester 2019-20",1.5333,AG-411,"Crop Production","Dr. Maria Siddiqui",4,7,5,13,13,38,C-,6.8
+2018-ag-4045,"BILAL HASSAN","Spring Semester 2019-20",1.5333,FE-412,"Food Process Engineering","Dr. Usman Tariq",2,8,5,0,22,35,D+,2.6
+2018-ag-4045,"BILAL HASSAN","Spring Semester 2019-20",1.5333,FST-413,"Engineering Properties of Foods","Dr. Nadia Bibi",3,9,5,15,13,42,C-,5.1
+2018-ag-4045,"BILAL HASSAN","Spring Semester 2019-20",1.5333,ENG-414,"Technical Writing","Dr. Abid Aslam Maan",3,4,5,0,22,31,D+,3.9
+2018-ag-4045,"BILAL HASSAN","Fall Semester 2020-21",1.65,FE-511,"Food Process Engineering","Dr. Maria Siddiqui",2,7,6,13,14,40,C-,3.4
+2018-ag-4045,"BILAL HASSAN","Fall Semester 2020-21",1.65,FST-512,"Engineering Properties of Foods","Dr. Usman Tariq",3,8.5,6,0,23,38,C-,5.1
+2018-ag-4045,"BILAL HASSAN","Fall Semester 2020-21",1.65,ENG-513,"Technical Writing","Dr. Nadia Bibi",3,10,6,15,14,45,C,6
+2018-ag-4045,"BILAL HASSAN","Fall Semester 2020-21",1.65,CH-514,"Organic Chemistry","Dr. Abid Aslam Maan",4,4,6,0,23,33,D+,5.2
+2018-ag-4045,"BILAL HASSAN","Fall Semester 2020-21",1.65,MATH-515,"Applied Statistics","Dr. Sana Ullah",2,5.5,6,17,14,43,C-,3.4
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2020-21",1.5222,FST-611,"Engineering Properties of Foods","Dr. Maria Siddiqui",3,7,2,13,15,37,C-,5.1
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2020-21",1.5222,ENG-612,"Technical Writing","Dr. Usman Tariq",3,9,2,0,24,35,D+,3.9
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2020-21",1.5222,CH-613,"Organic Chemistry","Dr. Nadia Bibi",4,9.5,2,15,15,42,C-,6.8
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2020-21",1.5222,MATH-614,"Applied Statistics","Dr. Abid Aslam Maan",2,4,2,0,24,30,D+,2.6
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2020-21",1.5222,STAT-615,"Introduction to Computing","Dr. Sana Ullah",3,6,2,17,15,40,C-,5.1
+2018-ag-4045,"BILAL HASSAN","Winter Semester 2020-21",1.5222,CS-616,"Calculus I","Dr. Ayesha Khan",3,6.5,2,0,24,33,D+,3.9
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2019-20",1.3,STAT-111,"Food Microbiology","Dr. Usman Tariq",2,8,3,14,10,35,D+,2.6
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2019-20",1.3,CS-112,"English Composition","Dr. Nadia Bibi",3,9,3,0,20,32,D+,3.9
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2019-20",1.3,AG-113,"Crop Production","Dr. Abid Aslam Maan",3,4,3,16,12,35,D+,3.9
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2019-20",1.3,FE-114,"Food Process Engineering","Dr. Sana Ullah",4,5,3,0,22,30,D+,5.2
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2019-20",1.3,FST-115,"Engineering Properties of Foods","Dr. Ayesha Khan",2,6,3,8,14,31,D+,2.6
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2019-20",1.5222,CS-211,"English Composition","Dr. Usman Tariq",3,8,4,14,11,37,C-,5.1
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2019-20",1.5222,AG-212,"Crop Production","Dr. Nadia Bibi",3,9.5,4,0,21,35,D+,3.9
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2019-20",1.5222,FE-213,"Food Process Engineering","Dr. Abid Aslam Maan",4,5,4,16,13,38,C-,6.8
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2019-20",1.5222,FST-214,"Engineering Properties of Foods","Dr. Sana Ullah",2,5,4,0,23,32,D+,2.6
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2019-20",1.5222,ENG-215,"Technical Writing","Dr. Ayesha Khan",3,6.5,4,8,15,34,D+,3.9
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2019-20",1.5222,CH-216,"Organic Chemistry","Dr. Imran Ali",3,8,4,0,25,37,C-,5.1
+2019-ag-4046,"HAMZA CHEEMA","Winter Semester 2020-21",1.6,AG-311,"Crop Production","Dr. Usman Tariq",3,8,5,14,12,39,C-,5.1
+2019-ag-4046,"HAMZA CHEEMA","Winter Semester 2020-21",1.6,FE-312,"Food Process Engineering","Dr. Nadia Bibi",4,10,5,0,22,37,C-,6.8
+2019-ag-4046,"HAMZA CHEEMA","Winter Semester 2020-21",1.6,FST-313,"Engineering Properties of Foods","Dr. Abid Aslam Maan",2,4.5,5,16,14,40,C-,3.4
+2019-ag-4046,"HAMZA CHEEMA","Winter Semester 2020-21",1.6,ENG-314,"Technical Writing","Dr. Sana Ullah",3,5,5,0,24,34,D+,3.9
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2020-21",1.625,FE-411,"Food Process Engineering","Dr. Usman Tariq",4,8,6,14,13,41,C-,6.8
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2020-21",1.625,FST-412,"Engineering Properties of Foods","Dr. Nadia Bibi",2,9,6,0,23,38,C-,3.4
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2020-21",1.625,ENG-413,"Technical Writing","Dr. Abid Aslam Maan",3,4,6,16,15,41,C-,5.1
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2020-21",1.625,CH-414,"Organic Chemistry","Dr. Sana Ullah",3,5,6,0,25,36,D+,3.9
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2020-21",1.625,MATH-415,"Applied Statistics","Dr. Ayesha Khan",4,6,6,8,17,37,C-,6.8
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2021-22",1.3647,FST-511,"Engineering Properties of Foods","Dr. Usman Tariq",2,8,2,14,14,38,C-,3.4
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2021-22",1.3647,ENG-512,"Technical Writing","Dr. Nadia Bibi",3,9.5,2,0,24,36,D+,3.9
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2021-22",1.3647,CH-513,"Organic Chemistry","Dr. Abid Aslam Maan",3,5,2,16,16,39,C-,5.1
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2021-22",1.3647,MATH-514,"Applied Statistics","Dr. Sana Ullah",4,5,2,0,26,33,D+,5.2
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2021-22",1.3647,STAT-515,"Introduction to Computing","Dr. Ayesha Khan",2,6.5,2,8,18,35,D+,2.6
+2019-ag-4046,"HAMZA CHEEMA","Fall Semester 2021-22",1.3647,CS-516,"Calculus I","Dr. Imran Ali",3,8,2,0,10,20,D,3
+2019-ag-4046,"HAMZA CHEEMA","Winter Semester 2021-22",1.6333,ENG-611,"Technical Writing","Dr. Usman Tariq",3,8,3,14,15,40,C-,5.1
+2019-ag-4046,"HAMZA CHEEMA","Winter Semester 2021-22",1.6333,CH-612,"Organic Chemistry","Dr. Nadia Bibi",3,10,3,0,25,38,C-,5.1
+2019-ag-4046,"HAMZA CHEEMA","Winter Semester 2021-22",1.6333,MATH-613,"Applied Statistics","Dr. Abid Aslam Maan",4,4.5,3,16,17,41,C-,6.8
+2019-ag-4046,"HAMZA CHEEMA","Winter Semester 2021-22",1.6333,STAT-614,"Introduction to Computing","Dr. Sana Ullah",2,5,3,0,27,35,D+,2.6
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2022-23",1.56,CH-711,"Organic Chemistry","Dr. Usman Tariq",3,8,4,14,16,42,C-,5.1
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2022-23",1.56,MATH-712,"Applied Statistics","Dr. Nadia Bibi",4,9,4,0,26,39,C-,6.8
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2022-23",1.56,STAT-713,"Introduction to Computing","Dr. Abid Aslam Maan",2,4,4,16,18,42,C-,3.4
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2022-23",1.56,CS-714,"Calculus I","Dr. Sana Ullah",3,5,4,0,10,19,D,3
+2019-ag-4046,"HAMZA CHEEMA","Spring Semester 2022-23",1.56,AG-715,"Soil Science","Dr. Ayesha Khan",3,6,4,8,20,38,C-,5.1
+2020-ag-4047,"SAEED MALIK","Spring Semester 2020-21",1.4118,CS-111,"English Composition","Dr. Nadia Bibi",2,9,4,15,10,38,C-,3.4
+2020-ag-4047,"SAEED MALIK","Spring Semester 2020-21",1.4118,AG-112,"Crop Production","Dr. Abid Aslam Maan",3,4,4,0,21,29,D+,3.9
+2020-ag-4047,"SAEED MALIK","Spring Semester 2020-21",1.4118,FE-113,"Food Process Engineering","Dr. Sana Ullah",3,5,4,17,14,40,C-,5.1
+2020-ag-4047,"SAEED MALIK","Spring Semester 2020-21",1.4118,FST-114,"Engineering Properties of Foods","Dr. Ayesha Khan",4,6,4,0,25,35,D+,5.2
+2020-ag-4047,"SAEED MALIK","Spring Semester 2020-21",1.4118,ENG-115,"Technical Writing","Dr. Imran Ali",2,7,4,9,18,38,C-,3.4
+2020-ag-4047,"SAEED MALIK","Spring Semester 2020-21",1.4118,CH-116,"Organic Chemistry","Dr. Hassan Raza",3,8,4,0,11,23,D,3
+2020-ag-4047,"SAEED MALIK","Fall Semester 2020-21",1.6,AG-211,"Crop Production","Dr. Nadia Bibi",3,9,5,15,11,40,C-,5.1
+2020-ag-4047,"SAEED MALIK","Fall Semester 2020-21",1.6,FE-212,"Food Process Engineering","Dr. Abid Aslam Maan",3,4.5,5,0,22,32,D+,3.9
+2020-ag-4047,"SAEED MALIK","Fall Semester 2020-21",1.6,FST-213,"Engineering Properties of Foods","Dr. Sana Ullah",4,6,5,17,15,43,C-,6.8
+2020-ag-4047,"SAEED MALIK","Fall Semester 2020-21",1.6,ENG-214,"Technical Writing","Dr. Ayesha Khan",2,6,5,0,26,37,C-,3.4
+2020-ag-4047,"SAEED MALIK","Winter Semester 2021-22",1.6333,FE-311,"Food Process Engineering","Dr. Nadia Bibi",3,9,6,15,12,42,C-,5.1
+2020-ag-4047,"SAEED MALIK","Winter Semester 2021-22",1.6333,FST-312,"Engineering Properties of Foods","Dr. Abid Aslam Maan",4,5,6,0,23,34,D+,5.2
+2020-ag-4047,"SAEED MALIK","Winter Semester 2021-22",1.6333,ENG-313,"Technical Writing","Dr. Sana Ullah",2,5.5,6,17,16,45,C,4
+2020-ag-4047,"SAEED MALIK","Winter Semester 2021-22",1.6333,CH-314,"Organic Chemistry","Dr. Ayesha Khan",3,6,6,0,27,39,C-,5.1
+2020-ag-4047,"SAEED MALIK","Winter Semester 2021-22",1.6333,MATH-315,"Applied Statistics","Dr. Imran Ali",3,8,6,9,20,43,C-,5.1
+2020-ag-4047,"SAEED MALIK","Spring Semester 2021-22",1.4611,FST-411,"Engineering Properties of Foods","Dr. Nadia Bibi",4,9,2,15,13,39,C-,6.8
+2020-ag-4047,"SAEED MALIK","Spring Semester 2021-22",1.4611,ENG-412,"Technical Writing","Dr. Abid Aslam Maan",2,4,2,0,24,30,D+,2.6
+2020-ag-4047,"SAEED MALIK","Spring Semester 2021-22",1.4611,CH-413,"Organic Chemistry","Dr. Sana Ullah",3,5,2,17,17,41,C-,5.1
+2020-ag-4047,"SAEED MALIK","Spring Semester 2021-22",1.4611,MATH-414,"Applied Statistics","Dr. Ayesha Khan",3,6,2,0,10,18,D,3
+2020-ag-4047,"SAEED MALIK","Spring Semester 2021-22",1.4611,STAT-415,"Introduction to Computing","Dr. Imran Ali",4,7,2,9,21,39,C-,6.8
+2020-ag-4047,"SAEED MALIK","Spring Semester 2021-22",1.4611,CS-416,"Calculus I","Dr. Hassan Raza",2,8,2,0,14,24,D,2
+2020-ag-4047,"SAEED MALIK","Fall Semester 2022-23",1.3667,ENG-511,"Technical Writing","Dr. Nadia Bibi",2,9,3,15,14,41,C-,3.4
+2020-ag-4047,"SAEED MALIK","Fall Semester 2022-23",1.3667,CH-512,"Organic Chemistry","Dr. Abid Aslam Maan",3,4.5,3,0,25,33,D+,3.9
+2020-ag-4047,"SAEED MALIK","Fall Semester 2022-23",1.3667,MATH-513,"Applied Statistics","Dr. Sana Ullah",3,6,3,17,18,44,C-,5.1
+2020-ag-4047,"SAEED MALIK","Fall Semester 2022-23",1.3667,STAT-514,"Introduction to Computing","Dr. Ayesha Khan",4,6,3,0,11,20,D,4
+2020-ag-4047,"SAEED MALIK","Winter Semester 2022-23",1.6067,CH-611,"Organic Chemistry","Dr. Nadia Bibi",3,9,4,15,15,43,C-,5.1
+2020-ag-4047,"SAEED MALIK","Winter Semester 2022-23",1.6067,MATH-612,"Applied Statistics","Dr. Abid Aslam Maan",3,5,4,0,26,35,D+,3.9
+2020-ag-4047,"SAEED MALIK","Winter Semester 2022-23",1.6067,STAT-613,"Introduction to Computing","Dr. Sana Ullah",4,5.5,4,17,19,46,C,8
+2020-ag-4047,"SAEED MALIK","Winter Semester 2022-23",1.6067,CS-614,"Calculus I","Dr. Ayesha Khan",2,6,4,0,12,22,D,2
+2020-ag-4047,"SAEED MALIK","Winter Semester 2022-23",1.6067,AG-615,"Soil Science","Dr. Imran Ali",3,8,4,9,23,44,C-,5.1
+2020-ag-4047,"SAEED MALIK","Spring Semester 2023-24",1.5474,MATH-711,"Applied Statistics","Dr. Nadia Bibi",3,9,5,15,16,45,C,6
+2020-ag-4047,"SAEED MALIK","Spring Semester 2023-24",1.5474,STAT-712,"Introduction to Computing","Dr. Abid Aslam Maan",4,4,5,0,27,36,D+,5.2
+2020-ag-4047,"SAEED MALIK","Spring Semester 2023-24",1.5474,CS-713,"Calculus I","Dr. Sana Ullah",2,5,5,17,20,47,C,4
+2020-ag-4047,"SAEED MALIK","Spring Semester 2023-24",1.5474,AG-714,"Soil Science","Dr. Ayesha Khan",3,6,5,0,13,24,D,3
+2020-ag-4047,"SAEED MALIK","Spring Semester 2023-24",1.5474,FE-715,"Plant Pathology","Dr. Imran Ali",3,7,5,9,24,45,C,6
+2020-ag-4047,"SAEED MALIK","Spring Semester 2023-24",1.5474,FST-716,"Food Microbiology","Dr. Hassan Raza",4,8,5,0,17,30,D+,5.2
+2020-ag-4047,"SAEED MALIK","Fall Semester 2023-24",1.5833,STAT-811,"Introduction to Computing","Dr. Nadia Bibi",4,9,6,15,17,47,C,8
+2020-ag-4047,"SAEED MALIK","Fall Semester 2023-24",1.5833,CS-812,"Calculus I","Dr. Abid Aslam Maan",2,4.5,6,0,10,21,D,2
+2020-ag-4047,"SAEED MALIK","Fall Semester 2023-24",1.5833,AG-813,"Soil Science","Dr. Sana Ullah",3,6,6,17,21,50,C,6
+2020-ag-4047,"SAEED MALIK","Fall Semester 2023-24",1.5833,FE-814,"Plant Pathology","Dr. Ayesha Khan",3,6,6,0,14,26,D,3
+2021-ag-4048,"OMAR AHMED","Spring Semester 2021-22",1.2,AG-111,"Crop Production","Dr. Abid Aslam Maan",2,4,5,16,10,35,D+,2.6
+2021-ag-4048,"OMAR AHMED","Spring Semester 2021-22",1.2,FE-112,"Food Process Engineering","Dr. Sana Ullah",3,5,5,0,22,32,D+,3.9
+2021-ag-4048,"OMAR AHMED","Spring Semester 2021-22",1.2,FST-113,"Engineering Properties of Foods","Dr. Ayesha Khan",3,6,5,8,16,35,D+,3.9
+2021-ag-4048,"OMAR AHMED","Spring Semester 2021-22",1.2,ENG-114,"Technical Writing","Dr. Imran Ali",4,7,5,0,10,22,D,4
+2021-ag-4048,"OMAR AHMED","Fall Semester 2021-22",1.5867,FE-211,"Food Process Engineering","Dr. Abid Aslam Maan",3,4,6,16,11,37,C-,5.1
+2021-ag-4048,"OMAR AHMED","Fall Semester 2021-22",1.5867,FST-212,"Engineering Properties of Foods","Dr. Sana Ullah",3,5.5,6,0,23,35,D+,3.9
+2021-ag-4048,"OMAR AHMED","Fall Semester 2021-22",1.5867,ENG-213,"Technical Writing","Dr. Ayesha Khan",4,7,6,8,17,38,C-,6.8
+2021-ag-4048,"OMAR AHMED","Fall Semester 2021-22",1.5867,CH-214,"Organic Chemistry","Dr. Imran Ali",2,7,6,0,11,24,D,2
+2021-ag-4048,"OMAR AHMED","Fall Semester 2021-22",1.5867,MATH-215,"Applied Statistics","Dr. Hassan Raza",3,8.5,6,10,23,48,C,6
+2021-ag-4048,"OMAR AHMED","Winter Semester 2022-23",1.3632,FST-311,"Engineering Properties of Foods","Dr. Abid Aslam Maan",3,4,2,16,12,34,D+,3.9
+2021-ag-4048,"OMAR AHMED","Winter Semester 2022-23",1.3632,ENG-312,"Technical Writing","Dr. Sana Ullah",4,6,2,0,24,32,D+,5.2
+2021-ag-4048,"OMAR AHMED","Winter Semester 2022-23",1.3632,CH-313,"Organic Chemistry","Dr. Ayesha Khan",2,6.5,2,8,18,35,D+,2.6
+2021-ag-4048,"OMAR AHMED","Winter Semester 2022-23",1.3632,MATH-314,"Applied Statistics","Dr. Imran Ali",3,7,2,0,12,21,D,3
+2021-ag-4048,"OMAR AHMED","Winter Semester 2022-23",1.3632,STAT-315,"Introduction to Computing","Dr. Hassan Raza",3,9,2,10,24,45,C,6
+2021-ag-4048,"OMAR AHMED","Winter Semester 2022-23",1.3632,CS-316,"Calculus I","Dr. Maria Siddiqui",4,9.5,2,0,18,30,D+,5.2
+2022-ag-4049,"ZAIN BUTT","Spring Semester 2022-23",1.4571,FE-111,"Food Process Engineering","Dr. Sana Ullah",2,5,6,17,10,38,C-,3.4
+2022-ag-4049,"ZAIN BUTT","Spring Semester 2022-23",1.4571,FST-112,"Engineering Properties of Foods","Dr. Ayesha Khan",3,6,6,0,23,35,D+,3.9
+2022-ag-4049,"ZAIN BUTT","Spring Semester 2022-23",1.4571,ENG-113,"Technical Writing","Dr. Imran Ali",3,7,6,9,18,40,C-,5.1
+2022-ag-4049,"ZAIN BUTT","Spring Semester 2022-23",1.4571,CH-114,"Organic Chemistry","Dr. Hassan Raza",4,8,6,0,13,27,D,4
+2022-ag-4049,"ZAIN BUTT","Spring Semester 2022-23",1.4571,MATH-115,"Applied Statistics","Dr. Maria Siddiqui",2,9,6,11,26,52,C,4
+2022-ag-4049,"ZAIN BUTT","Fall Semester 2022-23",1.4722,FST-211,"Engineering Properties of Foods","Dr. Sana Ullah",3,5,2,17,11,35,D+,3.9
+2022-ag-4049,"ZAIN BUTT","Fall Semester 2022-23",1.4722,ENG-212,"Technical Writing","Dr. Ayesha Khan",3,6.5,2,0,24,33,D+,3.9
+2022-ag-4049,"ZAIN BUTT","Fall Semester 2022-23",1.4722,CH-213,"Organic Chemistry","Dr. Imran Ali",4,8,2,9,19,38,C-,6.8
+2022-ag-4049,"ZAIN BUTT","Fall Semester 2022-23",1.4722,MATH-214,"Applied Statistics","Dr. Hassan Raza",2,8,2,0,14,24,D,2
+2022-ag-4049,"ZAIN BUTT","Fall Semester 2022-23",1.4722,STAT-215,"Introduction to Computing","Dr. Maria Siddiqui",3,9.5,2,11,27,50,C,6
+2022-ag-4049,"ZAIN BUTT","Fall Semester 2022-23",1.4722,CS-216,"Calculus I","Dr. Usman Tariq",3,5,2,0,22,29,D+,3.9
+2022-ag-4049,"ZAIN BUTT","Winter Semester 2023-24",1.3917,ENG-311,"Technical Writing","Dr. Sana Ullah",3,5,3,17,12,37,C-,5.1
+2022-ag-4049,"ZAIN BUTT","Winter Semester 2023-24",1.3917,CH-312,"Organic Chemistry","Dr. Ayesha Khan",4,7,3,0,25,35,D+,5.2
+2022-ag-4049,"ZAIN BUTT","Winter Semester 2023-24",1.3917,MATH-313,"Applied Statistics","Dr. Imran Ali",2,7.5,3,9,20,40,C-,3.4
+2022-ag-4049,"ZAIN BUTT","Winter Semester 2023-24",1.3917,STAT-314,"Introduction to Computing","Dr. Hassan Raza",3,8,3,0,15,26,D,3
+2022-ag-4049,"ZAIN BUTT","Spring Semester 2023-24",1.4188,CH-411,"Organic Chemistry","Dr. Sana Ullah",4,5,4,17,13,39,C-,6.8
+2022-ag-4049,"ZAIN BUTT","Spring Semester 2023-24",1.4188,MATH-412,"Applied Statistics","Dr. Ayesha Khan",2,6,4,0,26,36,D+,2.6
+2022-ag-4049,"ZAIN BUTT","Spring Semester 2023-24",1.4188,STAT-413,"Introduction to Computing","Dr. Imran Ali",3,7,4,9,21,41,C-,5.1
+2022-ag-4049,"ZAIN BUTT","Spring Semester 2023-24",1.4188,CS-414,"Calculus I","Dr. Hassan Raza",3,8,4,0,16,28,D,3
+2022-ag-4049,"ZAIN BUTT","Spring Semester 2023-24",1.4188,AG-415,"Soil Science","Dr. Maria Siddiqui",4,9,4,11,11,35,D+,5.2
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2018-19",1.2647,FST-111,"Engineering Properties of Foods","Dr. Ayesha Khan",2,6,2,8,10,26,D,2
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2018-19",1.2647,ENG-112,"Technical Writing","Dr. Imran Ali",3,7,2,0,24,33,D+,3.9
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2018-19",1.2647,CH-113,"Organic Chemistry","Dr. Hassan Raza",3,8,2,10,20,40,C-,5.1
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2018-19",1.2647,MATH-114,"Applied Statistics","Dr. Maria Siddiqui",4,9,2,0,16,27,D,4
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2018-19",1.2647,STAT-115,"Introduction to Computing","Dr. Usman Tariq",2,4,2,12,12,30,D+,2.6
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2018-19",1.2647,CS-116,"Calculus I","Dr. Nadia Bibi",3,5,2,0,26,33,D+,3.9
+2018-ag-4050,"MUHAMMAD KHAN","Fall Semester 2018-19",1.3583,ENG-211,"Technical Writing","Dr. Ayesha Khan",3,6,3,8,11,28,D,3
+2018-ag-4050,"MUHAMMAD KHAN","Fall Semester 2018-19",1.3583,CH-212,"Organic Chemistry","Dr. Imran Ali",3,7.5,3,0,25,36,D+,3.9
+2018-ag-4050,"MUHAMMAD KHAN","Fall Semester 2018-19",1.3583,MATH-213,"Applied Statistics","Dr. Hassan Raza",4,9,3,10,21,43,C-,6.8
+2018-ag-4050,"MUHAMMAD KHAN","Fall Semester 2018-19",1.3583,STAT-214,"Introduction to Computing","Dr. Maria Siddiqui",2,9,3,0,17,29,D+,2.6
+2018-ag-4050,"MUHAMMAD KHAN","Winter Semester 2019-20",1.5,CH-311,"Organic Chemistry","Dr. Ayesha Khan",3,6,4,8,12,30,D+,3.9
+2018-ag-4050,"MUHAMMAD KHAN","Winter Semester 2019-20",1.5,MATH-312,"Applied Statistics","Dr. Imran Ali",4,8,4,0,26,38,C-,6.8
+2018-ag-4050,"MUHAMMAD KHAN","Winter Semester 2019-20",1.5,STAT-313,"Introduction to Computing","Dr. Hassan Raza",2,8.5,4,10,22,45,C,4
+2018-ag-4050,"MUHAMMAD KHAN","Winter Semester 2019-20",1.5,CS-314,"Calculus I","Dr. Maria Siddiqui",3,9,4,0,18,31,D+,3.9
+2018-ag-4050,"MUHAMMAD KHAN","Winter Semester 2019-20",1.5,AG-315,"Soil Science","Dr. Usman Tariq",3,5,4,12,14,35,D+,3.9
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4278,MATH-411,"Applied Statistics","Dr. Ayesha Khan",4,6,5,8,13,32,D+,5.2
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4278,STAT-412,"Introduction to Computing","Dr. Imran Ali",2,7,5,0,27,39,C-,3.4
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4278,CS-413,"Calculus I","Dr. Hassan Raza",3,8,5,10,23,46,C,6
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4278,AG-414,"Soil Science","Dr. Maria Siddiqui",3,9,5,0,19,33,D+,3.9
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4278,FE-415,"Plant Pathology","Dr. Usman Tariq",4,4,5,12,15,36,D+,5.2
+2018-ag-4050,"MUHAMMAD KHAN","Spring Semester 2019-20",1.4278,FST-416,"Food Microbiology","Dr. Nadia Bibi",2,5,5,0,11,21,D,2
+2018-ag-4050,"MUHAMMAD KHAN","Fall Semester 2020-21",1.4,STAT-511,"Introduction to Computing","Dr. Ayesha Khan",2,6,6,8,14,34,D+,2.6
+2018-ag-4050,"MUHAMMAD KHAN","Fall Semester 2020-21",1.4,CS-512,"Calculus I","Dr. Imran Ali",3,7.5,6,0,10,24,D,3
+2018-ag-4050,"MUHAMMAD KHAN","Fall Semester 2020-21",1.4,AG-513,"Soil Science","Dr. Hassan Raza",3,9,6,10,24,49,C,6
+2018-ag-4050,"MUHAMMAD KHAN","Fall Semester 2020-21",1.4,FE-514,"Plant Pathology","Dr. Maria Siddiqui",4,9,6,0,20,35,D+,5.2

@@ -13,11 +13,14 @@ class RoleMiddleware
      *
      * @param  Closure(Request): (Response)  $next
      */
-    public function handle(Request $request, Closure $next): Response
+    public function handle(Request $request, Closure $next, string $roleId): Response
     {
-         if (auth()->user()->role->name !== $role) {
-        abort(403);
-    }
+        $user = $request->user();
+
+        if (! $user || (int) $user->role_id !== (int) $roleId) {
+            abort(403, 'You do not have permission to access this area.');
+        }
+
         return $next($request);
     }
 }

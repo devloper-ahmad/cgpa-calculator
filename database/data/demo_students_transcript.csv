@@ -1,0 +1,11 @@
+registration_no,student_name,semester_name,semester_gpa,subject_code,subject_title,teacher_name,credit_hours,mid_marks,sessional_marks,practical_marks,final_marks,total_marks,grade,grade_points
+2022-ag-4187,MUHAMMAD HAMZA,Spring Semester 2024-25,3.2700,FE-501,Engineering Properties of Foods,Dr. Abid Aslam Maan,3,5.5,3,14,14.5,37,C,8.33
+2022-ag-4187,MUHAMMAD HAMZA,Spring Semester 2024-25,3.2700,FST-513,Food Process Engineering,Dr. Sana Ullah,3,6,4,15,23,48,B,10.67
+2022-ag-4187,MUHAMMAD HAMZA,Spring Semester 2024-25,3.2700,ENG-311,Technical Writing,Dr. Ayesha Khan,2,4,2,0,22,28,D,4.67
+2022-ag-4187,MUHAMMAD HAMZA,Winter Semester 2024-25,1.9750,AG-401,Crop Production,Dr. Imran Ali,4,7,5,0,18,30,D,9.33
+2022-ag-4187,MUHAMMAD HAMZA,Winter Semester 2024-25,1.9750,CH-302,Organic Chemistry,Dr. Hassan Raza,3,5,3,12,10,30,D,6.67
+2022-ag-4187,MUHAMMAD HAMZA,Winter Semester 2025-26,3.6900,FE-601,Food Quality Control,Dr. Abid Aslam Maan,3,8,4,16,20,48,B,10.67
+2022-ag-4187,MUHAMMAD HAMZA,Winter Semester 2025-26,3.6900,STAT-401,Applied Statistics,Dr. Maria Siddiqui,3,9,5,0,28,42,A,12.00
+2026-ag-4197,AHMAD SAEEED,Spring Semester 2025-26,3.4500,CS-101,Introduction to Computing,Dr. Usman Tariq,3,7,4,10,22,43,B,9.67
+2026-ag-4197,AHMAD SAEEED,Spring Semester 2025-26,3.4500,MATH-101,Calculus I,Dr. Nadia Bibi,3,8,5,0,26,39,C,8.00
+2026-ag-4197,AHMAD SAEEED,Spring Semester 2025-26,3.4500,ENG-101,English Composition,Dr. Farah Malik,2,6,3,0,20,29,C,6.00
